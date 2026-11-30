@@ -1,0 +1,13 @@
+*.kicad_prl
+*.kicad_sch-bak
+*-backups/
+~*.lck
+_autosave-*
+fp-info-cache
+.history/
+*.FCBak
+*.FCStd1
+*.FCStd2
+production/
+gerber/
+outputs/

@@ -1,0 +1,100 @@
+(footprint "FPC_Tail_1x08_P0.50mm_FH12_FCu"
+	(version 20241229)
+	(generator "openai-chatgpt")
+	(layer "F.Cu")
+	(descr "8-pin 0.50mm pitch FPC edge tail, 4.50mm tail width, 0.35mm fingers. Align Edge.Cuts to local Y=0. Contact-side view: Pin 1 left, Pin 8 right.")
+	(tags "FPC FFC tail edge connector 0.5mm 8pin")
+	(property "Reference" "J**"
+		(at 0 5.6 0)
+		(layer "F.Fab")
+		(effects (font (size 0.8 0.8) (thickness 0.12)))
+	)
+	(property "Value" "FPC_Tail_1x08_P0.50mm_FH12_FCu"
+		(at 0 6.8 0)
+		(layer "F.Fab")
+		(effects (font (size 0.7 0.7) (thickness 0.1)))
+	)
+	(solder_mask_margin 0)
+	(attr smd)
+
+	(fp_line (start -2.25 0) (end 2.25 0)
+		(stroke (width 0.1) (type solid)) (layer "Dwgs.User"))
+	(fp_line (start -2.25 0) (end -2.25 5)
+		(stroke (width 0.1) (type solid)) (layer "Dwgs.User"))
+	(fp_line (start 2.25 0) (end 2.25 5)
+		(stroke (width 0.1) (type solid)) (layer "Dwgs.User"))
+	(fp_line (start -2.25 5) (end 2.25 5)
+		(stroke (width 0.1) (type dash)) (layer "Dwgs.User"))
+
+	(fp_line (start -2.25 0) (end 2.25 0)
+		(stroke (width 0.1) (type solid)) (layer "F.Fab"))
+	(fp_line (start -2.25 0) (end -2.25 4.5)
+		(stroke (width 0.1) (type solid)) (layer "F.Fab"))
+	(fp_line (start 2.25 0) (end 2.25 4.5)
+		(stroke (width 0.1) (type solid)) (layer "F.Fab"))
+	(fp_line (start -2.25 4.5) (end 2.25 4.5)
+		(stroke (width 0.1) (type solid)) (layer "F.Fab"))
+
+	(fp_text user "ALIGN Edge.Cuts HERE (Y=0)"
+		(at 0 -0.65 0)
+		(layer "Dwgs.User")
+		(effects (font (size 0.55 0.55) (thickness 0.08)))
+	)
+	(fp_text user "CONTACT SIDE / F.Cu"
+		(at 0 4.75 0)
+		(layer "Dwgs.User")
+		(effects (font (size 0.5 0.5) (thickness 0.08)))
+	)
+	(fp_text user "1"
+		(at -1.75 4.35 0)
+		(layer "F.Fab")
+		(effects (font (size 0.45 0.45) (thickness 0.08)))
+	)
+	(fp_text user "8"
+		(at 1.75 4.35 0)
+		(layer "F.Fab")
+		(effects (font (size 0.45 0.45) (thickness 0.08)))
+	)
+
+	(pad "1" connect rect
+		(at -1.75 1.95)
+		(size 0.35 4.1)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "2" connect rect
+		(at -1.25 1.95)
+		(size 0.35 4.1)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "3" connect rect
+		(at -0.75 1.95)
+		(size 0.35 4.1)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "4" connect rect
+		(at -0.25 1.95)
+		(size 0.35 4.1)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "5" connect rect
+		(at 0.25 1.95)
+		(size 0.35 4.1)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "6" connect rect
+		(at 0.75 1.95)
+		(size 0.35 4.1)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "7" connect rect
+		(at 1.25 1.95)
+		(size 0.35 4.1)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "8" connect rect
+		(at 1.75 1.95)
+		(size 0.35 4.1)
+		(layers "F.Cu" "F.Mask")
+	)
+	(embedded_fonts no)
+)

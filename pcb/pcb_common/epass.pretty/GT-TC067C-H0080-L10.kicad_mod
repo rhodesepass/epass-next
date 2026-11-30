@@ -1,0 +1,166 @@
+(footprint "GT-TC067C-H0080-L10"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -5 0 90)
+		(layer "F.SilkS")
+		(uuid "b908c533-8741-40db-85ef-facd8df67d66")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "GT-TC067C-H0080-L10"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "912e904c-c4c2-4d96-8846-81a23ed061a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7edf9b05-7fc7-403c-b9bd-a18d4c2db9ec")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b666a0c-c7d8-4915-af3f-9367d0f6c6d1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "13606dc3-280d-488e-b419-5ac5837e4c22")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.4 -2.4)
+		(end 2.4 2.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "53bf5fde-386b-43c0-b177-253519a5f547")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 -1.95)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "cb2e690a-8aba-47b0-9b88-d0c726ca4fef")
+	)
+	(fp_line
+		(start -3.75 -2.62)
+		(end 3.75 -2.62)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "5ebbb076-74a8-483f-9e40-fa40faab162b")
+	)
+	(fp_line
+		(start -3.75 2.62)
+		(end -3.75 -2.62)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf02f91e-cc7d-42ce-91a2-e147998af607")
+	)
+	(fp_line
+		(start 3.75 -2.62)
+		(end 3.75 2.62)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6f828624-99fa-4448-a97f-781df1f02706")
+	)
+	(fp_line
+		(start 3.75 2.62)
+		(end -3.75 2.62)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "bd64c367-c938-47ba-90df-1a0becc25459")
+	)
+	(pad "1" smd rect
+		(at -3 1.825)
+		(size 1 1.1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ec25dc9f-c0ab-4dbe-a179-fe712f35ac7c")
+	)
+	(pad "1" smd rect
+		(at 3 1.825)
+		(size 1 1.1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a51d3df1-dc0f-42f5-9a89-7d2e089301ce")
+	)
+	(pad "2" smd rect
+		(at -3 -1.825)
+		(size 1 1.1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "d789b8b0-c7e2-4ae6-84bb-d7f7046ae350")
+	)
+	(pad "2" smd rect
+		(at 3 -1.825)
+		(size 1 1.1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a794130d-7682-4350-a9c6-821423d77738")
+	)
+	(model "${KIPRJMOD}/../pcb_common/epass.3dshapes/gt-tc067c-h0080-l10.STEP"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

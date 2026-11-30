@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "epass")(type "KiCad")(uri "${KIPRJMOD}/../pcb_common/epass.kicad_sym")(options "")(descr ""))
+)

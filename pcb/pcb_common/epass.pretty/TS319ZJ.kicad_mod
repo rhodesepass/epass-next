@@ -1,0 +1,152 @@
+(footprint "TS319ZJ"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.35 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4edeb8ba-c261-4c92-9ec1-343157c6bbf4")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TS319ZJ"
+		(at 0 0.85 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f3e16d4c-55b5-448f-8c5c-e23f330d326d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b429367d-f5a4-4b26-85f5-c2e3e14bc9d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a4d0689b-236c-4049-829a-ead37fe5fd9d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4fb1512b-9f8e-44e8-938a-48ffd19b51b8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.35 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e4916270-85cf-4d8d-8e44-548c58029ad9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.4 -1.55)
+		(size 1.2 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "43d8f059-03c2-4f74-9890-91a325af4027")
+	)
+	(pad "2" smd rect
+		(at -1.4 1.55)
+		(size 1.2 1)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "8ddb9a5f-7207-469c-aebb-4e347c3943b2")
+	)
+	(pad "SH" smd rect
+		(at -1.475 0)
+		(size 1.05 1.8)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "833f50a3-5fad-4160-991f-eb21fdb1acb7")
+	)
+	(pad "SH" thru_hole circle
+		(at 0 -1.85)
+		(size 1 1)
+		(drill 0.55)
+		(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+			"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+			"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+			"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "e3ed5c24-4cab-4fec-90ca-2606638edf04")
+	)
+	(pad "SH" thru_hole circle
+		(at 0 1.85)
+		(size 1 1)
+		(drill 0.55)
+		(layers "*.Cu" "*.Mask" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu"
+			"In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu" "In17.Cu"
+			"In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu" "In24.Cu"
+			"In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "6e5c41da-b972-495b-9a6f-e8ab08863741")
+	)
+	(pad "SH" smd rect
+		(at 0.125 -1.935)
+		(size 1.25 1.57)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c5daf256-818f-45bc-bdaa-21d1a986225d")
+	)
+	(pad "SH" smd rect
+		(at 0.125 1.935)
+		(size 1.25 1.57)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "bf29b948-04ad-40bd-a9ba-f4553e0b1c23")
+	)
+	(model "${KIPRJMOD}/../pcb_common/epass.3dshapes/TS3819ZJ.STEP"
+		(offset
+			(xyz -1.4 -1.95 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

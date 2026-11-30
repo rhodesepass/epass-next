@@ -1,0 +1,228 @@
+(footprint "TS3315A"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1636391f-968e-4aa6-8450-9301569b086c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TS3315A"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c877447c-8f31-4d0b-9ffa-08197cb536ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "405938e4-b4c6-4f6d-9d6d-197c41e010a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dcb6c36c-794a-4db9-a8f9-4eae36313ff4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bcdfd23a-d250-49ed-b432-e8fa6f86cf6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.65 -1.675)
+		(end -1.65 -1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d503d892-2b4b-43a0-a293-b4ba2cac1b9b")
+	)
+	(fp_line
+		(start -1.65 -1.675)
+		(end -0.45 -1.675)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "844b273b-5c7d-4898-9119-49cfb75ad415")
+	)
+	(fp_line
+		(start -1.65 0.55)
+		(end -1.65 -0.55)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9a0f9006-c439-48eb-b748-489d794c47e6")
+	)
+	(fp_line
+		(start -1.65 1.675)
+		(end -1.65 1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1d30b4f1-2b86-4192-9954-361631c6ab4b")
+	)
+	(fp_line
+		(start -1.65 1.675)
+		(end -0.45 1.675)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "db685bc3-c7d5-420a-abc3-08f1db11e7d5")
+	)
+	(fp_line
+		(start 1.65 -1.675)
+		(end 0.45 -1.675)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7863f7b9-446e-463e-9b35-20cd6ad2de0f")
+	)
+	(fp_line
+		(start 1.65 -1.675)
+		(end 1.65 -1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "34309ea2-6d73-4a2d-880c-9cd1b56a1c8a")
+	)
+	(fp_line
+		(start 1.65 0.55)
+		(end 1.65 -0.55)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bbff9377-4897-492b-8056-d19669e2d81d")
+	)
+	(fp_line
+		(start 1.65 1.675)
+		(end 0.45 1.675)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b1cbd3eb-cc63-47dd-9904-7a68ce22df05")
+	)
+	(fp_line
+		(start 1.65 1.675)
+		(end 1.65 1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "37668fe0-2fa8-490b-b52f-102ed6ae9034")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "464eeb2b-7f44-43a3-959f-bd03f8d83c00")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.95 -1)
+		(size 1.1 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "7aa26490-a238-4458-9f93-b5cf3837fe0e")
+	)
+	(pad "1" smd rect
+		(at 1.95 -1)
+		(size 1.1 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "511708eb-d182-40ee-b2f6-c587fe2bbf4e")
+	)
+	(pad "2" smd rect
+		(at -1.95 1)
+		(size 1.1 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a192d2ca-8847-42c7-b95d-1a0cc4b4ab66")
+	)
+	(pad "2" smd rect
+		(at 0 -1.755)
+		(size 0.7 0.4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f9ffb3b3-71be-462e-8f8f-ae69016580dc")
+	)
+	(pad "2" smd rect
+		(at 1.95 1)
+		(size 1.1 0.7)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "70b759ed-7ede-462a-865b-672485cac4db")
+	)
+	(model "${KIPRJMOD}/../pcb_common/epass.3dshapes/SW3x3x1.5.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)

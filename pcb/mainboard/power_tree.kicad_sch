@@ -1,0 +1,3953 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "67cb2ae0-46e5-49ab-a7ba-363c394e52df")
+	(paper "User" 430 220)
+	(title_block
+		(title "ePASS NEXT")
+		(date "2026-11-30")
+		(rev "R0.6")
+		(company "Copyright 2026 Sargon.T.C & RI Eng Dept.")
+		(comment 1 "Power Tree")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 176.2 157.1) (xy 178 158) (xy 176.2 158.9) (xy 176.2 157.1)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 72 84 98 1)
+		)
+		(fill
+			(type color)
+			(color 72 84 98 1)
+		)
+		(uuid "030b393c-2a6e-5058-b805-8a47d7865030")
+	)
+	(rectangle
+		(start 352 129.8)
+		(end 414 134.4)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 219 1)
+		)
+		(uuid "049c8600-87d3-5e57-9534-c5840f61c812")
+	)
+	(rectangle
+		(start 365.5 16.45)
+		(end 369.9 19.15)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 212 229 251 1)
+		)
+		(uuid "06fca9ce-75ac-5841-85a0-6fe7f1e24075")
+	)
+	(polyline
+		(pts
+			(xy 271.9 84.95) (xy 274 86) (xy 271.9 87.05) (xy 271.9 84.95)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 22 122 64 1)
+		)
+		(uuid "0784b255-7f59-5251-af26-c959015dc442")
+	)
+	(polyline
+		(pts
+			(xy 160 121.5) (xy 166.5 121.5) (xy 166.5 65.5)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0c0dad9a-411d-57bd-afcf-07ec47c89f22")
+	)
+	(polyline
+		(pts
+			(xy 170.5 115.98) (xy 171.02 116.5) (xy 170.5 117.02) (xy 169.98 116.5) (xy 170.5 115.98)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 72 84 98 1)
+		)
+		(fill
+			(type color)
+			(color 72 84 98 1)
+		)
+		(uuid "240ab055-2d27-573c-8f9f-af2d74b60744")
+	)
+	(rectangle
+		(start 16 175)
+		(end 206 204.5)
+		(stroke
+			(width 0.36)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 248 242 253 1)
+		)
+		(uuid "280c72a1-960a-5e37-b854-4ed1946b2ffe")
+	)
+	(rectangle
+		(start 16 29.5)
+		(end 82 35.1)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 249 224 224 1)
+		)
+		(uuid "28a2d782-5b28-5239-81f5-5a03149dcc7c")
+	)
+	(rectangle
+		(start 178 140.6)
+		(end 256 145.5)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 219 1)
+		)
+		(uuid "2abd02ba-1ed8-58c9-9dc0-2563bc543354")
+	)
+	(polyline
+		(pts
+			(xy 271.9 42.95) (xy 274 44) (xy 271.9 45.05) (xy 271.9 42.95)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 24 86 175 1)
+		)
+		(uuid "313dc01b-40e1-58a4-9910-00c90846070b")
+	)
+	(rectangle
+		(start 16 61.5)
+		(end 82 99.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 254 245 245 1)
+		)
+		(uuid "370760a9-fd45-5914-86db-89f361b3884f")
+	)
+	(rectangle
+		(start 96 105.5)
+		(end 160 138)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 255 248 237 1)
+		)
+		(uuid "38ced3d9-7b62-5aba-975c-a39756080330")
+	)
+	(polyline
+		(pts
+			(xy 173.4 84.95) (xy 175.5 86) (xy 173.4 87.05) (xy 173.4 84.95)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 185 92 12 1)
+		)
+		(uuid "3ae75a24-546c-5403-b017-24a33c9467d2")
+	)
+	(rectangle
+		(start 267.5 16.45)
+		(end 271.9 19.15)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 249 224 224 1)
+		)
+		(uuid "3ec49c5b-5dbb-56b4-a572-4b24f4eebd97")
+	)
+	(rectangle
+		(start 352 69)
+		(end 414 98.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 248 242 253 1)
+		)
+		(uuid "3ed39387-4ca0-5dcd-9831-46f1ca5e1db6")
+	)
+	(rectangle
+		(start 16 175)
+		(end 206 180.4)
+		(stroke
+			(width 0.36)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 232 216 248 1)
+		)
+		(uuid "45068ebb-f3ac-50f1-a78c-a74b255b896f")
+	)
+	(polyline
+		(pts
+			(xy 93.9 42.45) (xy 96 43.5) (xy 93.9 44.55) (xy 93.9 42.45)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "4ec9a962-2b91-5220-97e1-cea9760cb1bc")
+	)
+	(polyline
+		(pts
+			(xy 350.1 111.55) (xy 352 112.5) (xy 350.1 113.45) (xy 350.1 111.55)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 114 56 158 1)
+		)
+		(uuid "501e3f5d-8ac4-51f6-9da6-8503bdd8fba1")
+	)
+	(polyline
+		(pts
+			(xy 266 85.32) (xy 266.68 86) (xy 266 86.68) (xy 265.32 86) (xy 266 85.32)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 22 122 64 1)
+		)
+		(uuid "52638b36-5c87-598e-bada-5ba25f421d13")
+	)
+	(rectangle
+		(start 274 69)
+		(end 338 98.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 238 249 242 1)
+		)
+		(uuid "534e073a-c650-5799-8ba8-b467f43ace35")
+	)
+	(rectangle
+		(start 274 29.5)
+		(end 338 63.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 239 246 255 1)
+		)
+		(uuid "6c754636-9c52-58a0-a093-e39fe90ecb1d")
+	)
+	(polyline
+		(pts
+			(xy 336.5 135.32) (xy 337.18 136) (xy 336.5 136.68) (xy 335.82 136) (xy 336.5 135.32)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 22 122 64 1)
+		)
+		(uuid "6dd48e4e-fb0f-599d-a680-12c98447d280")
+	)
+	(rectangle
+		(start 352 103.5)
+		(end 414 126.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 20 118 128 1)
+		)
+		(fill
+			(type color)
+			(color 238 250 251 1)
+		)
+		(uuid "7169c47b-ea99-55d9-bf9b-4860a77c969b")
+	)
+	(polyline
+		(pts
+			(xy 272.1 114.05) (xy 274 115) (xy 272.1 115.95) (xy 272.1 114.05)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 114 56 158 1)
+		)
+		(uuid "73069756-8bc6-5fa9-8794-337bd6870f02")
+	)
+	(rectangle
+		(start 16 29.5)
+		(end 82 57.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 254 245 245 1)
+		)
+		(uuid "73211038-0f4d-5123-8870-3e4ab0e7913f")
+	)
+	(polyline
+		(pts
+			(xy 350.1 121.05) (xy 352 122) (xy 350.1 122.95) (xy 350.1 121.05)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 22 122 64 1)
+		)
+		(uuid "7375ff4a-db17-518e-ba8e-2d6ebb6f40ee")
+	)
+	(rectangle
+		(start 178 29.5)
+		(end 256 63.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 239 246 255 1)
+		)
+		(uuid "757c8c0e-7eda-5dee-a851-1ea0a573432b")
+	)
+	(rectangle
+		(start 260.9 99)
+		(end 271.1 104)
+		(stroke
+			(width 0.26)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 248 242 253 1)
+		)
+		(uuid "788dfba0-e667-5b2a-b547-2a6cee96277a")
+	)
+	(rectangle
+		(start 274 149)
+		(end 414 153.8)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 219 1)
+		)
+		(uuid "7914b02e-379b-55fd-b833-b73800760b01")
+	)
+	(polyline
+		(pts
+			(xy 349.9 134.95) (xy 352 136) (xy 349.9 137.05) (xy 349.9 134.95)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 22 122 64 1)
+		)
+		(uuid "79705f1b-a461-5142-8160-408514a4f557")
+	)
+	(rectangle
+		(start 274 149)
+		(end 414 170.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 238 249 242 1)
+		)
+		(uuid "85cfe8db-9ea2-5df2-b82b-c82f3d8731ee")
+	)
+	(rectangle
+		(start 260.9 67.5)
+		(end 271.1 72.5)
+		(stroke
+			(width 0.26)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 238 249 242 1)
+		)
+		(uuid "8ef308f7-03ae-59df-8b95-b74bf2090713")
+	)
+	(rectangle
+		(start 274 29.5)
+		(end 338 35.1)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 212 229 251 1)
+		)
+		(uuid "96f4becf-7bc4-5947-98e2-2630842d8b89")
+	)
+	(rectangle
+		(start 178 140.6)
+		(end 256 168)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 238 249 242 1)
+		)
+		(uuid "9816ba55-252d-53c6-bc49-c4d9a34e5be6")
+	)
+	(rectangle
+		(start 178 107.6)
+		(end 256 112.5)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 219 1)
+		)
+		(uuid "9a31a9da-0e34-510e-804a-c597080ae277")
+	)
+	(rectangle
+		(start 264 15)
+		(end 414 25.6)
+		(stroke
+			(width 0.24)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "9bdad55d-e883-5c05-a529-be787b3e14ba")
+	)
+	(polyline
+		(pts
+			(xy 93.9 79.45) (xy 96 80.5) (xy 93.9 81.55) (xy 93.9 79.45)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "a06c7326-8e35-5fff-bafb-b3e46de0f6ac")
+	)
+	(rectangle
+		(start 352 103.5)
+		(end 414 108.1)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 20 118 128 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 242 1)
+		)
+		(uuid "a972fcf4-cc17-57d6-a13e-bcb8c61888f0")
+	)
+	(rectangle
+		(start 175.5 69)
+		(end 258.5 74.8)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 219 1)
+		)
+		(uuid "aa33bb44-8963-5d08-aebb-60cab8b68e02")
+	)
+	(rectangle
+		(start 16.2 180.4)
+		(end 205.8 184.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 242 234 250 1)
+		)
+		(fill
+			(type color)
+			(color 242 234 250 1)
+		)
+		(uuid "b5f1c48f-5f75-56f1-93f3-f3ceac23c737")
+	)
+	(rectangle
+		(start 294 133.5)
+		(end 316 138.5)
+		(stroke
+			(width 0.26)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 238 249 242 1)
+		)
+		(uuid "b6e039ff-040f-5e44-ae92-6eb801605691")
+	)
+	(rectangle
+		(start 16 104)
+		(end 82 109.6)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 72 84 98 1)
+		)
+		(fill
+			(type color)
+			(color 226 232 240 1)
+		)
+		(uuid "bc2b718c-4187-5178-9ad6-9f95dc8e8810")
+	)
+	(polyline
+		(pts
+			(xy 84.1 79.45) (xy 82 80.5) (xy 84.1 81.55) (xy 84.1 79.45)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "bc30b03b-8c81-5a9e-a9b9-cd9ff7ad85ed")
+	)
+	(polyline
+		(pts
+			(xy 84.1119 42.3472) (xy 82.0119 43.3972) (xy 84.1119 44.4472) (xy 84.1119 42.3472)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "bf3e83cb-059b-4880-bb73-924cef8376e8")
+	)
+	(rectangle
+		(start 175.5 69)
+		(end 258.5 170.5)
+		(stroke
+			(width 0.38)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 246 252 248 1)
+		)
+		(uuid "c0003a27-44bf-5848-9b22-9ff0d4bb95a8")
+	)
+	(polyline
+		(pts
+			(xy 349.9 82.95) (xy 352 84) (xy 349.9 85.05) (xy 349.9 82.95)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 22 122 64 1)
+		)
+		(uuid "c131c176-e375-5560-8c6c-3f72ff4b8862")
+	)
+	(polyline
+		(pts
+			(xy 166.5 85.32) (xy 167.18 86) (xy 166.5 86.68) (xy 165.82 86) (xy 166.5 85.32)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 185 92 12 1)
+		)
+		(uuid "c3606f4e-50cb-560e-858e-ad56ca037d2d")
+	)
+	(polyline
+		(pts
+			(xy 176.2 97.6) (xy 178 98.5) (xy 176.2 99.4) (xy 176.2 97.6)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 72 84 98 1)
+		)
+		(fill
+			(type color)
+			(color 72 84 98 1)
+		)
+		(uuid "c4daf68b-0019-574d-8c2a-ba71ae6eba99")
+	)
+	(polyline
+		(pts
+			(xy 127 103.5) (xy 128 105.5) (xy 129 103.5) (xy 127 103.5)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 185 92 12 1)
+		)
+		(uuid "c5d3ad12-dc7a-54b2-8416-4825a2b83bef")
+	)
+	(rectangle
+		(start 315.5 21.25)
+		(end 319.9 23.95)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 232 216 248 1)
+		)
+		(uuid "c9af2c34-ffb1-50da-b4cf-52a633a26573")
+	)
+	(rectangle
+		(start 161.4 60.5)
+		(end 171.6 65.5)
+		(stroke
+			(width 0.26)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 255 248 237 1)
+		)
+		(uuid "cb79775a-cc92-5119-a3bd-a4f32528acd7")
+	)
+	(rectangle
+		(start 274 69)
+		(end 338 74.2)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 219 1)
+		)
+		(uuid "cbcab0aa-e66c-5d49-a24e-879ef692bdac")
+	)
+	(polyline
+		(pts
+			(xy 271.9 156.95) (xy 274 158) (xy 271.9 159.05) (xy 271.9 156.95)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 22 122 64 1)
+		)
+		(uuid "cd935d7c-00c9-58f4-a55c-5700689481f2")
+	)
+	(rectangle
+		(start 178 107.6)
+		(end 256 138.2)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 238 249 242 1)
+		)
+		(uuid "cda79d67-07ea-5274-b9bc-f7be932c529e")
+	)
+	(rectangle
+		(start 352 29.5)
+		(end 414 63.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 239 246 255 1)
+		)
+		(uuid "cdcb494a-1d1b-5ccb-a266-6a2ce45f9bea")
+	)
+	(polyline
+		(pts
+			(xy 271.9 54.45) (xy 274 55.5) (xy 271.9 56.55) (xy 271.9 54.45)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 22 122 64 1)
+		)
+		(uuid "d523a618-f5a1-530f-b5f9-be9be861d3c8")
+	)
+	(rectangle
+		(start 16 61.5)
+		(end 82 67.1)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 249 224 224 1)
+		)
+		(uuid "d5962bd8-7317-58fa-a837-095e4285c4cd")
+	)
+	(rectangle
+		(start 178 76.8)
+		(end 256 81.7)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 219 1)
+		)
+		(uuid "d84dd570-5c89-5db2-a40e-7fc6d0e90437")
+	)
+	(polyline
+		(pts
+			(xy 175.9 45.45) (xy 178 46.5) (xy 175.9 47.55) (xy 175.9 45.45)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 185 92 12 1)
+		)
+		(uuid "d8e429be-127b-57b6-b9d4-f682e4fa4f1c")
+	)
+	(rectangle
+		(start 178 29.5)
+		(end 256 35.1)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 212 229 251 1)
+		)
+		(uuid "d9549e8b-c988-518e-9c75-55903cc2d0ea")
+	)
+	(rectangle
+		(start 315.5 16.45)
+		(end 319.9 19.15)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 252 231 198 1)
+		)
+		(uuid "dd993a41-af75-5847-99c9-ed4c36781020")
+	)
+	(rectangle
+		(start 274 103.5)
+		(end 332 108.1)
+		(stroke
+			(width 0.34)
+			(type dash)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 232 216 248 1)
+		)
+		(uuid "e00f6ced-29da-53f0-a406-411537182ffa")
+	)
+	(rectangle
+		(start 16 104)
+		(end 82 170.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 72 84 98 1)
+		)
+		(fill
+			(type color)
+			(color 246 248 251 1)
+		)
+		(uuid "e26ada2c-4ebe-50cc-8cb6-de5c5782614a")
+	)
+	(rectangle
+		(start 96 29.5)
+		(end 160 99.5)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 255 248 237 1)
+		)
+		(uuid "e69a8d4b-462c-512c-b827-84a7eb7fe9b5")
+	)
+	(polyline
+		(pts
+			(xy 82 147) (xy 170.5 147) (xy 170.5 98.5)
+		)
+		(stroke
+			(width 0.38)
+			(type dash)
+			(color 72 84 98 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e8a84195-8850-5a14-9520-3dd150d8eda6")
+	)
+	(polyline
+		(pts
+			(xy 176.2 115.6) (xy 178 116.5) (xy 176.2 117.4) (xy 176.2 115.6)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 72 84 98 1)
+		)
+		(fill
+			(type color)
+			(color 72 84 98 1)
+		)
+		(uuid "ed115a28-e929-58f6-b749-cc7b298f0df5")
+	)
+	(rectangle
+		(start 96 105.5)
+		(end 160 111.1)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 252 231 198 1)
+		)
+		(uuid "f1287cb9-e8b4-5ec0-9562-ef508dda0ac7")
+	)
+	(polyline
+		(pts
+			(xy 349.9 45.45) (xy 352 46.5) (xy 349.9 47.55) (xy 349.9 45.45)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 24 86 175 1)
+		)
+		(uuid "f238786f-ca65-5658-a4f3-891a23cb462e")
+	)
+	(rectangle
+		(start 267.5 21.25)
+		(end 271.9 23.95)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 208 238 219 1)
+		)
+		(uuid "f3b1cdc0-c8a2-5e2f-9df8-e0529885f516")
+	)
+	(rectangle
+		(start 274 103.5)
+		(end 332 127.5)
+		(stroke
+			(width 0.34)
+			(type dash)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 248 242 253 1)
+		)
+		(uuid "f3f75c22-8190-5b33-9989-08ab8452a6c8")
+	)
+	(rectangle
+		(start 96 29.5)
+		(end 160 35.1)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(fill
+			(type color)
+			(color 252 231 198 1)
+		)
+		(uuid "f6794719-a83e-5872-b37a-818ff1415569")
+	)
+	(rectangle
+		(start 352 29.5)
+		(end 414 35.1)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(fill
+			(type color)
+			(color 212 229 251 1)
+		)
+		(uuid "fc4fbbc8-2e1a-5c95-b464-97beb34a7929")
+	)
+	(rectangle
+		(start 178 76.8)
+		(end 256 105)
+		(stroke
+			(width 0.28)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 238 249 242 1)
+		)
+		(uuid "fd63ec2c-a830-55fb-84bd-3b3eae900ace")
+	)
+	(rectangle
+		(start 352 69)
+		(end 414 74.2)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(fill
+			(type color)
+			(color 232 216 248 1)
+		)
+		(uuid "fd961da1-af02-585d-814a-1325e72c4afb")
+	)
+	(rectangle
+		(start 352 129.8)
+		(end 414 145.6)
+		(stroke
+			(width 0.34)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(fill
+			(type color)
+			(color 238 249 242 1)
+		)
+		(uuid "ff009734-1cf6-51a1-82bd-840766261051")
+	)
+	(text "CC1/2: R11 / R14 = 5.1k Rd"
+		(exclude_from_sim no)
+		(at 18.6 47.4 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "02ce2880-f476-56e1-a5db-eb720557c2ce")
+	)
+	(text "PU: RN1/2, R22, R58 | U6 DNP"
+		(exclude_from_sim no)
+		(at 276.6 93.8 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "06952ce5-5b90-5517-bcdd-572e5ee54477")
+	)
+	(text "MAINSYS_EN  (EN1, EN2)"
+		(exclude_from_sim no)
+		(at 126 144.6 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.24)
+				(bold yes)
+				(color 72 84 98 1)
+			)
+		)
+		(uuid "07dd9f9a-dd52-5829-b0b0-dbf1cd5ecb2b")
+	)
+	(text "Cff: C90 220pF  |  Out: C92/C110+"
+		(exclude_from_sim no)
+		(at 180.6 162.8 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "082a8b14-b463-5f24-91e8-2c4f6316724d")
+	)
+	(text "U2 SoC: IO, PD, PE, PG, TVOUT"
+		(exclude_from_sim no)
+		(at 276.6 77.4 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "0853d53e-b4b3-5264-90e4-0e4028cef488")
+	)
+	(text "Target 3.32 V  |  LX1 -> L9 1.5uH"
+		(exclude_from_sim no)
+		(at 180.6 85.3 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "08910578-db37-51c5-860c-37fefff41bf0")
+	)
+	(text "3.32 V"
+		(exclude_from_sim no)
+		(at 253.4 79.33 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 22 122 64 1)
+			)
+			(justify right)
+		)
+		(uuid "098930ab-130a-5ea6-af79-2b786c33c81b")
+	)
+	(text "Starts ~47 ms after +3V3 / +1V8 (R35 100k + C138 470nF RC delay on EN3, D5 discharge clamp)"
+		(exclude_from_sim no)
+		(at 276.6 161.95 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "0c0d329f-cbd4-5ef2-affc-c3af68b41626")
+	)
+	(text "NC"
+		(exclude_from_sim no)
+		(at 60.5 187.7 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "0c3820c4-912b-5b52-8730-828ff1b256dc")
+	)
+	(text "INPUT"
+		(exclude_from_sim no)
+		(at 79.4 32.38 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 180 42 42 1)
+			)
+			(justify right)
+		)
+		(uuid "0c9b816f-e544-5a45-acf8-f0a08dad8f46")
+	)
+	(text "CH2   +1V8"
+		(exclude_from_sim no)
+		(at 180.6 110.13 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "0e8c2de0-34e8-5051-a2e8-bdee173bb835")
+	)
+	(text "BAT <-> +BATT (1S LiPo)"
+		(exclude_from_sim no)
+		(at 98.6 47.2 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "0f6f6be9-e9ae-5182-85e4-23022bbbff90")
+	)
+	(text "+VCCESP"
+		(exclude_from_sim no)
+		(at 345 43.8 0)
+		(effects
+			(font
+				(size 1.16 1.16)
+				(thickness 0.24)
+				(bold yes)
+				(color 24 86 175 1)
+			)
+		)
+		(uuid "0fb37cab-018e-5f75-bd5b-de5d2bf58753")
+	)
+	(text "R48 0R"
+		(exclude_from_sim no)
+		(at 344.2 119.8 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+		)
+		(uuid "117efdf2-912b-51c6-ae33-f54515dee5eb")
+	)
+	(text "U7  STI9287C"
+		(exclude_from_sim no)
+		(at 354.6 71.68 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "12631adf-c29c-5f1f-8137-ef1bc89340dd")
+	)
+	(text "(U10.9 MTMS, R56 10k / R60)"
+		(exclude_from_sim no)
+		(at 20.8 160.38 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "12eeb0d0-9e42-5963-90c9-5a83333094f8")
+	)
+	(text "pm_indep.kicad_sch"
+		(exclude_from_sim no)
+		(at 203.4 177.75 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+				(color 114 56 158 1)
+			)
+			(justify right)
+		)
+		(uuid "13825920-4f48-58ab-a1de-8e0db75c5ffc")
+	)
+	(text "+BATT"
+		(exclude_from_sim no)
+		(at 89 78 0)
+		(effects
+			(font
+				(size 1.26 1.26)
+				(thickness 0.24)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+		)
+		(uuid "14ed8945-73b2-5f80-bf60-3520760318d2")
+	)
+	(text "J1  1S LiPo Cell"
+		(exclude_from_sim no)
+		(at 18.6 64.38 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "164d3c56-3a9e-5e79-bfde-76842025eddd")
+	)
+	(text "Touch: FPC1.1 (CH32V006)"
+		(exclude_from_sim no)
+		(at 276.6 89.7 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "167e1ff1-44c2-59f1-9c38-ad12514811b8")
+	)
+	(text "3.30 V"
+		(exclude_from_sim no)
+		(at 265 41.4 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.24)
+				(bold yes)
+				(color 24 86 175 1)
+			)
+		)
+		(uuid "174bd1a0-3ae0-5f3f-bc32-619b226c18c5")
+	)
+	(text "LDO_IN (p29) <- +3V3 via R52"
+		(exclude_from_sim no)
+		(at 276.6 114.25 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "18f962ac-5331-5edc-9d50-64da3d50b61d")
+	)
+	(text "(D1s)"
+		(exclude_from_sim no)
+		(at 344.2 124.4 0)
+		(effects
+			(font
+				(size 1.04 1.04)
+				(thickness 0.16)
+				(color 22 122 64 1)
+			)
+		)
+		(uuid "1c9766a0-67f9-5be7-933a-02cf0e52b272")
+	)
+	(text "ADC: R46+R45 200k / R34 60.4k"
+		(exclude_from_sim no)
+		(at 18.6 84.35 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "1d09319c-6f85-50cc-bf8a-713693a79182")
+	)
+	(text "T113 can be used in this design at the cost of extra power consumption drawn by the on-chip LDO (+3V3 -> 1.5 V)."
+		(exclude_from_sim no)
+		(at 18.6 198.8 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+				(thickness 0.24)
+				(bold yes)
+				(color 175 58 28 1)
+			)
+			(justify left)
+		)
+		(uuid "1e0111f4-4171-5bd4-9013-91333e3595ff")
+	)
+	(text "In the D1s default BOM, R49 / R52 / C140 / R13 are intentionally DNP."
+		(exclude_from_sim no)
+		(at 18.6 202.1 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.18)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "1e99eef6-19f2-5363-82bb-f50a949163f7")
+	)
+	(text "1.5 V"
+		(exclude_from_sim no)
+		(at 342 114.9 0)
+		(effects
+			(font
+				(size 1.06 1.06)
+				(thickness 0.16)
+				(color 114 56 158 1)
+			)
+		)
+		(uuid "2319e5b4-fea0-579c-af10-a7d8fe4a5efb")
+	)
+	(text "U2: VCC_DRAM0 (p48), DRAM1 (p49)"
+		(exclude_from_sim no)
+		(at 354.6 110.9 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "24abf5c0-1406-5583-b756-491d9bcfba1a")
+	)
+	(text "PD: Q4B via APP_CORE_DIS"
+		(exclude_from_sim no)
+		(at 20.8 156.2 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "2628c461-9707-54d3-bec3-1a059df98c50")
+	)
+	(text "U10 ESP32-C3FH4 Always-On"
+		(exclude_from_sim no)
+		(at 354.6 38.9 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.24)
+				(bold yes)
+				(color 24 86 175 1)
+			)
+			(justify left)
+		)
+		(uuid "27391029-3583-555b-9859-c9e2178e2784")
+	)
+	(text "+3V3 System Loads"
+		(exclude_from_sim no)
+		(at 276.6 71.68 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "27690ca4-074f-5813-bbba-322659cb0d5c")
+	)
+	(text "Clamp: D5 (1N5819WS) -> +SYS"
+		(exclude_from_sim no)
+		(at 20.8 152.02 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "294e1b41-e69a-539e-903e-30cb92f6e396")
+	)
+	(text "0R"
+		(exclude_from_sim no)
+		(at 47 187.7 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "296b2c28-9e79-564f-b3fb-237dd0e5b5dc")
+	)
+	(text "Input / Source"
+		(exclude_from_sim no)
+		(at 273.5 17.86 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "2b74e9f9-fd06-5a02-b3b4-d01072c4f5fd")
+	)
+	(text "L12"
+		(exclude_from_sim no)
+		(at 131.5 102.5 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.24)
+				(bold yes)
+				(color 185 92 12 1)
+			)
+			(justify left)
+		)
+		(uuid "2cb825bb-3eed-5ff9-ba8d-5c4cf44b7861")
+	)
+	(text "NC"
+		(exclude_from_sim no)
+		(at 47 193.1 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "2cbb259d-fb72-5c57-aa90-36e0342730c6")
+	)
+	(text "U4  TPS2116"
+		(exclude_from_sim no)
+		(at 276.6 32.38 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 24 86 175 1)
+			)
+			(justify left)
+		)
+		(uuid "2f014145-a460-5a7a-bcc5-4b566808f01b")
+	)
+	(text "Pin 3 / MP: GND"
+		(exclude_from_sim no)
+		(at 18.6 93.45 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "2fefb0f0-1c33-5fb7-8f7c-a9ef86445c67")
+	)
+	(text "Target 1.80 V  |  LX2 -> L8 1.5uH"
+		(exclude_from_sim no)
+		(at 180.6 115.8 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "312a9fba-607d-5a30-9e0d-0151f730bd10")
+	)
+	(text "Cff: C93 220pF  |  Out: C95/C109+"
+		(exclude_from_sim no)
+		(at 180.6 99.25 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "325ef211-45fa-56aa-b70c-ce5744b11d02")
+	)
+	(text "EN3 = APP_CORE_EN (~47 ms delay)"
+		(exclude_from_sim no)
+		(at 180.6 153.6 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "3435805c-e000-56c5-b05e-1dff1d4aab91")
+	)
+	(text "RC delay ~47 ms (D1s seq)"
+		(exclude_from_sim no)
+		(at 20.8 147.84 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "34432190-56f8-50b0-bd52-161c81033789")
+	)
+	(text "NC"
+		(exclude_from_sim no)
+		(at 88 187.7 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "357e720c-588e-5765-9eef-94fafa5bed91")
+	)
+	(text "ePASS NEXT — Power Tree"
+		(exclude_from_sim no)
+		(at 16 19.1 0)
+		(effects
+			(font
+				(size 3.3 3.3)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "38457b32-2945-59e6-bf2b-dde727119e0a")
+	)
+	(text "Primary NVDC System Rail"
+		(exclude_from_sim no)
+		(at 98.6 114.4 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+				(thickness 0.24)
+				(bold yes)
+				(color 185 92 12 1)
+			)
+			(justify left)
+		)
+		(uuid "39855866-6d22-5d50-a6a9-289f7b297349")
+	)
+	(text "SoC Variant"
+		(exclude_from_sim no)
+		(at 18.6 182.65 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "3d6552d6-92cc-5c1c-b619-15a0393c6feb")
+	)
+	(text "-> BAT_ADC (U10.5, 16.9 uA)"
+		(exclude_from_sim no)
+		(at 20.8 88.9 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "3dcc38db-b103-5bb2-b5c7-d102c9d41e32")
+	)
+	(text "R57 10k / R59 100k PD"
+		(exclude_from_sim no)
+		(at 20.8 133.8 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "3e8ac412-2493-5648-835c-2ea988251a53")
+	)
+	(text "BMC Always-On"
+		(exclude_from_sim no)
+		(at 371.5 17.86 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "3f04e4a9-167d-547d-b22f-96828e3e6199")
+	)
+	(text "T113 1.5V: LDOB via R49 0R"
+		(exclude_from_sim no)
+		(at 354.6 118.4 0)
+		(effects
+			(font
+				(size 1.26 1.26)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "3f8c330d-aee7-59a9-9d01-bb898fb60f94")
+	)
+	(text "+VCCESP (BMC)"
+		(exclude_from_sim no)
+		(at 354.6 32.38 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 24 86 175 1)
+			)
+			(justify left)
+		)
+		(uuid "415c5abb-1c67-53c2-8313-9287b71d785a")
+	)
+	(text "Pull-ups: RN3, RN4, R27"
+		(exclude_from_sim no)
+		(at 354.6 52.85 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "41becc55-0df1-5de7-925c-e3be2122e731")
+	)
+	(text "+VCCDRAM Source & Notes"
+		(exclude_from_sim no)
+		(at 123.5 182.65 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "4355c411-f6ed-52af-af7c-6a03a2e5cedd")
+	)
+	(text "VIN1"
+		(exclude_from_sim no)
+		(at 270 53.3 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+		)
+		(uuid "44b73f60-eaf9-528e-a0e6-ba495bbf3038")
+	)
+	(text "~QON <- D3 <- PWRBTN"
+		(exclude_from_sim no)
+		(at 98.6 70.52 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "4552f904-deb0-5b1e-bdac-40c7674a71b7")
+	)
+	(text "MAINSYS_EN -> U9 EN1 & EN2"
+		(exclude_from_sim no)
+		(at 18.6 117.08 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "4554e0f4-d313-5571-a887-57958c9cb4ec")
+	)
+	(text "In: C83 1uF   |   Out: C84 1uF"
+		(exclude_from_sim no)
+		(at 180.6 43.55 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "457805c7-afe7-5724-9b31-e27412f6ddb5")
+	)
+	(text "SW -> L12 (1.5uH) -> +SYS"
+		(exclude_from_sim no)
+		(at 98.6 51.55 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.24)
+				(bold yes)
+				(color 185 92 12 1)
+			)
+			(justify left)
+		)
+		(uuid "4582d589-c8df-513d-b620-438f666edee4")
+	)
+	(text "D1s  1.8V: +1V8 via R48 0R"
+		(exclude_from_sim no)
+		(at 354.6 114.65 0)
+		(effects
+			(font
+				(size 1.26 1.26)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "45968fa3-ea85-5f79-bf7d-839827495f14")
+	)
+	(text "NC"
+		(exclude_from_sim no)
+		(at 74 187.7 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "45f32cbc-a14b-5140-9444-e26e256e47be")
+	)
+	(text "L13 10uH -> D6 -> J4 LEDA"
+		(exclude_from_sim no)
+		(at 354.6 81.5 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "480fe939-85ae-5848-a8aa-a6234b6fc2d3")
+	)
+	(text "APP_CORE_EN  (EN3, ~47 ms RC delay)"
+		(exclude_from_sim no)
+		(at 126 155.6 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.24)
+				(bold yes)
+				(color 72 84 98 1)
+			)
+		)
+		(uuid "483d769e-bb49-5164-89a1-8be819630a33")
+	)
+	(text "+1V8  (1.80 V)"
+		(exclude_from_sim no)
+		(at 305 136.06 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+		)
+		(uuid "48a7ce90-74a0-5e67-8a3c-08967c0ac2a5")
+	)
+	(text "I_LED ~39.2 mA (Vfb 200mV)"
+		(exclude_from_sim no)
+		(at 354.6 89.7 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "49c4eb4d-c692-5d88-a220-82bde3b855fd")
+	)
+	(text "1.5 V SiP DDR3 from U2 LDOB_OUT (+3V3 -> LDO_IN)"
+		(exclude_from_sim no)
+		(at 123.5 193.1 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "4ded678a-2024-55cb-bc38-9ea23c531b93")
+	)
+	(text "C83 / C89 1uF"
+		(exclude_from_sim no)
+		(at 100.8 134.15 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+				(thickness 0.21)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "53464a68-3a8c-5821-b0e4-a93b28f5e5a2")
+	)
+	(text "ALWAYS-ON LDO"
+		(exclude_from_sim no)
+		(at 253.4 32.38 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 24 86 175 1)
+			)
+			(justify right)
+		)
+		(uuid "53804fae-e94d-54d3-8b97-24982b5fd82b")
+	)
+	(text "VIN2 = U8 3.30 V  (Fallback)"
+		(exclude_from_sim no)
+		(at 276.6 48.2 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.24)
+				(bold yes)
+				(color 24 86 175 1)
+			)
+			(justify left)
+		)
+		(uuid "54b49b78-0f84-51e8-8a84-8416a0690d45")
+	)
+	(text "CH1   +3V3"
+		(exclude_from_sim no)
+		(at 180.6 79.33 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "54e8a1ef-a796-5a4d-991e-b31ec277084f")
+	)
+	(text "MAIN BUS"
+		(exclude_from_sim no)
+		(at 157.4 108.38 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 185 92 12 1)
+			)
+			(justify right)
+		)
+		(uuid "570cfff1-b6bd-5a17-9455-19c86802572b")
+	)
+	(text "Storage: U5 NAND, Card1 TF"
+		(exclude_from_sim no)
+		(at 276.6 81.5 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "572725fe-7ddd-5927-a0b6-09425f4a63a8")
+	)
+	(text "Default ON (pulled up to +SYS)"
+		(exclude_from_sim no)
+		(at 18.6 112.9 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.24)
+				(bold yes)
+				(color 185 92 12 1)
+			)
+			(justify left)
+		)
+		(uuid "5af7d5ab-8e15-5fe6-83c1-37388a668d3c")
+	)
+	(text "Target 0.962 V  |  LX3 -> L7 1.5uH"
+		(exclude_from_sim no)
+		(at 180.6 149 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "5bacdf73-f25f-51a0-ad33-f6a14a2cfb33")
+	)
+	(text "R52*"
+		(exclude_from_sim no)
+		(at 266 101.56 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+		)
+		(uuid "5c200f4d-7a7a-5abb-a297-8dee6ec16e6c")
+	)
+	(text "Drives U4 VIN2  (Always-On)"
+		(exclude_from_sim no)
+		(at 180.6 48.2 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "5e7db15e-6f93-527f-a04c-9946069d966e")
+	)
+	(text "~3.5 - 4.4 V (cell / VBUS)"
+		(exclude_from_sim no)
+		(at 98.6 118.35 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "616150fc-cc47-5d65-a8f6-cd9449d13ebe")
+	)
+	(text "FB3: R36 60.4k / R37 100k"
+		(exclude_from_sim no)
+		(at 180.6 158.2 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "6178b0c9-772a-5b7e-bd34-7351b5859ddc")
+	)
+	(text "VDD3P3: via L10 (1.5 uH)"
+		(exclude_from_sim no)
+		(at 354.6 48.2 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "62330ffc-59e7-5b6f-aa00-404002935548")
+	)
+	(text "TS bias: R50 7.5k / R51 68k"
+		(exclude_from_sim no)
+		(at 18.6 79.8 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "638fd976-b138-58ec-bde5-8e2da1d0580d")
+	)
+	(text "Local decoupling: C92, C110 (10uF)  +  C113, C115, C117, C119, C121 (470nF)"
+		(exclude_from_sim no)
+		(at 276.6 166.5 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "64272f73-7b2b-59ea-b65f-97defbb6ab83")
+	)
+	(text "APP_CORE_EN -> U9 EN3 (+0V9)"
+		(exclude_from_sim no)
+		(at 18.6 139.48 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "650c455d-bd5e-5e73-97a8-35af3ebdcb1b")
+	)
+	(text "Charger / +SYS"
+		(exclude_from_sim no)
+		(at 321.5 17.86 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "65f033df-066b-5aa9-a9f0-eb6f4224a14a")
+	)
+	(text "Never turn WIFI on when system is Powered by XC6206!"
+		(exclude_from_sim no)
+		(at 276.6 57.5 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.24)
+				(bold yes)
+				(color 175 58 28 1)
+			)
+			(justify left)
+		)
+		(uuid "66210c98-1755-509e-91d0-25dab6e6cba0")
+	)
+	(text "ESD: D9 (D+/D-), D8 (SBU1/2)"
+		(exclude_from_sim no)
+		(at 18.6 51.75 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(thickness 0.21)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "668f7b36-4cce-5458-ad28-03897abaeed1")
+	)
+	(text "USB in: buck from +VBUS"
+		(exclude_from_sim no)
+		(at 98.6 55.9 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "677e7e1e-f5ac-546b-b8d3-6685fa50fd8d")
+	)
+	(text "Bulk: C134/C86-C88 10uF,"
+		(exclude_from_sim no)
+		(at 98.6 130.2 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+				(thickness 0.21)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "69a8a3f8-44d3-5c78-93e6-4d97e19d27b3")
+	)
+	(text "SoC Power BOM Option  —  D1s (Default) vs T113-S3/S4 (Compat)"
+		(exclude_from_sim no)
+		(at 18.6 177.75 0)
+		(effects
+			(font
+				(size 1.54 1.54)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "6b94ab79-9f43-5fe7-ae3a-0e847cd1f736")
+	)
+	(text "+SYS"
+		(exclude_from_sim no)
+		(at 166.5 63.06 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 185 92 12 1)
+			)
+		)
+		(uuid "6cee0166-153e-507e-948b-caba4cb866df")
+	)
+	(text "T113: place R13 240R on DZQ"
+		(exclude_from_sim no)
+		(at 354.6 122.15 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "6d37473c-bc56-580f-9105-8242bf3f175d")
+	)
+	(text "USB1  Type-C"
+		(exclude_from_sim no)
+		(at 18.6 32.38 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "6e4aa9d4-b9ed-5ce2-bf45-d1377ac949ac")
+	)
+	(text "0.962 V"
+		(exclude_from_sim no)
+		(at 411.4 151.48 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 22 122 64 1)
+			)
+			(justify right)
+		)
+		(uuid "70cdbd69-e4f3-58c7-a0d1-129e007e056f")
+	)
+	(text "Peak: BLE 80mA / WiFi 400mA"
+		(exclude_from_sim no)
+		(at 354.6 57.5 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "747bdb51-2057-58f8-9a59-6a607459c089")
+	)
+	(text "~INT: CHRG_IRQ -> U10.6"
+		(exclude_from_sim no)
+		(at 98.6 79.22 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "7615a291-1d48-59a7-8cd2-89fe149122e9")
+	)
+	(text "REGN: C135 4.7uF (NTC bias)"
+		(exclude_from_sim no)
+		(at 98.6 83.57 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "76ceda7f-91a4-5889-9bc4-3aa3a85ee27b")
+	)
+	(text "Direct: RTC, CPU, SPI, VDDA"
+		(exclude_from_sim no)
+		(at 354.6 43.55 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "783a9db8-eb77-5d82-b553-8d05d2be66b4")
+	)
+	(text "FB2: (R43 100k + R44 100k) / R39 100k"
+		(exclude_from_sim no)
+		(at 180.6 124.5 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "790241d7-5e37-5c31-b172-4df564478f78")
+	)
+	(text "PR1: (R64+R63 15k) / R62 10k Handover ~2.50V"
+		(exclude_from_sim no)
+		(at 276.6 52.85 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "7a70268b-5dd4-5607-a897-1d0f9568fa71")
+	)
+	(text "Buck Enable & Sequencing"
+		(exclude_from_sim no)
+		(at 18.6 106.88 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 72 84 98 1)
+			)
+			(justify left)
+		)
+		(uuid "7bb3ce57-5bbb-5619-869e-dd5cb1afe35f")
+	)
+	(text "+3V3"
+		(exclude_from_sim no)
+		(at 345 81.4 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+		)
+		(uuid "7bf9c060-1e64-55e8-ac0d-af897cde1979")
+	)
+	(text "+VCCDRAM (U2 DRAM)"
+		(exclude_from_sim no)
+		(at 354.6 105.88 0)
+		(effects
+			(font
+				(size 1.44 1.44)
+				(thickness 0.24)
+				(bold yes)
+				(color 20 118 128 1)
+			)
+			(justify left)
+		)
+		(uuid "7c48689a-d0cd-59e7-bf37-afee7522b7e4")
+	)
+	(text "+VBUS"
+		(exclude_from_sim no)
+		(at 89 41 0)
+		(effects
+			(font
+				(size 1.26 1.26)
+				(thickness 0.24)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+		)
+		(uuid "7caeefd5-fc72-57eb-8466-87fde36fdaaa")
+	)
+	(text "T113 Compat Only (D1s: OFF)"
+		(exclude_from_sim no)
+		(at 276.6 110.8 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "7d7f4b16-53b9-53da-8db5-12187d5127ee")
+	)
+	(text "0R"
+		(exclude_from_sim no)
+		(at 60.5 193.1 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "7da785f2-5122-500d-8d7a-5b0a3ffa81f8")
+	)
+	(text "J4 LEDK -> FB, R17 = 5.1R"
+		(exclude_from_sim no)
+		(at 354.6 85.6 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "7fe99fd8-006d-5e3c-9f78-c71b9a860a80")
+	)
+	(text "LDOA (p28) -> +1V8A, C140 1uF"
+		(exclude_from_sim no)
+		(at 276.6 117.7 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "81bb15eb-9a51-548a-ba35-4685fbeac509")
+	)
+	(text "Ctrl / T113 Only"
+		(exclude_from_sim no)
+		(at 371.5 22.66 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "81e10534-4bed-5c76-ba93-48e7ac043e63")
+	)
+	(text "T113-S3/S4"
+		(exclude_from_sim no)
+		(at 18.6 193.1 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "84121f03-8a6a-5021-ae7c-2129703f47a1")
+	)
+	(text "Cost: extra on-chip LDO loss"
+		(exclude_from_sim no)
+		(at 276.6 124.6 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.24)
+				(bold yes)
+				(color 175 58 28 1)
+			)
+			(justify left)
+		)
+		(uuid "84e84102-695f-5c22-a590-233934b41570")
+	)
+	(text "T113 OPT"
+		(exclude_from_sim no)
+		(at 329.4 105.88 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 114 56 158 1)
+			)
+			(justify right)
+		)
+		(uuid "8776d35d-de00-5cc6-9bd4-330ebe8557ab")
+	)
+	(text "Pin 1: BAT_TS (10k 3450K NTC)"
+		(exclude_from_sim no)
+		(at 18.6 75.25 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "8a9c1c09-7a07-547f-afce-c6853ea98b32")
+	)
+	(text "+3V3"
+		(exclude_from_sim no)
+		(at 266 70.06 0)
+		(effects
+			(font
+				(size 1.26 1.26)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+		)
+		(uuid "8b2d49ef-57dd-5dc9-9db5-7a9fe17231e0")
+	)
+	(text "EN PU (R32/R35), D5 clamp"
+		(exclude_from_sim no)
+		(at 100.8 126.25 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "8b6e0b6e-a59e-59fc-a1ae-efa280e60cfe")
+	)
+	(text "R52"
+		(exclude_from_sim no)
+		(at 74 182.65 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "8bc3ab4c-1e7f-580a-a9be-907e0aac7c3d")
+	)
+	(text "+SYS -> 3.30 V  (250 mA class)"
+		(exclude_from_sim no)
+		(at 180.6 38.9 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.24)
+				(bold yes)
+				(color 24 86 175 1)
+			)
+			(justify left)
+		)
+		(uuid "9043887c-3555-525b-b87e-cb2eeffc4d5b")
+	)
+	(text "PMID: C136 10uF | BTST: 47nF"
+		(exclude_from_sim no)
+		(at 98.6 87.92 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "918635c0-4670-5820-b790-edf4d0af5e6b")
+	)
+	(text "Backlight Boost (In: +3V3)"
+		(exclude_from_sim no)
+		(at 354.6 77.4 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "92e76867-2c71-5107-b894-61ac33d3f5e0")
+	)
+	(text "VIN2"
+		(exclude_from_sim no)
+		(at 265 46.5 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+				(thickness 0.17)
+				(color 86 94 106 1)
+			)
+		)
+		(uuid "93dace0a-8375-575c-b0f6-12791422f9b3")
+	)
+	(text "PU: R35 100k + C138 470nF"
+		(exclude_from_sim no)
+		(at 20.8 143.66 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "94244fb1-539c-5e72-9e76-7d699efac34a")
+	)
+	(text "2.5 A, ~40 mohm | MODE=+3V3"
+		(exclude_from_sim no)
+		(at 276.6 38.9 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "9485cf0b-afc1-5f93-9475-f4cd6b72a4eb")
+	)
+	(text "BL BOOST"
+		(exclude_from_sim no)
+		(at 411.4 71.68 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 114 56 158 1)
+			)
+			(justify right)
+		)
+		(uuid "980a2f5f-395e-5151-be46-f82ebb88029b")
+	)
+	(text "EN2 = MAINSYS_EN  (immediate)"
+		(exclude_from_sim no)
+		(at 180.6 120.15 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "995021b5-6231-5f07-85c8-827729649ea3")
+	)
+	(text "240R"
+		(exclude_from_sim no)
+		(at 104 193.1 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "99cbe5af-0bb2-588b-bd61-b26d13965bd3")
+	)
+	(text "VIN1 = +3V3  (Priority)"
+		(exclude_from_sim no)
+		(at 276.6 43.55 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "9ab57f8c-92dc-55a2-a7e9-acbc33f7ba2b")
+	)
+	(text "D1s  (Default)"
+		(exclude_from_sim no)
+		(at 18.6 187.7 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "9eba2df3-fe7d-516d-b524-29f582c2582a")
+	)
+	(text "1.8 V SiP DDR2 from U9 CH2 (+1V8); on-chip LDO OFF"
+		(exclude_from_sim no)
+		(at 123.5 187.7 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "9ec36fb3-dc89-5c76-824a-006dc0b8b58b")
+	)
+	(text "U1  BQ25601"
+		(exclude_from_sim no)
+		(at 98.6 32.38 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 185 92 12 1)
+			)
+			(justify left)
+		)
+		(uuid "a128c0b6-c619-5a18-a45b-6f634129c9de")
+	)
+	(text "EN: LCD_PWM (PG4), OVP 30V"
+		(exclude_from_sim no)
+		(at 354.6 93.8 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "a17cc562-2c0f-5890-83cf-18c57ab00a6f")
+	)
+	(text "5 V Sink (no PD) / Pseudo-OTG"
+		(exclude_from_sim no)
+		(at 18.6 38.7 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "a49e88dd-0661-58b7-9f3f-59024b9f5f7d")
+	)
+	(text "CH3   +0V9"
+		(exclude_from_sim no)
+		(at 180.6 143.13 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "a56510a2-8c37-5c14-b297-785101792d04")
+	)
+	(text "EN1 = MAINSYS_EN  (immediate)"
+		(exclude_from_sim no)
+		(at 180.6 89.95 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "a577d7ed-9c92-5826-9ff5-eb7485cdc78d")
+	)
+	(text "VDD_CORE0 / CORE1 (pins 116, 117)    |    VDD_SYS0 / SYS1 / SYS2 (pins 46, 51, 81)"
+		(exclude_from_sim no)
+		(at 276.6 157.4 0)
+		(effects
+			(font
+				(size 1.34 1.34)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "a6d0afbd-c4d7-53f4-99e2-baeb116a0092")
+	)
+	(text "Keeps BMC alive when U9 is OFF"
+		(exclude_from_sim no)
+		(at 180.6 52.85 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "a723422c-ddf0-5a28-9ffa-f683cdcba0aa")
+	)
+	(text "R13 (soc)"
+		(exclude_from_sim no)
+		(at 104 182.65 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "a90facd9-1226-5740-bf3c-300e18f400c1")
+	)
+	(text "MUX"
+		(exclude_from_sim no)
+		(at 335.4 32.38 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 24 86 175 1)
+			)
+			(justify right)
+		)
+		(uuid "ad80e44e-e696-5bb2-b2b1-b166e2203d0f")
+	)
+	(text "Feeds: U8 VI, U9 VIN1-3/VCC,"
+		(exclude_from_sim no)
+		(at 98.6 122.3 0)
+		(effects
+			(font
+				(size 1.38 1.38)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "ae478a56-763f-5083-80ec-d6022c8202c9")
+	)
+	(text "0R"
+		(exclude_from_sim no)
+		(at 74 193.1 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "b2f39738-00c3-5cae-8735-d1d04392f16c")
+	)
+	(text "VAC / VBUS <- +VBUS (USB)"
+		(exclude_from_sim no)
+		(at 98.6 42.85 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "b43d2648-0501-57d3-a98d-1ede337b41a4")
+	)
+	(text "1.80 V"
+		(exclude_from_sim no)
+		(at 253.4 110.13 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 22 122 64 1)
+			)
+			(justify right)
+		)
+		(uuid "b54e8ebe-47b5-5070-b4a0-530f2c7a2da6")
+	)
+	(text "Cff: C91 220pF  |  Out: C94/C122+"
+		(exclude_from_sim no)
+		(at 180.6 128.85 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "b7ae70b3-609d-5cf2-9fb2-cb82a854b411")
+	)
+	(text "PU: R32 100k to +SYS"
+		(exclude_from_sim no)
+		(at 20.8 121.26 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "ba87ef4b-cd61-5187-9fdf-e0231f8ac748")
+	)
+	(text "+0V9"
+		(exclude_from_sim no)
+		(at 265 155.4 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+		)
+		(uuid "bae65e02-8a0a-594c-81b2-2c955ea8c9b6")
+	)
+	(text "U8  XC6206P332MR"
+		(exclude_from_sim no)
+		(at 180.6 32.38 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 24 86 175 1)
+			)
+			(justify left)
+		)
+		(uuid "bba3b137-e4b5-5fc5-8aca-7670b8b9a23c")
+	)
+	(text "Gate: MAINSYS_DIS (U10.10)"
+		(exclude_from_sim no)
+		(at 20.8 129.62 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "bccbdaf3-3e39-5feb-9903-e65d2935f686")
+	)
+	(text "3 A Buck Charger + NVDC"
+		(exclude_from_sim no)
+		(at 98.6 38.5 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "c024bebb-39c7-5abc-915c-e5c1c03a9b37")
+	)
+	(text "R49"
+		(exclude_from_sim no)
+		(at 60.5 182.65 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "c17aa476-1b28-58fb-bb7a-2a3446a04adf")
+	)
+	(text "1.8 / 1.5V"
+		(exclude_from_sim no)
+		(at 411.4 105.88 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 20 118 128 1)
+			)
+			(justify right)
+		)
+		(uuid "c438dc6c-5469-5754-a9d5-1cc28b87d8a8")
+	)
+	(text "1.80 V"
+		(exclude_from_sim no)
+		(at 411.4 132.18 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 22 122 64 1)
+			)
+			(justify right)
+		)
+		(uuid "c555c5b4-3154-5b55-9849-095894e3454a")
+	)
+	(text "3.32 V"
+		(exclude_from_sim no)
+		(at 335.4 71.68 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 22 122 64 1)
+			)
+			(justify right)
+		)
+		(uuid "c6cf93c1-6326-5334-9625-b2ed5172c607")
+	)
+	(text "U2: VCC_LVDS, VCC_TVIN  (direct)"
+		(exclude_from_sim no)
+		(at 354.6 141.55 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "c6d70027-9b67-586f-bb55-9f5ba0c6c4aa")
+	)
+	(text "U2 On-Chip LDO"
+		(exclude_from_sim no)
+		(at 276.6 105.88 0)
+		(effects
+			(font
+				(size 1.46 1.46)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "c7d6d447-c68b-5739-83f2-c1e657478b7d")
+	)
+	(text "C140"
+		(exclude_from_sim no)
+		(at 88 182.65 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "c8879911-078f-5af4-bb32-04443b00e3b4")
+	)
+	(text "1.5 MHz, Vref 0.6 V, <6 W"
+		(exclude_from_sim no)
+		(at 256.2 71.95 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.18)
+				(color 22 122 64 1)
+			)
+			(justify right)
+		)
+		(uuid "caf4db79-8a82-57be-8565-eb47ecc6f6cf")
+	)
+	(text "R48"
+		(exclude_from_sim no)
+		(at 47 182.65 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "cb3f2d69-1a71-5232-b36e-f69b254e6d42")
+	)
+	(text "~CE = GND, PSEL = GND"
+		(exclude_from_sim no)
+		(at 98.6 66.17 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "cca77820-828d-5166-b5e7-42181516cf0e")
+	)
+	(text "R49* (T113)"
+		(exclude_from_sim no)
+		(at 342 110.2 0)
+		(effects
+			(font
+				(size 1.12 1.12)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+		)
+		(uuid "cfb33af1-d443-5cfa-9d6d-0a65551559c2")
+	)
+	(text "U9  EA3036C  —  3x 1 A Buck"
+		(exclude_from_sim no)
+		(at 178.2 71.95 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "d11695c0-d4c7-5a27-a51e-da0fd84bdf01")
+	)
+	(text "VIN"
+		(exclude_from_sim no)
+		(at 171 83.8 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.24)
+				(bold yes)
+				(color 185 92 12 1)
+			)
+		)
+		(uuid "d1bf70f6-789d-5d74-8f8a-6c8c958cdaa5")
+	)
+	(text "CTRL"
+		(exclude_from_sim no)
+		(at 79.4 106.88 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 72 84 98 1)
+			)
+			(justify right)
+		)
+		(uuid "d3bd127f-3a3e-5c73-94c1-796e3369630a")
+	)
+	(text "No USB: BATFET from cell"
+		(exclude_from_sim no)
+		(at 98.6 60.25 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "d57b6e97-5dd1-5597-916d-0a8d7409b1eb")
+	)
+	(text "I2C: BMC_I2C -> U10 GPIO8/9"
+		(exclude_from_sim no)
+		(at 98.6 74.87 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "d6ff24d2-1256-5138-b52e-203b8d71805c")
+	)
+	(text "NC"
+		(exclude_from_sim no)
+		(at 104 187.7 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "d8efd26a-8cbf-5058-9aeb-0a055b56f9b5")
+	)
+	(text "BL Boost / T113 Opt"
+		(exclude_from_sim no)
+		(at 321.5 22.66 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "d94af26c-cc64-5f7e-8001-c5063ee2ec43")
+	)
+	(text "Rev R0.6  |  Drawing-only reference (no electrical nets)  |  SoC: D1s (Default DDR2 1.8V) / T113-S3/S4 (Compat DDR3 1.5V)"
+		(exclude_from_sim no)
+		(at 16 24 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "d9b1cefb-eadb-50e4-9e47-663cc68bafc0")
+	)
+	(text "LDOB (p30) -> 1.5V via R49"
+		(exclude_from_sim no)
+		(at 276.6 121.15 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "daabd609-0dc8-51aa-b156-84a81246a0fc")
+	)
+	(text "U2: VCC_PLL, VCC_RTC, VDD18_DRAM"
+		(exclude_from_sim no)
+		(at 354.6 137.6 0)
+		(effects
+			(font
+				(size 1.22 1.22)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "dcc9b7f4-11aa-56dd-b258-f11906884baf")
+	)
+	(text "Pin 2: +BATT (4.4 V full)"
+		(exclude_from_sim no)
+		(at 18.6 70.7 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "e0b4173f-4374-5b66-8a5b-2da7a6c1f3e9")
+	)
+	(text "VBUS: A4/A9/B4/B9 -> +VBUS"
+		(exclude_from_sim no)
+		(at 18.6 43.05 0)
+		(effects
+			(font
+				(size 1.42 1.42)
+				(thickness 0.21)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "e69c0921-8b9d-571a-8431-6a77be89d88d")
+	)
+	(text "1 uF"
+		(exclude_from_sim no)
+		(at 88 193.1 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.24)
+				(bold yes)
+				(color 114 56 158 1)
+			)
+			(justify left)
+		)
+		(uuid "e781cfc4-d248-58da-9921-40f47ed97189")
+	)
+	(text "D1s: also drives +VCCDRAM via R48"
+		(exclude_from_sim no)
+		(at 180.6 133.2 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "e8dacc78-2a41-5fe7-a081-26dba690bc28")
+	)
+	(text "Direct"
+		(exclude_from_sim no)
+		(at 344.2 133.9 0)
+		(effects
+			(font
+				(size 1.06 1.06)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+		)
+		(uuid "ea7eab7d-e2a9-5e03-befe-353119d01ac5")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 411.4 32.38 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 24 86 175 1)
+			)
+			(justify right)
+		)
+		(uuid "ead3ea15-1076-5b57-8c83-53e9016493d1")
+	)
+	(text "Net  +SYS"
+		(exclude_from_sim no)
+		(at 98.6 108.38 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 185 92 12 1)
+			)
+			(justify left)
+		)
+		(uuid "ebf880b9-b50c-5c01-9fa0-ee20fa5f1be6")
+	)
+	(text "U2  +0V9  Core & System Domain"
+		(exclude_from_sim no)
+		(at 276.6 151.48 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "eceec80f-3151-5773-9ff8-576a3479b571")
+	)
+	(text "Display: J4.6 (VCI), J4.12"
+		(exclude_from_sim no)
+		(at 276.6 85.6 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "ee0110ec-ea1c-58d6-9735-affb46c750ce")
+	)
+	(text "PD: Q4A (2N7002DW)"
+		(exclude_from_sim no)
+		(at 20.8 125.44 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "eed6f4e2-67cd-5cf3-b739-1ea7ac3bfbc4")
+	)
+	(text "FB1: R41 68k / (R65 7.5k + R66 7.5k)"
+		(exclude_from_sim no)
+		(at 180.6 94.6 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.2)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "f1793ad5-65a2-5b40-a2e4-03b42c30f216")
+	)
+	(text "U9 Main Bucks"
+		(exclude_from_sim no)
+		(at 273.5 22.66 0)
+		(effects
+			(font
+				(size 1.28 1.28)
+				(thickness 0.19)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "f27a21ea-e7df-5b6e-be6a-d4cf40ecbdba")
+	)
+	(text "+1V8  Direct Loads"
+		(exclude_from_sim no)
+		(at 354.6 132.18 0)
+		(effects
+			(font
+				(size 1.44 1.44)
+				(thickness 0.24)
+				(bold yes)
+				(color 22 122 64 1)
+			)
+			(justify left)
+		)
+		(uuid "f39a9c30-74b8-551c-826d-99704bff9106")
+	)
+	(text "BI-DIR"
+		(exclude_from_sim no)
+		(at 79.4 64.38 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 180 42 42 1)
+			)
+			(justify right)
+		)
+		(uuid "f7905c94-8dac-5f65-88ff-33e593554684")
+	)
+	(text "0.962 V"
+		(exclude_from_sim no)
+		(at 253.4 143.13 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 22 122 64 1)
+			)
+			(justify right)
+		)
+		(uuid "fa7a938e-4d71-596a-80fa-e90596ac0b54")
+	)
+	(text "Sags at low cell; XC6202 1uA rec."
+		(exclude_from_sim no)
+		(at 180.6 57.5 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.21)
+				(color 86 94 106 1)
+			)
+			(justify left)
+		)
+		(uuid "fad96cec-a8ba-5013-bb8e-2464c8ad47a2")
+	)
+	(text "NVDC"
+		(exclude_from_sim no)
+		(at 157.4 32.38 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(thickness 0.18)
+				(color 185 92 12 1)
+			)
+			(justify right)
+		)
+		(uuid "fe24d1f2-1f78-5082-93a0-2c3586a614ab")
+	)
+	(polyline
+		(pts
+			(xy 266 86) (xy 272.49 86)
+		)
+		(stroke
+			(width 0.58)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "0f1293d1-9652-54e3-ac5d-6dbd4a8740c2")
+	)
+	(polyline
+		(pts
+			(xy 256 86) (xy 266 86)
+		)
+		(stroke
+			(width 0.62)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "11986006-67d5-5d20-8434-132bbdd025ed")
+	)
+	(polyline
+		(pts
+			(xy 18.6 136.22) (xy 79.4 136.22)
+		)
+		(stroke
+			(width 0.18)
+			(type dot)
+			(color 72 84 98 1)
+		)
+		(uuid "19b5e06c-089a-5d4b-8679-c7b61471f481")
+	)
+	(polyline
+		(pts
+			(xy 170.5 116.5) (xy 176.7 116.5)
+		)
+		(stroke
+			(width 0.38)
+			(type dash)
+			(color 72 84 98 1)
+		)
+		(uuid "1b58e91d-f8d3-56ba-9516-8d9bb591911b")
+	)
+	(polyline
+		(pts
+			(xy 266 86) (xy 266 99)
+		)
+		(stroke
+			(width 0.48)
+			(type dash)
+			(color 114 56 158 1)
+		)
+		(uuid "2e63612b-1343-515c-ada2-005e37c0a35c")
+	)
+	(polyline
+		(pts
+			(xy 336.5 136) (xy 336.5 122)
+		)
+		(stroke
+			(width 0.54)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "378c56c2-cf8a-54ef-b9a8-21b7202f662f")
+	)
+	(polyline
+		(pts
+			(xy 102 180.6) (xy 102 195.8)
+		)
+		(stroke
+			(width 0.14)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(uuid "3d691f4b-e13b-545a-a251-d25581bb7503")
+	)
+	(polyline
+		(pts
+			(xy 266 86) (xy 266 72.5)
+		)
+		(stroke
+			(width 0.54)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "3daae506-c018-5048-803a-379865017a80")
+	)
+	(polyline
+		(pts
+			(xy 256 136) (xy 294 136)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "422bdb03-b5d1-5acf-b9c6-620b57c9669a")
+	)
+	(polyline
+		(pts
+			(xy 338 46.5) (xy 350.49 46.5)
+		)
+		(stroke
+			(width 0.62)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(uuid "4305b9b2-b5ee-5884-9548-4b058145e994")
+	)
+	(polyline
+		(pts
+			(xy 45 180.6) (xy 45 195.8)
+		)
+		(stroke
+			(width 0.14)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(uuid "464cdcfb-e513-554e-b5d7-e31d6428f16d")
+	)
+	(polyline
+		(pts
+			(xy 16.2 195.8) (xy 205.8 195.8)
+		)
+		(stroke
+			(width 0.2)
+			(type dot)
+			(color 114 56 158 1)
+		)
+		(uuid "4695ec6b-fbfb-5b56-a34b-1e0832fd6894")
+	)
+	(polyline
+		(pts
+			(xy 266 55.5) (xy 272.49 55.5)
+		)
+		(stroke
+			(width 0.54)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "4706f795-3d3e-568d-919a-d93bcbd7ce2b")
+	)
+	(polyline
+		(pts
+			(xy 82 43.5) (xy 94.49 43.5)
+		)
+		(stroke
+			(width 0.58)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(uuid "52e49c48-c216-57e2-a3a2-a6db05e23a3f")
+	)
+	(polyline
+		(pts
+			(xy 365.5 22.6) (xy 370.1 22.6)
+		)
+		(stroke
+			(width 0.48)
+			(type dash)
+			(color 72 84 98 1)
+		)
+		(uuid "5c7da90f-bd69-5888-9152-5fbfb46f2866")
+	)
+	(polyline
+		(pts
+			(xy 256 158) (xy 272.49 158)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "5d36c839-3fd9-5ad9-8c6a-c441046b6240")
+	)
+	(polyline
+		(pts
+			(xy 98.6 62.77) (xy 157.4 62.77)
+		)
+		(stroke
+			(width 0.18)
+			(type dot)
+			(color 185 92 12 1)
+		)
+		(uuid "5de047a6-8477-59ac-9a93-c16e8c8f07af")
+	)
+	(polyline
+		(pts
+			(xy 266 104) (xy 266 115)
+		)
+		(stroke
+			(width 0.48)
+			(type dash)
+			(color 114 56 158 1)
+		)
+		(uuid "5fd9a20c-23fc-541f-a7ec-a5f3d3eda8c3")
+	)
+	(polyline
+		(pts
+			(xy 336.5 122) (xy 350.63 122)
+		)
+		(stroke
+			(width 0.54)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "6634e194-29d4-5391-8447-298db5ba1b4c")
+	)
+	(polyline
+		(pts
+			(xy 266 67.5) (xy 266 55.5)
+		)
+		(stroke
+			(width 0.54)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "6d3464c7-2104-5523-a0da-4ac8b2f5b4fb")
+	)
+	(polyline
+		(pts
+			(xy 166.5 60.5) (xy 166.5 46.5)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(uuid "6debe68e-33ad-58fe-b97a-ca09f7a0aabb")
+	)
+	(polyline
+		(pts
+			(xy 166.5 86) (xy 173.99 86)
+		)
+		(stroke
+			(width 0.62)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(uuid "71acc57b-984d-58a7-8bf5-7d7c5bfd457d")
+	)
+	(polyline
+		(pts
+			(xy 72 180.6) (xy 72 195.8)
+		)
+		(stroke
+			(width 0.14)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(uuid "7ace8a23-1ff5-5e71-8446-8e0ffde87ac3")
+	)
+	(polyline
+		(pts
+			(xy 166.5 46.5) (xy 176.49 46.5)
+		)
+		(stroke
+			(width 0.58)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(uuid "83d14517-a896-5fe6-a465-2ba5ea493a03")
+	)
+	(polyline
+		(pts
+			(xy 121.5 180.6) (xy 121.5 195.8)
+		)
+		(stroke
+			(width 0.14)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(uuid "8f0c743b-f60a-5314-b7f1-edb81fe90210")
+	)
+	(polyline
+		(pts
+			(xy 128 99.5) (xy 128 104.06)
+		)
+		(stroke
+			(width 0.62)
+			(type solid)
+			(color 185 92 12 1)
+		)
+		(uuid "9ca988e0-08c2-5b96-b86c-42e9a082c187")
+	)
+	(polyline
+		(pts
+			(xy 82 158) (xy 176.7 158)
+		)
+		(stroke
+			(width 0.38)
+			(type dash)
+			(color 72 84 98 1)
+		)
+		(uuid "a5cf16ee-0f4c-58a0-a50c-ea57c3194a3c")
+	)
+	(polyline
+		(pts
+			(xy 170.5 98.5) (xy 176.7 98.5)
+		)
+		(stroke
+			(width 0.38)
+			(type dash)
+			(color 72 84 98 1)
+		)
+		(uuid "b278197b-5e6e-5f89-9962-9f652c2a0644")
+	)
+	(polyline
+		(pts
+			(xy 338 84) (xy 350.49 84)
+		)
+		(stroke
+			(width 0.54)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "db7ef8db-3319-5936-b465-444083b83144")
+	)
+	(polyline
+		(pts
+			(xy 16 27.3) (xy 414 27.3)
+		)
+		(stroke
+			(width 0.26)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(uuid "dcceb0ed-ed66-5cd0-a53c-697f41e11daf")
+	)
+	(polyline
+		(pts
+			(xy 58.5 180.6) (xy 58.5 195.8)
+		)
+		(stroke
+			(width 0.14)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(uuid "e43129e3-d036-5612-89ed-5079addb95b7")
+	)
+	(polyline
+		(pts
+			(xy 332 112.5) (xy 350.63 112.5)
+		)
+		(stroke
+			(width 0.48)
+			(type dash)
+			(color 114 56 158 1)
+		)
+		(uuid "e46d1fc3-86a3-5012-85d1-db4bd64b0ee8")
+	)
+	(polyline
+		(pts
+			(xy 16.2 190.3) (xy 205.8 190.3)
+		)
+		(stroke
+			(width 0.16)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(uuid "e490b0e6-874c-58a7-a73c-9acd4fdd6851")
+	)
+	(polyline
+		(pts
+			(xy 256 44) (xy 272.49 44)
+		)
+		(stroke
+			(width 0.58)
+			(type solid)
+			(color 24 86 175 1)
+		)
+		(uuid "e551c5f9-ec88-5d6c-8646-9c41ea960097")
+	)
+	(polyline
+		(pts
+			(xy 86 180.6) (xy 86 195.8)
+		)
+		(stroke
+			(width 0.14)
+			(type solid)
+			(color 185 193 204 1)
+		)
+		(uuid "f5929654-5ee0-5e60-8eea-762e696d51f4")
+	)
+	(polyline
+		(pts
+			(xy 83.51 80.5) (xy 94.49 80.5)
+		)
+		(stroke
+			(width 0.58)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(uuid "f7e1074d-27f4-51df-9915-3658eb536a33")
+	)
+	(polyline
+		(pts
+			(xy 16.2 184.8) (xy 205.8 184.8)
+		)
+		(stroke
+			(width 0.22)
+			(type solid)
+			(color 114 56 158 1)
+		)
+		(uuid "f8ec89aa-83a0-5d0f-ac38-da85decd8fb7")
+	)
+	(polyline
+		(pts
+			(xy 316 136) (xy 350.49 136)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 22 122 64 1)
+		)
+		(uuid "fb95764c-2650-5ffe-b051-c1372df282dd")
+	)
+	(polyline
+		(pts
+			(xy 266 115) (xy 272.63 115)
+		)
+		(stroke
+			(width 0.48)
+			(type dash)
+			(color 114 56 158 1)
+		)
+		(uuid "fe197211-a761-58d6-bd7b-ab9922ebcb75")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

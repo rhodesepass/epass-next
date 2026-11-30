@@ -1,0 +1,146 @@
+(footprint "PJ-327E"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 7.0485 0.1905 90)
+		(layer "F.SilkS")
+		(uuid "7325ee96-5022-444f-ab8c-a4f30ac47cce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PJ-327E"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "47213f7a-6f64-48fc-8602-a842e371fc72")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6d9cc909-f6e8-41da-a8f5-ef39fc0f58e7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f188c960-15d4-49d5-a1e2-f9179a5b95a5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83760bbf-3bc5-4517-840a-50b6614eac70")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -6.3 -2.6)
+		(end 5.7 -2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d37efec2-f4b0-4b94-af25-6dc59a4d9cbe")
+	)
+	(fp_line
+		(start -6.3 2.6)
+		(end -6.3 -2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f556fb6e-4d6f-4397-b53c-3e3d00e36a41")
+	)
+	(fp_line
+		(start 5.7 -2.6)
+		(end 5.7 2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e56d9fe-c6f4-4c07-9a35-9ced65046d15")
+	)
+	(fp_line
+		(start 5.7 2.6)
+		(end -6.3 2.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fb6c0f48-b7f5-4257-8bb9-c9fd8a5c8d93")
+	)
+	(pad "R" smd rect
+		(at -0.7 3.95)
+		(size 1.8 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "78520f83-8454-4783-8c01-7d0aa70a54a0")
+	)
+	(pad "S" smd rect
+		(at -4.3 3.95)
+		(size 1.8 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "0927c0b3-840f-4476-a88a-067225ce5532")
+	)
+	(pad "S" smd rect
+		(at -3.55 -3.95)
+		(size 1.8 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "b4c24f13-02e2-4ee3-b76b-599cc9d1a4a3")
+	)
+	(pad "T" smd rect
+		(at 3.55 -3.95)
+		(size 1.8 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "1e6a9a5c-a3dc-4e26-ad9f-6aa5c0d70f1e")
+	)
+	(pad "TN" smd rect
+		(at 5.25 3.95)
+		(size 1.8 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "c62ea50f-c2e0-444b-8315-332e9d1c38e3")
+	)
+	(model "${KIPRJMOD}/../pcb_common/epass.3dshapes/PJ-327E.STEP"
+		(offset
+			(xyz -6 0 0.3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 0 -90)
+		)
+	)
+)

@@ -1,0 +1,1628 @@
+(footprint "QFP-128_14x14_Pitch0.4mm_EP6.4x6.4mm_ThermalVias"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -9.25 0)
+		(layer "F.SilkS")
+		(uuid "e97629b8-fea4-46df-a320-1bb4000a3a0a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "QFP-128_14x14_Pitch0.4mm_EP6.4x6.4mm_ThermalVias"
+		(at 0 9.25 0)
+		(layer "F.Fab")
+		(uuid "41e74ef8-071f-4a1e-b52b-bc8ca0987784")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1fa88555-7cce-42bb-a16b-c3cd122ef0c3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33cdf0b2-a786-4de1-a5da-83d3d970ae33")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "069c5e46-975e-49e8-9445-da2bd99de0fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -7.8 -7)
+		(end -7.6 -6.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1197e284-e30d-46c1-8d61-ce75550bea22")
+	)
+	(fp_line
+		(start -7.6 -6.6)
+		(end -7.4 -7)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "545eddef-ad40-4b7f-ae46-3279b2aa11fa")
+	)
+	(fp_line
+		(start -7.4 -7)
+		(end -7.8 -7)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "424c4988-b1fb-427b-821c-df694b2d7bb8")
+	)
+	(fp_line
+		(start -7.15 -7.15)
+		(end -7.15 -6.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f6fc0cc1-aa46-484d-b845-a48bd6dbf0f8")
+	)
+	(fp_line
+		(start -7.15 7.15)
+		(end -7.15 6.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "082fd6b4-0377-4972-a9e5-c2aab140ec0b")
+	)
+	(fp_line
+		(start -6.6 -7.15)
+		(end -7.15 -7.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "194160e9-2ab2-4678-a83d-f2a7fbed2ce5")
+	)
+	(fp_line
+		(start -6.6 7.15)
+		(end -7.15 7.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9274c69f-9399-40fd-8b29-774c446859f6")
+	)
+	(fp_line
+		(start 6.6 -7.15)
+		(end 7.15 -7.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "698d4df7-10e1-4141-81a5-8f3a9efb5a6f")
+	)
+	(fp_line
+		(start 6.6 7.15)
+		(end 7.15 7.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "31734ca0-d4c0-43ad-acb7-53213d9e271c")
+	)
+	(fp_line
+		(start 7.15 -7.15)
+		(end 7.15 -6.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2fd243ef-f787-41ff-b583-fa7b16dece17")
+	)
+	(fp_line
+		(start 7.15 7.15)
+		(end 7.15 6.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "94301170-0cb1-4c57-bd55-0675b5fa7626")
+	)
+	(fp_line
+		(start -8.5 -8.5)
+		(end 8.5 -8.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d6f78a38-ea6c-41e0-b702-61f4f5602f09")
+	)
+	(fp_line
+		(start -8.5 8.5)
+		(end -8.5 -8.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d32f6699-d3ae-476b-af24-f2d4096162ac")
+	)
+	(fp_line
+		(start 8.5 -8.5)
+		(end 8.5 8.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6de1210c-9654-4645-88ab-32255470433d")
+	)
+	(fp_line
+		(start 8.5 8.5)
+		(end -8.5 8.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4589da3c-548d-4181-9416-a63bbe26915d")
+	)
+	(fp_line
+		(start -7 -6)
+		(end -7 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "24e953d3-3c03-4404-842e-efdd4be5898f")
+	)
+	(fp_line
+		(start -7 7)
+		(end 7 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d9823b14-bdaf-446b-b756-8cbec66bccdc")
+	)
+	(fp_line
+		(start -6 -7)
+		(end -7 -6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "b19040fa-b625-4cc8-9bc2-0eb97c41843e")
+	)
+	(fp_line
+		(start 7 -7)
+		(end -6 -7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "fc45d62b-d67b-4d3d-be9c-188db6192b67")
+	)
+	(fp_line
+		(start 7 7)
+		(end 7 -7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a63f084a-d803-4e66-9d34-07371a948758")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5919a42e-1306-42b7-bc8d-800ab25da931")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" smd roundrect
+		(at -2.2125 -2.2125)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "c6d2d5cb-e978-4c32-9207-ef6d057d8e2e")
+	)
+	(pad "" smd roundrect
+		(at -2.2125 -0.7375)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "1a7a5eda-0128-4dfd-8652-5c9237622314")
+	)
+	(pad "" smd roundrect
+		(at -2.2125 0.7375)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "f7c2de4b-80b2-47d5-bd18-1d7c10c15f05")
+	)
+	(pad "" smd roundrect
+		(at -2.2125 2.2125)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "a357e84a-ba28-4eb3-bead-e7538ef7a83c")
+	)
+	(pad "" smd roundrect
+		(at -0.7375 -2.2125)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "f6ad3c73-ebd2-4217-b034-2f036785e9c9")
+	)
+	(pad "" smd roundrect
+		(at -0.7375 -0.7375)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "e147c4b7-abcb-4304-8f9d-4a445d31068a")
+	)
+	(pad "" smd roundrect
+		(at -0.7375 0.7375)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "15fd287d-08bb-45eb-8399-ca1583461b4a")
+	)
+	(pad "" smd roundrect
+		(at -0.7375 2.2125)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "655d494e-d51c-4f59-9e7b-0ffa4ab4a056")
+	)
+	(pad "" smd roundrect
+		(at 0.7375 -2.2125)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "e0d3d09e-26d5-4fec-beb6-6041938461d0")
+	)
+	(pad "" smd roundrect
+		(at 0.7375 -0.7375)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "a4d278af-4841-4abe-bf47-acc4f03ca848")
+	)
+	(pad "" smd roundrect
+		(at 0.7375 0.7375)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "2d6e2a92-791a-4448-bf67-e09eabeaaee9")
+	)
+	(pad "" smd roundrect
+		(at 0.7375 2.2125)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "0d7b28d6-ca3c-4f96-9314-744a9a79b210")
+	)
+	(pad "" smd roundrect
+		(at 2.2125 -2.2125)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "75a32048-820e-420f-bde1-e97f2af05913")
+	)
+	(pad "" smd roundrect
+		(at 2.2125 -0.7375)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "ab94b251-350a-40c8-84a0-a2babecd0501")
+	)
+	(pad "" smd roundrect
+		(at 2.2125 0.7375)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "05fcc79b-5203-4c57-b830-d916a689a124")
+	)
+	(pad "" smd roundrect
+		(at 2.2125 2.2125)
+		(size 1.239355 1.239355)
+		(layers "F.Paste")
+		(roundrect_rratio 0.201718)
+		(uuid "9c6e22b0-2861-4de1-adf2-4000dfd8eb27")
+	)
+	(pad "1" smd oval
+		(at -7.5 -6.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "d317217c-6c24-4a29-9238-7adb430a4b24")
+	)
+	(pad "2" smd oval
+		(at -7.5 -5.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "b97373a9-8eaf-424b-80b0-2b4d4b000f7c")
+	)
+	(pad "3" smd oval
+		(at -7.5 -5.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "4e3e002c-ac35-476b-8523-b640cfe7616d")
+	)
+	(pad "4" smd oval
+		(at -7.5 -5 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "544e137b-2d0b-42ec-b87c-08bd9e7697b0")
+	)
+	(pad "5" smd oval
+		(at -7.5 -4.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ac8c6de3-4977-47e1-b2e2-e853d3b96aa6")
+	)
+	(pad "6" smd oval
+		(at -7.5 -4.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "82186a8d-81ca-4ff1-b775-74e57c3fa626")
+	)
+	(pad "7" smd oval
+		(at -7.5 -3.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "472476cb-c886-4617-802d-782a8445b1a3")
+	)
+	(pad "8" smd oval
+		(at -7.5 -3.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "9d0fc4d5-9b9f-4795-bf7d-0f5eae77138d")
+	)
+	(pad "9" smd oval
+		(at -7.5 -3 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "5e9201ec-541c-43c7-b8c8-1bce5baccfdb")
+	)
+	(pad "10" smd oval
+		(at -7.5 -2.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "54ee3983-0343-46b5-aaec-d6fba7a1e1a1")
+	)
+	(pad "11" smd oval
+		(at -7.5 -2.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f48e9ecf-aa92-4da3-a9fb-2f85c8f80004")
+	)
+	(pad "12" smd oval
+		(at -7.5 -1.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "24654f2d-3831-419d-ba2d-c64ddde741da")
+	)
+	(pad "13" smd oval
+		(at -7.5 -1.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "6aa9e123-01a2-4253-a2fa-19cf49b7438d")
+	)
+	(pad "14" smd oval
+		(at -7.5 -1 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a627b5a8-9dfb-41aa-b819-0e9ad672dac0")
+	)
+	(pad "15" smd oval
+		(at -7.5 -0.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "b30bb32e-9bb3-4a15-989d-7f4a96fc3938")
+	)
+	(pad "16" smd oval
+		(at -7.5 -0.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "7d17a162-b09d-4fbd-a04b-92d349d683e0")
+	)
+	(pad "17" smd oval
+		(at -7.5 0.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "9208ca94-6caa-4552-911a-a14b7b83d839")
+	)
+	(pad "18" smd oval
+		(at -7.5 0.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "e86ca57f-663f-41a3-9c4e-2a357f3a569d")
+	)
+	(pad "19" smd oval
+		(at -7.5 1 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "6f7c7350-d9ec-4aaa-a1e5-cf9d5795425d")
+	)
+	(pad "20" smd oval
+		(at -7.5 1.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ae9def0b-8296-401b-a204-1f019738fac7")
+	)
+	(pad "21" smd oval
+		(at -7.5 1.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "12f1ce7c-ad0c-432a-9de6-bd84a0f19f78")
+	)
+	(pad "22" smd oval
+		(at -7.5 2.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "798e6b54-d8e8-40b6-88a4-29c1f4fd9b7f")
+	)
+	(pad "23" smd oval
+		(at -7.5 2.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "6794cde6-3abc-465b-930e-797840c49e84")
+	)
+	(pad "24" smd oval
+		(at -7.5 3 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f153de54-c508-4ab3-baf0-a1447845cc30")
+	)
+	(pad "25" smd oval
+		(at -7.5 3.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "9a9e068c-fbde-4efd-9deb-589c19d3f240")
+	)
+	(pad "26" smd oval
+		(at -7.5 3.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "7783993d-6928-4e72-8c12-0b9b8a98c46e")
+	)
+	(pad "27" smd oval
+		(at -7.5 4.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a39f2794-4462-4dc2-9091-d1a9ae770a99")
+	)
+	(pad "28" smd oval
+		(at -7.5 4.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ec9d66c0-90ff-4200-8351-3a2dd98f74ea")
+	)
+	(pad "29" smd oval
+		(at -7.5 5 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f09b07af-fce6-4ffd-9afa-fc29c51a1cee")
+	)
+	(pad "30" smd oval
+		(at -7.5 5.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "db0b652c-5381-4bb3-ad61-924e0c221bf4")
+	)
+	(pad "31" smd oval
+		(at -7.5 5.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "bae9aecd-3792-486b-9e4f-7998309bbe1e")
+	)
+	(pad "32" smd oval
+		(at -7.5 6.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "7907343a-6318-44ea-8736-90552ca592ba")
+	)
+	(pad "33" smd oval
+		(at -6.2 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "725cfa61-dad0-4091-8a52-cb34a9b30ed4")
+	)
+	(pad "34" smd oval
+		(at -5.8 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "819f126c-e561-4e34-a390-f24579f35328")
+	)
+	(pad "35" smd oval
+		(at -5.4 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a12073d4-12be-478d-905f-60e54b34eae4")
+	)
+	(pad "36" smd oval
+		(at -5 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "de32551d-768b-4101-8859-bea26c48943c")
+	)
+	(pad "37" smd oval
+		(at -4.6 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "9d4f5df1-a40a-4be2-9db0-d4ee6b723750")
+	)
+	(pad "38" smd oval
+		(at -4.2 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "96fe0b64-8194-448c-b5f8-e09555e2da8b")
+	)
+	(pad "39" smd oval
+		(at -3.8 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "cba0f5fc-549e-43f5-bc4f-d8c3a4cf0f30")
+	)
+	(pad "40" smd oval
+		(at -3.4 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "135faeed-38d1-4857-b2f2-448c5ba2d95c")
+	)
+	(pad "41" smd oval
+		(at -3 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "fd33d5b2-8047-4ccf-ba98-0bfa1f7c212c")
+	)
+	(pad "42" smd oval
+		(at -2.6 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "1d80d9f2-62e5-4442-90f7-829e144aa090")
+	)
+	(pad "43" smd oval
+		(at -2.2 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "1b72dac2-c933-4be8-b793-90eab0929d5b")
+	)
+	(pad "44" smd oval
+		(at -1.8 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "3d54197b-1385-4a15-8f8f-18a36fd71b84")
+	)
+	(pad "45" smd oval
+		(at -1.4 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "64033f5e-414f-4d43-a75a-34499b126309")
+	)
+	(pad "46" smd oval
+		(at -1 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "333d4f29-2420-46fb-98ad-766f900d2147")
+	)
+	(pad "47" smd oval
+		(at -0.6 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "31b6ca09-7dcf-4917-b1a8-ab795cd86eca")
+	)
+	(pad "48" smd oval
+		(at -0.2 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "76921866-9ede-4bb8-8c98-075593909406")
+	)
+	(pad "49" smd oval
+		(at 0.2 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "fd7592d5-33a6-478e-8400-7429bcfd7da3")
+	)
+	(pad "50" smd oval
+		(at 0.6 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "6c5fd4e7-f3d5-4708-8f7a-bd5c8203e9f3")
+	)
+	(pad "51" smd oval
+		(at 1 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c85e96e8-f89d-428d-a6ff-7f4ddbcb70d5")
+	)
+	(pad "52" smd oval
+		(at 1.4 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c6e2ef4c-4592-4355-bcc6-32d38b3b985b")
+	)
+	(pad "53" smd oval
+		(at 1.8 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "209960fe-8b84-46cc-abc8-cd64a3e70376")
+	)
+	(pad "54" smd oval
+		(at 2.2 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "51f9d3c6-48d1-4863-8617-b4fb52b1b781")
+	)
+	(pad "55" smd oval
+		(at 2.6 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "5062f857-50ef-490f-a019-741b6ab3fefc")
+	)
+	(pad "56" smd oval
+		(at 3 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "77041299-1444-4c85-ad66-44d72d7fbd2b")
+	)
+	(pad "57" smd oval
+		(at 3.4 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "26fb5480-9707-4c46-9582-17a0e280af80")
+	)
+	(pad "58" smd oval
+		(at 3.8 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f59e6b90-4b64-42c1-93a2-f636bcfc89d8")
+	)
+	(pad "59" smd oval
+		(at 4.2 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c7e02b13-accf-4c86-a5c3-6c1fa558d6b4")
+	)
+	(pad "60" smd oval
+		(at 4.6 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "726765f3-b45b-42d0-a6c0-88933a5aef5a")
+	)
+	(pad "61" smd oval
+		(at 5 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "e58496a8-816e-459f-9a00-3a2950e72f2a")
+	)
+	(pad "62" smd oval
+		(at 5.4 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "50f4599c-2425-48e6-9127-6dbc874c020e")
+	)
+	(pad "63" smd oval
+		(at 5.8 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "5d49a891-2786-4761-b1d4-90162c175da1")
+	)
+	(pad "64" smd oval
+		(at 6.2 7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "45ccf7b5-1ee7-47b7-bba2-8a5d324331d7")
+	)
+	(pad "65" smd oval
+		(at 7.5 6.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "83e59855-3265-4456-8235-f8ca675650df")
+	)
+	(pad "66" smd oval
+		(at 7.5 5.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "105f832b-802a-4c3c-b7d5-7fc705114bec")
+	)
+	(pad "67" smd oval
+		(at 7.5 5.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "db4ff20c-c650-4e9e-946f-45771aa2891d")
+	)
+	(pad "68" smd oval
+		(at 7.5 5 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "812594ec-2914-4b37-a154-b37bfeea9560")
+	)
+	(pad "69" smd oval
+		(at 7.5 4.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "8a55f369-363a-4590-bdbc-68878ebdff0b")
+	)
+	(pad "70" smd oval
+		(at 7.5 4.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "09d33aee-a653-432c-a477-b12897f1ea4a")
+	)
+	(pad "71" smd oval
+		(at 7.5 3.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "5b6b1a1c-ba07-4f84-92e7-aa33125c0d5e")
+	)
+	(pad "72" smd oval
+		(at 7.5 3.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "bb7553d7-673b-4b2e-8a64-f79ef42da222")
+	)
+	(pad "73" smd oval
+		(at 7.5 3 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "1b0c3a2b-dee2-4863-93db-1083fda69f37")
+	)
+	(pad "74" smd oval
+		(at 7.5 2.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c86d4281-3cf7-44fa-bd1e-e343197af36e")
+	)
+	(pad "75" smd oval
+		(at 7.5 2.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "75989e41-02be-474b-8dab-0273acab1b9f")
+	)
+	(pad "76" smd oval
+		(at 7.5 1.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "02fae5d6-4f8a-430a-9c10-53359541aeb8")
+	)
+	(pad "77" smd oval
+		(at 7.5 1.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "abcf0f19-ef9e-490e-99ab-6408ebaeb116")
+	)
+	(pad "78" smd oval
+		(at 7.5 1 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "ebbbbace-dd0e-4c81-9110-9822b2a53887")
+	)
+	(pad "79" smd oval
+		(at 7.5 0.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "17d2d827-726d-4e63-b145-73786dfe8548")
+	)
+	(pad "80" smd oval
+		(at 7.5 0.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "11d6278e-bdfb-4cd5-b40f-e44526ccdc3a")
+	)
+	(pad "81" smd oval
+		(at 7.5 -0.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "21f1b114-856c-4210-a796-174da384a012")
+	)
+	(pad "82" smd oval
+		(at 7.5 -0.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "48969f45-1551-4c37-998f-71e295852a65")
+	)
+	(pad "83" smd oval
+		(at 7.5 -1 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "649a8f0f-cbd8-4c01-831b-49b9f697c38d")
+	)
+	(pad "84" smd oval
+		(at 7.5 -1.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "3115dead-2b8a-40c3-bce3-e78894529eea")
+	)
+	(pad "85" smd oval
+		(at 7.5 -1.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "addf7efe-101c-4a67-939b-538b8cabaafb")
+	)
+	(pad "86" smd oval
+		(at 7.5 -2.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "66e831cb-e8b0-41ae-b518-ed8d9172f174")
+	)
+	(pad "87" smd oval
+		(at 7.5 -2.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a065b3de-c13f-4de6-9644-13fa3929102c")
+	)
+	(pad "88" smd oval
+		(at 7.5 -3 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "6f48f5b5-69a5-4647-9027-901055192c5e")
+	)
+	(pad "89" smd oval
+		(at 7.5 -3.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "dc52ed2f-dfe7-4a9e-b7a8-ac25a8d25089")
+	)
+	(pad "90" smd oval
+		(at 7.5 -3.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "0912609f-eacb-4692-93dc-03298926369d")
+	)
+	(pad "91" smd oval
+		(at 7.5 -4.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "18296a2d-d5e2-4dee-91f3-473a07404918")
+	)
+	(pad "92" smd oval
+		(at 7.5 -4.6 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "416b5284-1d5e-429d-b46c-afb7507072a6")
+	)
+	(pad "93" smd oval
+		(at 7.5 -5 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "228b89a2-aed0-4993-b550-ba28084d8d3a")
+	)
+	(pad "94" smd oval
+		(at 7.5 -5.4 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "997ec392-8aae-40ba-b846-44d4e6bb3b63")
+	)
+	(pad "95" smd oval
+		(at 7.5 -5.8 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "68a7bfeb-0b94-4ed1-a162-2d65b1594f93")
+	)
+	(pad "96" smd oval
+		(at 7.5 -6.2 90)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "88c78e17-10ce-4b9c-ac06-d94750e30746")
+	)
+	(pad "97" smd oval
+		(at 6.2 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "89a65889-b187-4b8b-be9a-15106785f093")
+	)
+	(pad "98" smd oval
+		(at 5.8 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "59157d40-4e09-4214-86f8-98a8cd21abc9")
+	)
+	(pad "99" smd oval
+		(at 5.4 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "2cd08570-cfbd-4b3e-b460-8e74bcbc47f2")
+	)
+	(pad "100" smd oval
+		(at 5 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "76b738a3-d577-4893-a470-396e038ee491")
+	)
+	(pad "101" smd oval
+		(at 4.6 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f4214554-e8a0-4656-beb2-c0b2d6b5ec2f")
+	)
+	(pad "102" smd oval
+		(at 4.2 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "e2b19943-400c-4c1a-bc5c-1911da76fd2c")
+	)
+	(pad "103" smd oval
+		(at 3.8 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "5c44914f-da1e-4e89-9f30-f1a213060e44")
+	)
+	(pad "104" smd oval
+		(at 3.4 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "bf40a776-39d9-4ee7-8fcc-3d122de45691")
+	)
+	(pad "105" smd oval
+		(at 3 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a701f9ae-44c6-4190-bcb4-751966891cb5")
+	)
+	(pad "106" smd oval
+		(at 2.6 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "991352bc-629e-405a-9c39-728f4be8b868")
+	)
+	(pad "107" smd oval
+		(at 2.2 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "3a159a34-ded5-4127-a4a1-74c6f5878eeb")
+	)
+	(pad "108" smd oval
+		(at 1.8 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c8e2765d-6f6b-4a52-9d53-ef40116f0ada")
+	)
+	(pad "109" smd oval
+		(at 1.4 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f8947ade-8907-4bef-be33-846cc79ffca1")
+	)
+	(pad "110" smd oval
+		(at 1 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "0e813e30-e0e3-4858-aa26-b1dccec91182")
+	)
+	(pad "111" smd oval
+		(at 0.6 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f0591704-1d65-43b7-b4a2-28bb54d05a6e")
+	)
+	(pad "112" smd oval
+		(at 0.2 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "d3038d8c-c35c-4316-beb0-3d910e5125d5")
+	)
+	(pad "113" smd oval
+		(at -0.2 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c3b337df-c8e2-4ae6-a344-0e66b436250e")
+	)
+	(pad "114" smd oval
+		(at -0.6 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f81d02b9-d7b8-4333-b2b3-228ad56f75e4")
+	)
+	(pad "115" smd oval
+		(at -1 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "73e24ccb-75ab-4545-90f4-993800ce4bab")
+	)
+	(pad "116" smd oval
+		(at -1.4 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "e5f99169-bfe0-4c4a-ad0d-14c704964d3b")
+	)
+	(pad "117" smd oval
+		(at -1.8 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "60ef1d18-a5b9-4057-9d5a-fb5edc607b9c")
+	)
+	(pad "118" smd oval
+		(at -2.2 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "5b2290b7-eac8-49b7-aaaa-5b2de7c3047b")
+	)
+	(pad "119" smd oval
+		(at -2.6 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "f58202a2-a04c-4fa8-ba86-5b8652bc180d")
+	)
+	(pad "120" smd oval
+		(at -3 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "5a0fc81b-95e9-4633-8431-1170ad7de444")
+	)
+	(pad "121" smd oval
+		(at -3.4 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "cbf06792-2bdd-4ad2-b660-1c0af6c80a7c")
+	)
+	(pad "122" smd oval
+		(at -3.8 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "90c43cde-c155-4213-b8a5-89460c831565")
+	)
+	(pad "123" smd oval
+		(at -4.2 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "1b2c4868-4969-4b60-bb38-8ae2110626c8")
+	)
+	(pad "124" smd oval
+		(at -4.6 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "c58f83af-e61e-49a8-9a64-7780b741c5f8")
+	)
+	(pad "125" smd oval
+		(at -5 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "613165ca-f2bc-4fc2-a366-48b28d041c45")
+	)
+	(pad "126" smd oval
+		(at -5.4 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "6cc92788-2dcc-49cb-8fca-75d0a2bb3f44")
+	)
+	(pad "127" smd oval
+		(at -5.8 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "da8a8ea5-c150-4172-aee3-35ebd750017c")
+	)
+	(pad "128" smd oval
+		(at -6.2 -7.5)
+		(size 0.25 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "24361be9-36b1-41f9-97c3-e3c3f7ee638e")
+	)
+	(pad "129" thru_hole circle
+		(at -2.95 -2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "b4e11402-e0ec-4ae1-a745-c8c40f253265")
+	)
+	(pad "129" thru_hole circle
+		(at -2.95 -1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "49b9a4eb-3b29-44b5-bad0-f3d3497787fa")
+	)
+	(pad "129" thru_hole circle
+		(at -2.95 0)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "832a97f2-8f52-4798-b269-1061535a2c4f")
+	)
+	(pad "129" thru_hole circle
+		(at -2.95 1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "88517a80-4f6d-4b92-999a-9b020f72a087")
+	)
+	(pad "129" thru_hole circle
+		(at -2.95 2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "f9d8a4b8-fbd5-4568-af74-4e4b2ea63363")
+	)
+	(pad "129" thru_hole circle
+		(at -1.475 -2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "4591d506-a2f7-4c35-aa97-247b949d9579")
+	)
+	(pad "129" thru_hole circle
+		(at -1.475 -1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "3b95294f-5512-4081-8370-4d64468b9be9")
+	)
+	(pad "129" thru_hole circle
+		(at -1.475 0)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "dcfc7229-ba38-4c13-957c-3ff3712ef4ba")
+	)
+	(pad "129" thru_hole circle
+		(at -1.475 1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "8cbb864a-e6bf-4eec-a285-64afbf9bd295")
+	)
+	(pad "129" thru_hole circle
+		(at -1.475 2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "cd64843e-5671-4f32-8384-a4d1ba6d0350")
+	)
+	(pad "129" thru_hole circle
+		(at 0 -2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "896827e0-e1ed-474e-a7e0-dc2224083074")
+	)
+	(pad "129" thru_hole circle
+		(at 0 -1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "2aaee606-0472-4b18-99c1-830b5e40bfe1")
+	)
+	(pad "129" thru_hole circle
+		(at 0 0)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "eb11451c-ae22-480e-bfe2-7221ed227ede")
+	)
+	(pad "129" smd rect
+		(at 0 0)
+		(size 6.4 6.4)
+		(property pad_prop_heatsink)
+		(layers "F.Cu" "F.Mask")
+		(zone_connect 2)
+		(uuid "a291c8f9-30bb-4a2f-8872-39c815d14017")
+	)
+	(pad "129" thru_hole circle
+		(at 0 1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "653911d4-6f13-4012-ba53-92ff9fae0655")
+	)
+	(pad "129" thru_hole circle
+		(at 0 2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "426ad95e-2027-4a64-b24e-98aa5fca883a")
+	)
+	(pad "129" thru_hole circle
+		(at 1.475 -2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "b39d7708-243e-4e22-9f3c-e2d831abbf8d")
+	)
+	(pad "129" thru_hole circle
+		(at 1.475 -1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "447a8d6b-7c67-4f90-8c58-9fa802b24961")
+	)
+	(pad "129" thru_hole circle
+		(at 1.475 0)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "c50b3867-43a4-4356-a7d1-00d00249bace")
+	)
+	(pad "129" thru_hole circle
+		(at 1.475 1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "d02fa6ed-3631-4cb9-b37d-fab1d5fe4a7b")
+	)
+	(pad "129" thru_hole circle
+		(at 1.475 2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "50085868-e3c9-4922-b4f4-17308dd18e83")
+	)
+	(pad "129" thru_hole circle
+		(at 2.95 -2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "f26a0bbf-fa98-4fa6-beec-2940e4fca85f")
+	)
+	(pad "129" thru_hole circle
+		(at 2.95 -1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "659c89c7-d563-44c8-b19b-f62dce562de5")
+	)
+	(pad "129" thru_hole circle
+		(at 2.95 0)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "7f4b9df3-0c1b-4aaa-b029-5036f7720c8c")
+	)
+	(pad "129" thru_hole circle
+		(at 2.95 1.475)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "731fec14-d758-431b-a999-c75f5d0b78ab")
+	)
+	(pad "129" thru_hole circle
+		(at 2.95 2.95)
+		(size 0.5 0.5)
+		(drill 0.3)
+		(property pad_prop_heatsink)
+		(layers "*.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu" "In7.Cu" "In8.Cu" "In9.Cu"
+			"In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu" "In15.Cu" "In16.Cu"
+			"In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu" "In22.Cu" "In23.Cu"
+			"In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu" "In29.Cu" "In30.Cu"
+		)
+		(remove_unused_layers no)
+		(uuid "fcf2bf11-7503-4bb3-b673-0e34ea343d64")
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-128_14x14mm_P0.4mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

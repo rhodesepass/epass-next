@@ -1,0 +1,156 @@
+(footprint "Jack_2.5mm_PJ-242"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 7.0485 0.1905 90)
+		(layer "F.SilkS")
+		(uuid "7325ee96-5022-444f-ab8c-a4f30ac47cce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Jack_2.5mm_PJ-242"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "47213f7a-6f64-48fc-8602-a842e371fc72")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6d9cc909-f6e8-41da-a8f5-ef39fc0f58e7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f188c960-15d4-49d5-a1e2-f9179a5b95a5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "83760bbf-3bc5-4517-840a-50b6614eac70")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -6.8 -2)
+		(end -5.4 2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "B.SilkS")
+		(uuid "82faf666-d2bc-4dcc-96ca-c70aaa9f60eb")
+	)
+	(fp_rect
+		(start -5.4 -2.6)
+		(end 5.4 2.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill none)
+		(layer "B.SilkS")
+		(uuid "68924a79-28f6-4f4c-a2da-604691a88f22")
+	)
+	(fp_rect
+		(start -6.8 -2)
+		(end -5.3 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Dwgs.User")
+		(uuid "f867886f-fd1d-4be4-a0c2-5639e9b15801")
+	)
+	(fp_rect
+		(start -5.3 -2.5)
+		(end 5.3 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Dwgs.User")
+		(uuid "7eb7de88-1d15-45e4-8b75-9ee0ef029853")
+	)
+	(pad "R" smd rect
+		(at 0 -3.4)
+		(size 1.8 1.5)
+		(layers "B.Cu" "B.Paste" "B.Mask")
+		(uuid "1e6a9a5c-a3dc-4e26-ad9f-6aa5c0d70f1e")
+	)
+	(pad "RN" smd rect
+		(at 3.8 -3.4)
+		(size 1.8 1.5)
+		(layers "B.Cu" "B.Paste" "B.Mask")
+		(uuid "61ade2cb-47ea-41b2-baf2-1ee16a5089b1")
+	)
+	(pad "S" smd rect
+		(at -3.8 -3.4)
+		(size 1.8 1.5)
+		(layers "B.Cu" "B.Paste" "B.Mask")
+		(uuid "b4c24f13-02e2-4ee3-b76b-599cc9d1a4a3")
+	)
+	(pad "S" smd rect
+		(at -3.8 3.4)
+		(size 1.8 1.5)
+		(layers "B.Cu" "B.Paste" "B.Mask")
+		(uuid "0927c0b3-840f-4476-a88a-067225ce5532")
+	)
+	(pad "T" smd rect
+		(at 0 3.4)
+		(size 1.8 1.5)
+		(layers "B.Cu" "B.Paste" "B.Mask")
+		(uuid "78520f83-8454-4783-8c01-7d0aa70a54a0")
+	)
+	(pad "TN" smd rect
+		(at 3.8 3.4)
+		(size 1.8 1.5)
+		(layers "B.Cu" "B.Paste" "B.Mask")
+		(uuid "c62ea50f-c2e0-444b-8315-332e9d1c38e3")
+	)
+	(model "${KIPRJMOD}/../pcb_common/epass.3dshapes/pj242.STEP"
+		(offset
+			(xyz -5.3 2.5 -1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)

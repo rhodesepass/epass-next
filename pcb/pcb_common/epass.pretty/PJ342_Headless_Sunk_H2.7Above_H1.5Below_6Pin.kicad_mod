@@ -1,0 +1,461 @@
+(footprint "PJ342_Headless_Sunk_H2.7Above_H1.5Below_6Pin"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "PJ342 headless sunk; body above F.Cu solder plane2.7/below1.5; reverse PCB top-view land pattern from user drawing. No mounting pegs. Board cutout must be designed on PCB; User.Drawings contains body projection only. Pin1/2 GND-MIC vendor variant unresolved.")
+	(tags "PJ342 3.5mm headless sunk reverse six pin")
+	(property "Reference" "REF**"
+		(at 6 -6.3 0)
+		(layer "F.SilkS")
+		(uuid "e077c908-7223-4753-a567-3760cc4c8926")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PJ342_Headless_Sunk_H2.7Above_H1.5Below_6Pin"
+		(at 6 6.3 0)
+		(layer "F.Fab")
+		(uuid "64a78991-6422-46bd-a4b6-84986778b939")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97a925b6-a97d-42e6-aea2-80f8ea1b52ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6e2e577b-c373-4f7d-bdd4-360f6570f447")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Orientation" "F.Cu solder; 2.7 above / 1.5 below"
+		(at 6 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3490c6cf-241e-4042-8189-456b2fbdf3a0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.45 -2.1)
+		(end -0.45 2.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "47c32058-9e1b-419d-b19b-b9f62fc2bdf4")
+	)
+	(fp_line
+		(start -0.45 0)
+		(end -1.15 -0.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "68428966-743e-4326-8772-078db17b1ecf")
+	)
+	(fp_line
+		(start -0.45 0)
+		(end -1.15 0.5)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "29990fbc-41bc-4701-bcf8-ff49b1ac23a5")
+	)
+	(fp_line
+		(start 0 -3.75)
+		(end 1.5 -3.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "fb84749b-b719-45d5-96d3-3739fa707d15")
+	)
+	(fp_line
+		(start 0 3.75)
+		(end 0 -3.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "af0377d2-b369-41eb-881e-149c50f3bb7e")
+	)
+	(fp_line
+		(start 1.5 -3.75)
+		(end 1.5 -3.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "7142dfa1-a8bb-441e-8b5b-3712819a74e2")
+	)
+	(fp_line
+		(start 1.5 -3.15)
+		(end 12 -3.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "e5506f25-047a-4cc0-9a68-72157563fae7")
+	)
+	(fp_line
+		(start 1.5 3.15)
+		(end 1.5 3.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "62d6cd31-9f11-4854-9329-73d90ffaed9e")
+	)
+	(fp_line
+		(start 1.5 3.75)
+		(end 0 3.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "5de9bbc6-e25f-4f3b-884d-9e5504e2c574")
+	)
+	(fp_line
+		(start 12 -3.15)
+		(end 12 3.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "cf62727b-ee4c-4ae7-85fe-637ddf1d37bf")
+	)
+	(fp_line
+		(start 12 3.15)
+		(end 1.5 3.15)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "76141fde-6539-480b-ab44-4e6eca8ee96f")
+	)
+	(fp_line
+		(start -0.3 -5.35)
+		(end 12.55 -5.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "B.CrtYd")
+		(uuid "798dbe85-74d8-40c6-91ee-efc5f2fb10cc")
+	)
+	(fp_line
+		(start -0.3 5.35)
+		(end -0.3 -5.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "B.CrtYd")
+		(uuid "df87b37e-dc6d-4663-8057-5d4c91a53be0")
+	)
+	(fp_line
+		(start 12.55 -5.35)
+		(end 12.55 5.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "B.CrtYd")
+		(uuid "4ffb5eee-8fd8-4157-b4b9-425cfed0ff8c")
+	)
+	(fp_line
+		(start 12.55 5.35)
+		(end -0.3 5.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "B.CrtYd")
+		(uuid "28b964ef-26bb-451d-a391-90dc56db99bd")
+	)
+	(fp_line
+		(start -0.3 -5.35)
+		(end 12.55 -5.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "661a36c3-1397-48a8-af0d-a579c01acb5b")
+	)
+	(fp_line
+		(start -0.3 5.35)
+		(end -0.3 -5.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "15485445-e1ae-4db2-b17e-8b55d3c71011")
+	)
+	(fp_line
+		(start 12.55 -5.35)
+		(end 12.55 5.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "50887037-d2e4-4fb2-8756-7e0d6df7e927")
+	)
+	(fp_line
+		(start 12.55 5.35)
+		(end -0.3 5.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6136cc0b-aa93-40a7-b082-b7d382ca30dd")
+	)
+	(fp_line
+		(start 0 -3.75)
+		(end 1.5 -3.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "108df1ff-2cfb-41fe-a466-ac4059529fc5")
+	)
+	(fp_line
+		(start 0 3.75)
+		(end 0 -3.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "198ce9e7-66bb-4930-9127-70a775dfaed1")
+	)
+	(fp_line
+		(start 1.5 -3.75)
+		(end 1.5 -3.15)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3afce782-ea8a-4c95-ba8a-02efe8b8bc51")
+	)
+	(fp_line
+		(start 1.5 -3.15)
+		(end 12 -3.15)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2df3f0f3-a388-4035-9d00-b23ef15ba3ac")
+	)
+	(fp_line
+		(start 1.5 3.15)
+		(end 1.5 3.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "1b30fd2b-82c2-49d8-9947-4401d090d641")
+	)
+	(fp_line
+		(start 1.5 3.75)
+		(end 0 3.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "295c0a3b-7b2a-4276-b825-bf8ea98bd0d4")
+	)
+	(fp_line
+		(start 12 -3.15)
+		(end 12 3.15)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "1061f38e-50de-40f1-b433-7fd42bcee5f1")
+	)
+	(fp_line
+		(start 12 3.15)
+		(end 1.5 3.15)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "326e0903-88d3-4e47-9d89-ba26deaabab1")
+	)
+	(fp_text user "BODY PROJECTION - ADD PCB CUTOUT"
+		(at 6 0 0)
+		(layer "Dwgs.User")
+		(uuid "d79df649-84c4-418e-9230-b87047d1a849")
+		(effects
+			(font
+				(size 0.55 0.55)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "1"
+		(at 2.75 -5.4 0)
+		(layer "F.Fab")
+		(uuid "d6109e9c-d735-4431-8e1c-192199f69119")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "2"
+		(at 2.75 5.4 0)
+		(layer "F.Fab")
+		(uuid "d13dbfc0-be2e-4ccb-8270-cb8fb2b20830")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "3"
+		(at 5.5 -5.4 0)
+		(layer "F.Fab")
+		(uuid "4148841f-a635-4aa7-a253-7bba57086866")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "4"
+		(at 9.3 5.4 0)
+		(layer "F.Fab")
+		(uuid "75f681f4-3a1c-45f9-adef-fb3a36ee9fe0")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "5"
+		(at 10.5 -5.4 0)
+		(layer "F.Fab")
+		(uuid "8e4e1328-5ea3-4537-aa8d-bec9352096c1")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "6"
+		(at 11.5 5.4 0)
+		(layer "F.Fab")
+		(uuid "f07fab7e-f1ab-4bf5-8e32-4d3c1251fa47")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "2" smd rect
+		(at 2.75 4.2)
+		(size 1.5 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f6a4bee3-44f3-4589-8ba5-3e204992713c")
+	)
+	(pad "3" smd rect
+		(at 9.3 4.2)
+		(size 1.5 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ca4b1182-f5e0-4567-b64f-97e4e53eddd1")
+	)
+	(pad "4" smd rect
+		(at 11.5 4.2)
+		(size 1.5 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4fcbea75-3ab8-40df-95b0-f156c91b591a")
+	)
+	(pad "5" smd rect
+		(at 2.75 -4.2)
+		(size 1.5 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "03b4dc7b-aa37-42f5-9c5d-3c707af0739f")
+	)
+	(pad "6" smd rect
+		(at 5.5 -4.2)
+		(size 1.5 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "297213b1-1bf2-4cc2-916a-3e902948060a")
+	)
+	(pad "7" smd rect
+		(at 10.5 -4.2)
+		(size 1.5 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2ccf2772-871e-449b-a6fa-f968a0d63ef5")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../pcb_common/epass.3dshapes/PJ342_Headless_Sunk_H2.7Above_H1.5Below_6Pin.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,14 @@
+(version 1)
+
+# U10 的 LNA 焊盘与同一封装内三块固定焊盘的间距小于射频走线间距。
+(rule "U10 LNA pad 1 to pad 2"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U10') && B.memberOfFootprint('U10') && A.Pad_Number == '1' && B.Pad_Number == '2' && A.NetClass == 'RF'")
+    (constraint clearance (min 0.25mm)))
+
+(rule "U10 LNA pad 1 to pad 32"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U10') && B.memberOfFootprint('U10') && A.Pad_Number == '1' && B.Pad_Number == '32' && A.NetClass == 'RF'")
+    (constraint clearance (min 0.299mm)))
+
+(rule "U10 LNA pad 1 to pad 33"
+    (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U10') && B.memberOfFootprint('U10') && A.Pad_Number == '1' && B.Pad_Number == '33' && A.NetClass == 'RF'")
+    (constraint clearance (min 0.20mm)))

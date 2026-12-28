@@ -6,12 +6,26 @@
 	(paper "User" 430 220)
 	(title_block
 		(title "ePASS NEXT")
-		(date "2026-11-30")
-		(rev "R0.6")
+		(date "2026-12-28")
+		(rev "R1.0")
 		(company "Copyright 2026 Sargon.T.C & RI Eng Dept.")
 		(comment 1 "Power Tree")
 	)
 	(lib_symbols)
+	(rectangle
+		(start 117 29.5)
+		(end 160 35.1)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 177 83 10 1)
+		)
+		(fill
+			(type color)
+			(color 255 231 200 1)
+		)
+		(uuid "0290a2fb-4404-41d0-8e15-62d1175fa63a")
+	)
 	(polyline
 		(pts
 			(xy 176.2 157.1) (xy 178 158) (xy 176.2 158.9) (xy 176.2 157.1)
@@ -84,6 +98,34 @@
 		)
 		(uuid "0c0dad9a-411d-57bd-afcf-07ec47c89f22")
 	)
+	(rectangle
+		(start 62 37)
+		(end 105 42.6)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 177 83 10 1)
+		)
+		(fill
+			(type color)
+			(color 255 231 200 1)
+		)
+		(uuid "1de580ae-4a55-4010-93f0-47586f317f54")
+	)
+	(rectangle
+		(start 16 77)
+		(end 105 82.6)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 255 222 222 1)
+		)
+		(uuid "22476930-b827-435b-b7e0-49252c5f2a6d")
+	)
 	(polyline
 		(pts
 			(xy 170.5 115.98) (xy 171.02 116.5) (xy 170.5 117.02) (xy 169.98 116.5) (xy 170.5 115.98)
@@ -112,20 +154,6 @@
 			(color 248 242 253 1)
 		)
 		(uuid "280c72a1-960a-5e37-b854-4ed1946b2ffe")
-	)
-	(rectangle
-		(start 16 29.5)
-		(end 82 35.1)
-		(stroke
-			(width 0.34)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(fill
-			(type color)
-			(color 249 224 224 1)
-		)
-		(uuid "28a2d782-5b28-5239-81f5-5a03149dcc7c")
 	)
 	(rectangle
 		(start 178 140.6)
@@ -157,18 +185,18 @@
 		(uuid "313dc01b-40e1-58a4-9910-00c90846070b")
 	)
 	(rectangle
-		(start 16 61.5)
-		(end 82 99.5)
+		(start 117 29.5)
+		(end 160 99.5)
 		(stroke
-			(width 0.34)
+			(width 0.32)
 			(type solid)
-			(color 180 42 42 1)
+			(color 177 83 10 1)
 		)
 		(fill
 			(type color)
-			(color 254 245 245 1)
+			(color 255 248 237 1)
 		)
-		(uuid "370760a9-fd45-5914-86db-89f361b3884f")
+		(uuid "36c0eb52-fe74-4038-9458-d56d2d5cebc8")
 	)
 	(rectangle
 		(start 96 105.5)
@@ -243,21 +271,6 @@
 	)
 	(polyline
 		(pts
-			(xy 93.9 42.45) (xy 96 43.5) (xy 93.9 44.55) (xy 93.9 42.45)
-		)
-		(stroke
-			(width 0.22)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(fill
-			(type color)
-			(color 180 42 42 1)
-		)
-		(uuid "4ec9a962-2b91-5220-97e1-cea9760cb1bc")
-	)
-	(polyline
-		(pts
 			(xy 350.1 111.55) (xy 352 112.5) (xy 350.1 113.45) (xy 350.1 111.55)
 		)
 		(stroke
@@ -299,6 +312,62 @@
 			(color 238 249 242 1)
 		)
 		(uuid "534e073a-c650-5799-8ba8-b467f43ace35")
+	)
+	(rectangle
+		(start 16 37)
+		(end 52 54)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 255 244 244 1)
+		)
+		(uuid "5437fc97-c157-4fb5-bb92-9fbc9d62d9b2")
+	)
+	(rectangle
+		(start 211 175)
+		(end 305 204.5)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 62 80 101 1)
+		)
+		(fill
+			(type color)
+			(color 244 247 250 1)
+		)
+		(uuid "5c629cda-46e8-4895-8129-debcf3f3d069")
+	)
+	(rectangle
+		(start 16 37)
+		(end 52 42.6)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 255 222 222 1)
+		)
+		(uuid "5df75e9f-d4a9-4d3b-87b6-67228ff9a3f3")
+	)
+	(rectangle
+		(start 16 56.5)
+		(end 52 62.1)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 255 222 222 1)
+		)
+		(uuid "65cd4490-18fe-448b-9396-6d5fbffa054b")
 	)
 	(rectangle
 		(start 274 29.5)
@@ -343,6 +412,20 @@
 		)
 		(uuid "7169c47b-ea99-55d9-bf9b-4860a77c969b")
 	)
+	(rectangle
+		(start 211 175)
+		(end 305 180.6)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 62 80 101 1)
+		)
+		(fill
+			(type color)
+			(color 223 231 241 1)
+		)
+		(uuid "7205517b-e74b-4060-9d19-cce07b2003ea")
+	)
 	(polyline
 		(pts
 			(xy 272.1 114.05) (xy 274 115) (xy 272.1 115.95) (xy 272.1 114.05)
@@ -357,20 +440,6 @@
 			(color 114 56 158 1)
 		)
 		(uuid "73069756-8bc6-5fa9-8794-337bd6870f02")
-	)
-	(rectangle
-		(start 16 29.5)
-		(end 82 57.5)
-		(stroke
-			(width 0.34)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(fill
-			(type color)
-			(color 254 245 245 1)
-		)
-		(uuid "73211038-0f4d-5123-8870-3e4ab0e7913f")
 	)
 	(polyline
 		(pts
@@ -444,6 +513,35 @@
 		)
 		(uuid "79705f1b-a461-5142-8160-408514a4f557")
 	)
+	(polyline
+		(pts
+			(xy 117 69.25) (xy 115 70.25) (xy 115 68.25) (xy 117 69.25)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 177 83 10 1)
+		)
+		(fill
+			(type color)
+			(color 177 83 10 1)
+		)
+		(uuid "8099ffe7-b392-4d08-a668-13dc40ee2c5b")
+	)
+	(polyline
+		(pts
+			(xy 117 38.6) (xy 111 38.6) (xy 111 34.1) (xy 33 34.1) (xy 33 36)
+		)
+		(stroke
+			(width 0.48)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8117edaa-d9af-4528-904d-f2c2e61f6ed3")
+	)
 	(rectangle
 		(start 274 149)
 		(end 414 170.5)
@@ -459,6 +557,34 @@
 		(uuid "85cfe8db-9ea2-5df2-b82b-c82f3d8731ee")
 	)
 	(rectangle
+		(start 62 37)
+		(end 105 73.5)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 177 83 10 1)
+		)
+		(fill
+			(type color)
+			(color 255 248 237 1)
+		)
+		(uuid "8bceceb3-2ca4-4081-ace7-48db36380f4c")
+	)
+	(rectangle
+		(start 16 77)
+		(end 105 99.5)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 255 244 244 1)
+		)
+		(uuid "8df161a0-1d4c-4301-9997-e52ec0f7d8ac")
+	)
+	(rectangle
 		(start 260.9 67.5)
 		(end 271.1 72.5)
 		(stroke
@@ -471,6 +597,36 @@
 			(color 238 249 242 1)
 		)
 		(uuid "8ef308f7-03ae-59df-8b95-b74bf2090713")
+	)
+	(polyline
+		(pts
+			(xy 62 46) (xy 60 47) (xy 60 45) (xy 62 46)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "91bdd8f0-bc7c-44a0-aa36-3318f2390063")
+	)
+	(polyline
+		(pts
+			(xy 62 65) (xy 60 66) (xy 60 64) (xy 62 65)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "933c6574-276e-4156-8f70-a5c750e84bb2")
 	)
 	(rectangle
 		(start 274 29.5)
@@ -514,6 +670,21 @@
 		)
 		(uuid "9a31a9da-0e34-510e-804a-c597080ae277")
 	)
+	(polyline
+		(pts
+			(xy 33 37) (xy 32 35) (xy 34 35) (xy 33 37)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "9aba6e08-5e19-455a-a3c4-96f838be3974")
+	)
 	(rectangle
 		(start 264 15)
 		(end 414 25.6)
@@ -527,21 +698,6 @@
 			(color 255 255 255 1)
 		)
 		(uuid "9bdad55d-e883-5c05-a529-be787b3e14ba")
-	)
-	(polyline
-		(pts
-			(xy 93.9 79.45) (xy 96 80.5) (xy 93.9 81.55) (xy 93.9 79.45)
-		)
-		(stroke
-			(width 0.22)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(fill
-			(type color)
-			(color 180 42 42 1)
-		)
-		(uuid "a06c7326-8e35-5fff-bafb-b3e46de0f6ac")
 	)
 	(rectangle
 		(start 352 103.5)
@@ -613,36 +769,6 @@
 		)
 		(uuid "bc2b718c-4187-5178-9ad6-9f95dc8e8810")
 	)
-	(polyline
-		(pts
-			(xy 84.1 79.45) (xy 82 80.5) (xy 84.1 81.55) (xy 84.1 79.45)
-		)
-		(stroke
-			(width 0.22)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(fill
-			(type color)
-			(color 180 42 42 1)
-		)
-		(uuid "bc30b03b-8c81-5a9e-a9b9-cd9ff7ad85ed")
-	)
-	(polyline
-		(pts
-			(xy 84.1119 42.3472) (xy 82.0119 43.3972) (xy 84.1119 44.4472) (xy 84.1119 42.3472)
-		)
-		(stroke
-			(width 0.22)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(fill
-			(type color)
-			(color 180 42 42 1)
-		)
-		(uuid "bf3e83cb-059b-4880-bb73-924cef8376e8")
-	)
 	(rectangle
 		(start 175.5 69)
 		(end 258.5 170.5)
@@ -671,6 +797,21 @@
 			(color 22 122 64 1)
 		)
 		(uuid "c131c176-e375-5560-8c6c-3f72ff4b8862")
+	)
+	(polyline
+		(pts
+			(xy 105 87) (xy 107 86) (xy 107 88) (xy 105 87)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "c1b6b40a-d8c7-45f2-84e4-18639081d58d")
 	)
 	(polyline
 		(pts
@@ -802,6 +943,20 @@
 		)
 		(uuid "cdcb494a-1d1b-5ccb-a266-6a2ce45f9bea")
 	)
+	(rectangle
+		(start 16 56.5)
+		(end 52 73.5)
+		(stroke
+			(width 0.32)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 255 244 244 1)
+		)
+		(uuid "d3c5cd25-1070-4e61-801d-6f15fd3ba8d7")
+	)
 	(polyline
 		(pts
 			(xy 271.9 54.45) (xy 274 55.5) (xy 271.9 56.55) (xy 271.9 54.45)
@@ -816,20 +971,6 @@
 			(color 22 122 64 1)
 		)
 		(uuid "d523a618-f5a1-530f-b5f9-be9be861d3c8")
-	)
-	(rectangle
-		(start 16 61.5)
-		(end 82 67.1)
-		(stroke
-			(width 0.34)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(fill
-			(type color)
-			(color 249 224 224 1)
-		)
-		(uuid "d5962bd8-7317-58fa-a837-095e4285c4cd")
 	)
 	(rectangle
 		(start 178 76.8)
@@ -915,20 +1056,6 @@
 			(color 246 248 251 1)
 		)
 		(uuid "e26ada2c-4ebe-50cc-8cb6-de5c5782614a")
-	)
-	(rectangle
-		(start 96 29.5)
-		(end 160 99.5)
-		(stroke
-			(width 0.34)
-			(type solid)
-			(color 185 92 12 1)
-		)
-		(fill
-			(type color)
-			(color 255 248 237 1)
-		)
-		(uuid "e69a8d4b-462c-512c-b827-84a7eb7fe9b5")
 	)
 	(polyline
 		(pts
@@ -1017,20 +1144,6 @@
 		(uuid "f3f75c22-8190-5b33-9989-08ab8452a6c8")
 	)
 	(rectangle
-		(start 96 29.5)
-		(end 160 35.1)
-		(stroke
-			(width 0.34)
-			(type solid)
-			(color 185 92 12 1)
-		)
-		(fill
-			(type color)
-			(color 252 231 198 1)
-		)
-		(uuid "f6794719-a83e-5872-b37a-818ff1415569")
-	)
-	(rectangle
 		(start 352 29.5)
 		(end 414 35.1)
 		(stroke
@@ -1043,6 +1156,21 @@
 			(color 212 229 251 1)
 		)
 		(uuid "fc4fbbc8-2e1a-5c95-b464-97beb34a7929")
+	)
+	(polyline
+		(pts
+			(xy 117 87) (xy 115 88) (xy 115 86) (xy 117 87)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(fill
+			(type color)
+			(color 180 42 42 1)
+		)
+		(uuid "fc9797f1-4d36-42b9-adf0-14f1ce134a69")
 	)
 	(rectangle
 		(start 178 76.8)
@@ -1086,20 +1214,21 @@
 		)
 		(uuid "ff009734-1cf6-51a1-82bd-840766261051")
 	)
-	(text "CC1/2: R11 / R14 = 5.1k Rd"
+	(text "First valid input wins"
 		(exclude_from_sim no)
-		(at 18.6 47.4 0)
+		(at 64 59.95 0)
 		(effects
 			(font
-				(size 1.42 1.42)
-				(thickness 0.21)
-				(color 26 30 36 1)
+				(size 1.32 1.32)
+				(thickness 0.23)
+				(bold yes)
+				(color 177 83 10 1)
 			)
 			(justify left)
 		)
-		(uuid "02ce2880-f476-56e1-a5db-eb720557c2ce")
+		(uuid "001659a4-0f0e-46d5-971a-155130fb5733")
 	)
-	(text "PU: RN1/2, R22, R58 | U6 DNP"
+	(text "Pull-ups: RN1, RN2, R22, R54 (APP_RESET)"
 		(exclude_from_sim no)
 		(at 276.6 93.8 0)
 		(effects
@@ -1111,6 +1240,19 @@
 			(justify left)
 		)
 		(uuid "06952ce5-5b90-5517-bcdd-572e5ee54477")
+	)
+	(text "CE active low, tied to GND"
+		(exclude_from_sim no)
+		(at 119 51.77 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "06ebf548-de40-4b97-adcf-13bbdf8ee943")
 	)
 	(text "MAINSYS_EN  (EN1, EN2)"
 		(exclude_from_sim no)
@@ -1179,7 +1321,21 @@
 		)
 		(uuid "098930ab-130a-5ea6-af79-2b786c33c81b")
 	)
-	(text "Starts ~47 ms after +3V3 / +1V8 (R35 100k + C138 470nF RC delay on EN3, D5 discharge clamp)"
+	(text "OTG   +VBUS_BQ to USB1 via Q10A/B (ACDRV2)"
+		(exclude_from_sim no)
+		(at 35 31.4 0)
+		(effects
+			(font
+				(size 1.43 1.43)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "0a2ec440-8615-469c-aadb-36697c265c85")
+	)
+	(text "EN3 follows RN5B / C138 (47 ms time constant) unless Q4B holds APP_CORE_EN low. D5 clamps to +SYS."
 		(exclude_from_sim no)
 		(at 276.6 161.95 0)
 		(effects
@@ -1205,19 +1361,6 @@
 		)
 		(uuid "0c3820c4-912b-5b52-8730-828ff1b256dc")
 	)
-	(text "INPUT"
-		(exclude_from_sim no)
-		(at 79.4 32.38 0)
-		(effects
-			(font
-				(size 1.18 1.18)
-				(thickness 0.18)
-				(color 180 42 42 1)
-			)
-			(justify right)
-		)
-		(uuid "0c9b816f-e544-5a45-acf8-f0a08dad8f46")
-	)
 	(text "CH2   +1V8"
 		(exclude_from_sim no)
 		(at 180.6 110.13 0)
@@ -1231,19 +1374,6 @@
 			(justify left)
 		)
 		(uuid "0e8c2de0-34e8-5051-a2e8-bdee173bb835")
-	)
-	(text "BAT <-> +BATT (1S LiPo)"
-		(exclude_from_sim no)
-		(at 98.6 47.2 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "0f6f6be9-e9ae-5182-85e4-23022bbbff90")
 	)
 	(text "+VCCESP"
 		(exclude_from_sim no)
@@ -1285,7 +1415,7 @@
 		)
 		(uuid "12631adf-c29c-5f1f-8137-ef1bc89340dd")
 	)
-	(text "(U10.9 MTMS, R56 10k / R60)"
+	(text "U10.25 GPIO18, R56 10k / RN5C"
 		(exclude_from_sim no)
 		(at 20.8 160.38 0)
 		(effects
@@ -1311,34 +1441,34 @@
 		)
 		(uuid "13825920-4f48-58ab-a1de-8e0db75c5ffc")
 	)
-	(text "+BATT"
+	(text "R92 (GPIO10): 4.40 V option for verified packs only. Default: 4.20 V."
 		(exclude_from_sim no)
-		(at 89 78 0)
+		(at 213.5 188.35 0)
 		(effects
 			(font
-				(size 1.26 1.26)
-				(thickness 0.24)
+				(size 1.35 1.35)
+				(thickness 0.23)
 				(bold yes)
-				(color 180 42 42 1)
-			)
-		)
-		(uuid "14ed8945-73b2-5f80-bf60-3520760318d2")
-	)
-	(text "J1  1S LiPo Cell"
-		(exclude_from_sim no)
-		(at 18.6 64.38 0)
-		(effects
-			(font
-				(size 1.6 1.6)
-				(thickness 0.24)
-				(bold yes)
-				(color 180 42 42 1)
+				(color 26 77 155 1)
 			)
 			(justify left)
 		)
-		(uuid "164d3c56-3a9e-5e79-bfde-76842025eddd")
+		(uuid "1483ec2c-c454-4eb2-932e-3997bdefea55")
 	)
-	(text "Touch: FPC1.1 (CH32V006)"
+	(text "U12   HUSB320 CC"
+		(exclude_from_sim no)
+		(at 18 49.78 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "15092397-d9b7-4dfd-aab7-249bdd41afba")
+	)
+	(text "U4 VIN1 / MODE, U7 VIN  |  U6 DNP"
 		(exclude_from_sim no)
 		(at 276.6 89.7 0)
 		(effects
@@ -1389,20 +1519,7 @@
 		)
 		(uuid "1c9766a0-67f9-5be7-933a-02cf0e52b272")
 	)
-	(text "ADC: R46+R45 200k / R34 60.4k"
-		(exclude_from_sim no)
-		(at 18.6 84.35 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-				(thickness 0.21)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "1d09319c-6f85-50cc-bf8a-713693a79182")
-	)
-	(text "T113 can be used in this design at the cost of extra power consumption drawn by the on-chip LDO (+3V3 -> 1.5 V)."
+	(text "T113 uses the on-chip LDO to supply 1.5 V from +3V3, increasing power dissipation."
 		(exclude_from_sim no)
 		(at 18.6 198.8 0)
 		(effects
@@ -1428,6 +1545,20 @@
 			(justify left)
 		)
 		(uuid "1e99eef6-19f2-5363-82bb-f50a949163f7")
+	)
+	(text "BAT"
+		(exclude_from_sim no)
+		(at 107 84 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "21449ad3-f726-4607-aaca-b3dcfb945754")
 	)
 	(text "1.5 V"
 		(exclude_from_sim no)
@@ -1467,6 +1598,19 @@
 			(justify left)
 		)
 		(uuid "2628c461-9707-54d3-bec3-1a059df98c50")
+	)
+	(text "QON via D3 from PWRBTN (key or Q6)"
+		(exclude_from_sim no)
+		(at 119 56.16 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "26647fb0-23a2-406c-bedf-dd77defa447d")
 	)
 	(text "U10 ESP32-C3FH4 Always-On"
 		(exclude_from_sim no)
@@ -1536,7 +1680,20 @@
 		)
 		(uuid "2b74e9f9-fd06-5a02-b3b4-d01072c4f5fd")
 	)
-	(text "L12"
+	(text "VBUS 2x10u + 100n"
+		(exclude_from_sim no)
+		(at 119 47.38 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "2c3d3459-a9c5-42b5-aeb2-cd89a1236f79")
+	)
+	(text "SYS"
 		(exclude_from_sim no)
 		(at 131.5 102.5 0)
 		(effects
@@ -1577,18 +1734,31 @@
 		)
 		(uuid "2f014145-a460-5a7a-bcc5-4b566808f01b")
 	)
-	(text "Pin 3 / MP: GND"
+	(text "Gate resistors: R84 / R85, 294R"
 		(exclude_from_sim no)
-		(at 18.6 93.45 0)
+		(at 64 55.3 0)
 		(effects
 			(font
-				(size 1.4 1.4)
-				(thickness 0.21)
-				(color 86 94 106 1)
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
 			)
 			(justify left)
 		)
-		(uuid "2fefb0f0-1c33-5fb7-8f7c-a9ef86445c67")
+		(uuid "3006139c-8528-453b-bfb6-8463c6d41a48")
+	)
+	(text "R50 7.5k / R51 68k"
+		(exclude_from_sim no)
+		(at 119 95.67 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "306e00b4-7f21-4140-9110-990a32401ead")
 	)
 	(text "Target 1.80 V  |  LX2 -> L8 1.5uH"
 		(exclude_from_sim no)
@@ -1617,7 +1787,7 @@
 		)
 		(uuid "325ef211-45fa-56aa-b70c-ce5744b11d02")
 	)
-	(text "EN3 = APP_CORE_EN (~47 ms delay)"
+	(text "EN3 = APP_CORE_EN (RC = 47 ms)"
 		(exclude_from_sim no)
 		(at 180.6 153.6 0)
 		(effects
@@ -1630,7 +1800,7 @@
 		)
 		(uuid "3435805c-e000-56c5-b05e-1dff1d4aab91")
 	)
-	(text "RC delay ~47 ms (D1s seq)"
+	(text "RC = 47 ms (D1s seq)"
 		(exclude_from_sim no)
 		(at 20.8 147.84 0)
 		(effects
@@ -1656,6 +1826,20 @@
 			(justify left)
 		)
 		(uuid "357e720c-588e-5765-9eef-94fafa5bed91")
+	)
+	(text "+VBUS   /   5 V"
+		(exclude_from_sim no)
+		(at 18 45.6 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "3784c67c-7ff7-4184-b375-f78abc84001c")
 	)
 	(text "ePASS NEXT — Power Tree"
 		(exclude_from_sim no)
@@ -1685,6 +1869,19 @@
 		)
 		(uuid "39855866-6d22-5d50-a6a9-289f7b297349")
 	)
+	(text "PMID 2x10u + 100n"
+		(exclude_from_sim no)
+		(at 119 78.11 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "3bfefa42-897a-40e5-a70a-5215d1b6386d")
+	)
 	(text "SoC Variant"
 		(exclude_from_sim no)
 		(at 18.6 182.65 0)
@@ -1699,20 +1896,7 @@
 		)
 		(uuid "3d6552d6-92cc-5c1c-b619-15a0393c6feb")
 	)
-	(text "-> BAT_ADC (U10.5, 16.9 uA)"
-		(exclude_from_sim no)
-		(at 20.8 88.9 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 86 94 106 1)
-			)
-			(justify left)
-		)
-		(uuid "3dcc38db-b103-5bb2-b5c7-d102c9d41e32")
-	)
-	(text "R57 10k / R59 100k PD"
+	(text "R57 10k / RN5A 100k PD"
 		(exclude_from_sim no)
 		(at 20.8 133.8 0)
 		(effects
@@ -1725,7 +1909,7 @@
 		)
 		(uuid "3e8ac412-2493-5648-835c-2ea988251a53")
 	)
-	(text "BMC Always-On"
+	(text "BMC / Key Power"
 		(exclude_from_sim no)
 		(at 371.5 17.86 0)
 		(effects
@@ -1752,7 +1936,20 @@
 		)
 		(uuid "3f8c330d-aee7-59a9-9d01-bb898fb60f94")
 	)
-	(text "+VCCESP (BMC)"
+	(text "VBUS = +VBUS_BQ"
+		(exclude_from_sim no)
+		(at 119 69.33 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "3fe7b4b5-fda5-4b2c-864d-c5cc273ffa4e")
+	)
+	(text "+VCCESP (U10, U12, Q9)"
 		(exclude_from_sim no)
 		(at 354.6 32.38 0)
 		(effects
@@ -1766,9 +1963,9 @@
 		)
 		(uuid "415c5abb-1c67-53c2-8313-9287b71d785a")
 	)
-	(text "Pull-ups: RN3, RN4, R27"
+	(text "Pull-ups: RN4, R27, R83"
 		(exclude_from_sim no)
-		(at 354.6 52.85 0)
+		(at 354.6 51.5 0)
 		(effects
 			(font
 				(size 1.34 1.34)
@@ -1778,6 +1975,20 @@
 			(justify left)
 		)
 		(uuid "41becc55-0df1-5de7-925c-e3be2122e731")
+	)
+	(text "OUT   +VBUS_BQ"
+		(exclude_from_sim no)
+		(at 64 69.25 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.23)
+				(bold yes)
+				(color 177 83 10 1)
+			)
+			(justify left)
+		)
+		(uuid "4268d409-1dac-4cf2-bd7b-47b0d0fe501d")
 	)
 	(text "+VCCDRAM Source & Notes"
 		(exclude_from_sim no)
@@ -1806,19 +2017,6 @@
 		)
 		(uuid "44b73f60-eaf9-528e-a0e6-ba495bbf3038")
 	)
-	(text "~QON <- D3 <- PWRBTN"
-		(exclude_from_sim no)
-		(at 98.6 70.52 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "4552f904-deb0-5b1e-bdac-40c7674a71b7")
-	)
 	(text "MAINSYS_EN -> U9 EN1 & EN2"
 		(exclude_from_sim no)
 		(at 18.6 117.08 0)
@@ -1845,20 +2043,6 @@
 			(justify left)
 		)
 		(uuid "457805c7-afe7-5724-9b31-e27412f6ddb5")
-	)
-	(text "SW -> L12 (1.5uH) -> +SYS"
-		(exclude_from_sim no)
-		(at 98.6 51.55 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-				(thickness 0.24)
-				(bold yes)
-				(color 185 92 12 1)
-			)
-			(justify left)
-		)
-		(uuid "4582d589-c8df-513d-b620-438f666edee4")
 	)
 	(text "D1s  1.8V: +1V8 via R48 0R"
 		(exclude_from_sim no)
@@ -1900,7 +2084,20 @@
 		)
 		(uuid "480fe939-85ae-5848-a8aa-a6234b6fc2d3")
 	)
-	(text "APP_CORE_EN  (EN3, ~47 ms RC delay)"
+	(text "Q11   +5V_QI   VAC1 / ACDRV1"
+		(exclude_from_sim no)
+		(at 64 50.65 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "4820af8f-e60b-489e-9633-2d3f8f8661fd")
+	)
+	(text "APP_CORE_EN  (EN3, RC = 47 ms)"
 		(exclude_from_sim no)
 		(at 126 155.6 0)
 		(effects
@@ -1979,7 +2176,7 @@
 		)
 		(uuid "53804fae-e94d-54d3-8b97-24982b5fd82b")
 	)
-	(text "VIN2 = U8 3.30 V  (Fallback)"
+	(text "VIN2 = U3 3.30 V  (Fallback)"
 		(exclude_from_sim no)
 		(at 276.6 48.2 0)
 		(effects
@@ -2007,6 +2204,20 @@
 		)
 		(uuid "54e8a1ef-a796-5a4d-991e-b31ec277084f")
 	)
+	(text "USB OTG via Q10 (port 2)"
+		(exclude_from_sim no)
+		(at 64 64.6 0)
+		(effects
+			(font
+				(size 1.32 1.32)
+				(thickness 0.23)
+				(bold yes)
+				(color 177 83 10 1)
+			)
+			(justify left)
+		)
+		(uuid "55b36a02-72ac-4326-9963-54de085021bc")
+	)
 	(text "MAIN BUS"
 		(exclude_from_sim no)
 		(at 157.4 108.38 0)
@@ -2020,7 +2231,7 @@
 		)
 		(uuid "570cfff1-b6bd-5a17-9455-19c86802572b")
 	)
-	(text "Storage: U5 NAND, Card1 TF"
+	(text "U5 NAND and Card2 (TF pin 4) directly on +3V3"
 		(exclude_from_sim no)
 		(at 276.6 81.5 0)
 		(effects
@@ -2074,6 +2285,20 @@
 		)
 		(uuid "5c200f4d-7a7a-5abb-a297-8dee6ec16e6c")
 	)
+	(text "OUT"
+		(exclude_from_sim no)
+		(at 106.6 66.5 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.23)
+				(bold yes)
+				(color 177 83 10 1)
+			)
+			(justify left)
+		)
+		(uuid "5d270bd3-9735-4150-aea6-3ee400055f71")
+	)
 	(text "Drives U4 VIN2  (Always-On)"
 		(exclude_from_sim no)
 		(at 180.6 48.2 0)
@@ -2088,7 +2313,7 @@
 		)
 		(uuid "5e7db15e-6f93-527f-a04c-9946069d966e")
 	)
-	(text "~3.5 - 4.4 V (cell / VBUS)"
+	(text "Cell or USB / Qi via buck-boost"
 		(exclude_from_sim no)
 		(at 98.6 118.35 0)
 		(effects
@@ -2102,7 +2327,7 @@
 		)
 		(uuid "616150fc-cc47-5d65-a8f6-cd9449d13ebe")
 	)
-	(text "FB3: R36 60.4k / R37 100k"
+	(text "FB3: R36 60.4k / RN6A 100k"
 		(exclude_from_sim no)
 		(at 180.6 158.2 0)
 		(effects
@@ -2115,9 +2340,9 @@
 		)
 		(uuid "6178b0c9-772a-5b7e-bd34-7351b5859ddc")
 	)
-	(text "VDD3P3: via L10 (1.5 uH)"
+	(text "VDD3P3: via L1 (2.0 nH)"
 		(exclude_from_sim no)
-		(at 354.6 48.2 0)
+		(at 354.6 47.3 0)
 		(effects
 			(font
 				(size 1.34 1.34)
@@ -2128,18 +2353,18 @@
 		)
 		(uuid "62330ffc-59e7-5b6f-aa00-404002935548")
 	)
-	(text "TS bias: R50 7.5k / R51 68k"
+	(text "Never source USB while Qi or an external USB supply is active."
 		(exclude_from_sim no)
-		(at 18.6 79.8 0)
+		(at 213.5 201.4 0)
 		(effects
 			(font
-				(size 1.4 1.4)
-				(thickness 0.21)
+				(size 1.31 1.31)
+				(thickness 0.18)
 				(color 26 30 36 1)
 			)
 			(justify left)
 		)
-		(uuid "638fd976-b138-58ec-bde5-8e2da1d0580d")
+		(uuid "63567bde-7231-4505-a35c-c9426c803f5e")
 	)
 	(text "Local decoupling: C92, C110 (10uF)  +  C113, C115, C117, C119, C121 (470nF)"
 		(exclude_from_sim no)
@@ -2168,6 +2393,20 @@
 		)
 		(uuid "650c455d-bd5e-5e73-97a8-35af3ebdcb1b")
 	)
+	(text "IN2"
+		(exclude_from_sim no)
+		(at 54 43.5 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "6527fef6-4ebc-46f9-ae16-c80476c9c28e")
+	)
 	(text "Charger / +SYS"
 		(exclude_from_sim no)
 		(at 321.5 17.86 0)
@@ -2181,7 +2420,7 @@
 		)
 		(uuid "65f033df-066b-5aa9-a9f0-eb6f4224a14a")
 	)
-	(text "Never turn WIFI on when system is Powered by XC6206!"
+	(text "Enable Wi-Fi only with +3V3 active"
 		(exclude_from_sim no)
 		(at 276.6 57.5 0)
 		(effects
@@ -2195,33 +2434,21 @@
 		)
 		(uuid "66210c98-1755-509e-91d0-25dab6e6cba0")
 	)
-	(text "ESD: D9 (D+/D-), D8 (SBU1/2)"
+	(text "Q10 / Q11   DOC3400B"
 		(exclude_from_sim no)
-		(at 18.6 51.75 0)
+		(at 64.2 39.85 0)
 		(effects
 			(font
-				(size 1.42 1.42)
-				(thickness 0.21)
-				(color 86 94 106 1)
+				(size 1.56 1.56)
+				(thickness 0.23)
+				(bold yes)
+				(color 177 83 10 1)
 			)
 			(justify left)
 		)
-		(uuid "668f7b36-4cce-5458-ad28-03897abaeed1")
+		(uuid "66926306-37a2-4c7d-a7c3-8e60f775a5e5")
 	)
-	(text "USB in: buck from +VBUS"
-		(exclude_from_sim no)
-		(at 98.6 55.9 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "677e7e1e-f5ac-546b-b8d3-6685fa50fd8d")
-	)
-	(text "Bulk: C134/C86-C88 10uF,"
+	(text "U13: 3x10u + 100n.  C86-C88: 10u each"
 		(exclude_from_sim no)
 		(at 98.6 130.2 0)
 		(effects
@@ -2261,6 +2488,19 @@
 		)
 		(uuid "6cee0166-153e-507e-948b-caba4cb866df")
 	)
+	(text "SDA: GPIO19   SCL: GPIO9"
+		(exclude_from_sim no)
+		(at 119 60.55 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "6cf17306-acc8-44ef-85b7-04460451f92c")
+	)
 	(text "T113: place R13 240R on DZQ"
 		(exclude_from_sim no)
 		(at 354.6 122.15 0)
@@ -2273,20 +2513,6 @@
 			(justify left)
 		)
 		(uuid "6d37473c-bc56-580f-9105-8242bf3f175d")
-	)
-	(text "USB1  Type-C"
-		(exclude_from_sim no)
-		(at 18.6 32.38 0)
-		(effects
-			(font
-				(size 1.6 1.6)
-				(thickness 0.24)
-				(bold yes)
-				(color 180 42 42 1)
-			)
-			(justify left)
-		)
-		(uuid "6e4aa9d4-b9ed-5ce2-bf45-d1377ac949ac")
 	)
 	(text "0.962 V"
 		(exclude_from_sim no)
@@ -2301,9 +2527,49 @@
 		)
 		(uuid "70cdbd69-e4f3-58c7-a0d1-129e007e056f")
 	)
-	(text "Peak: BLE 80mA / WiFi 400mA"
+	(text "L14 16.2uH  |  C155 10uF"
 		(exclude_from_sim no)
-		(at 354.6 57.5 0)
+		(at 18 69.28 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "71982927-b527-4dcb-8ca6-4191629fb536")
+	)
+	(text "U13   BQ25792"
+		(exclude_from_sim no)
+		(at 119.2 32.35 0)
+		(effects
+			(font
+				(size 1.56 1.56)
+				(thickness 0.23)
+				(bold yes)
+				(color 177 83 10 1)
+			)
+			(justify left)
+		)
+		(uuid "72124e38-1c03-4552-aa51-26033824146a")
+	)
+	(text "Q10   +VBUS    VAC2 / ACDRV2"
+		(exclude_from_sim no)
+		(at 64 46 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "742782e2-8561-44cb-a09f-a82bf7d1784e")
+	)
+	(text "I2C: U13, U11, U12  |  Q6: FPC2.10 -> PWRBTN"
+		(exclude_from_sim no)
+		(at 354.6 55.7 0)
 		(effects
 			(font
 				(size 1.34 1.34)
@@ -2314,35 +2580,22 @@
 		)
 		(uuid "747bdb51-2057-58f8-9a59-6a607459c089")
 	)
-	(text "~INT: CHRG_IRQ -> U10.6"
+	(text "Battery voltage read by U13 ADC via BATP and R86 (294R)."
 		(exclude_from_sim no)
-		(at 98.6 79.22 0)
+		(at 18 95.7 0)
 		(effects
 			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
+				(size 1.31 1.31)
+				(thickness 0.18)
 				(color 26 30 36 1)
 			)
 			(justify left)
 		)
-		(uuid "7615a291-1d48-59a7-8cd2-89fe149122e9")
+		(uuid "7516cd25-14c1-41ca-a751-613b0353bd9c")
 	)
-	(text "REGN: C135 4.7uF (NTC bias)"
+	(text "Direct: RTC, CPU, VDDA  |  VDD_SPI: C104"
 		(exclude_from_sim no)
-		(at 98.6 83.57 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 86 94 106 1)
-			)
-			(justify left)
-		)
-		(uuid "76ceda7f-91a4-5889-9bc4-3aa3a85ee27b")
-	)
-	(text "Direct: RTC, CPU, SPI, VDDA"
-		(exclude_from_sim no)
-		(at 354.6 43.55 0)
+		(at 354.6 43.1 0)
 		(effects
 			(font
 				(size 1.34 1.34)
@@ -2353,7 +2606,7 @@
 		)
 		(uuid "783a9db8-eb77-5d82-b553-8d05d2be66b4")
 	)
-	(text "FB2: (R43 100k + R44 100k) / R39 100k"
+	(text "FB2: (RN6D + RN6C) 200k / RN6B 100k"
 		(exclude_from_sim no)
 		(at 180.6 124.5 0)
 		(effects
@@ -2366,7 +2619,7 @@
 		)
 		(uuid "790241d7-5e37-5c31-b172-4df564478f78")
 	)
-	(text "PR1: (R64+R63 15k) / R62 10k Handover ~2.50V"
+	(text "PR1: (R76+R82 20k) / R62 10k Handover ~3.0V"
 		(exclude_from_sim no)
 		(at 276.6 52.85 0)
 		(effects
@@ -2378,6 +2631,20 @@
 			(justify left)
 		)
 		(uuid "7a70268b-5dd4-5607-a897-1d0f9568fa71")
+	)
+	(text "IN1"
+		(exclude_from_sim no)
+		(at 54 62.5 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "7baf808b-e7a4-494a-acb1-b49587b5f7da")
 	)
 	(text "Buck Enable & Sequencing"
 		(exclude_from_sim no)
@@ -2420,19 +2687,6 @@
 		)
 		(uuid "7c48689a-d0cd-59e7-bf37-afee7522b7e4")
 	)
-	(text "+VBUS"
-		(exclude_from_sim no)
-		(at 89 41 0)
-		(effects
-			(font
-				(size 1.26 1.26)
-				(thickness 0.24)
-				(bold yes)
-				(color 180 42 42 1)
-			)
-		)
-		(uuid "7caeefd5-fc72-57eb-8466-87fde36fdaaa")
-	)
 	(text "T113 Compat Only (D1s: OFF)"
 		(exclude_from_sim no)
 		(at 276.6 110.8 0)
@@ -2460,6 +2714,19 @@
 			(justify left)
 		)
 		(uuid "7da785f2-5122-500d-8d7a-5b0a3ffa81f8")
+	)
+	(text "Q12A ship FET: S to U13 BAT, D to +BATT, G to SDRV. Q12B unused."
+		(exclude_from_sim no)
+		(at 18 90.85 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "7ecc75ec-f3e6-45db-b8bf-24f19c28a67a")
 	)
 	(text "J4 LEDK -> FB, R17 = 5.1R"
 		(exclude_from_sim no)
@@ -2499,6 +2766,34 @@
 			(justify left)
 		)
 		(uuid "81e10534-4bed-5c76-ba93-48e7ac043e63")
+	)
+	(text "Q9 -> +VCCTOUCH  FPC2.12/13  PG10=1 off"
+		(exclude_from_sim no)
+		(at 354.6 59.9 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.24)
+				(bold yes)
+				(color 26 77 155 1)
+			)
+			(justify left)
+		)
+		(uuid "826b222b-23a6-4d95-a679-0082c85f1663")
+	)
+	(text "1S LiPo  /  +BATT     Fit J2 or J3"
+		(exclude_from_sim no)
+		(at 18.2 79.85 0)
+		(effects
+			(font
+				(size 1.56 1.56)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "8282bab9-c000-456c-9d5f-3138dfe08902")
 	)
 	(text "T113-S3/S4"
 		(exclude_from_sim no)
@@ -2541,19 +2836,6 @@
 		)
 		(uuid "8776d35d-de00-5cc6-9bd4-330ebe8557ab")
 	)
-	(text "Pin 1: BAT_TS (10k 3450K NTC)"
-		(exclude_from_sim no)
-		(at 18.6 75.25 0)
-		(effects
-			(font
-				(size 1.4 1.4)
-				(thickness 0.21)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "8a9c1c09-7a07-547f-afce-c6853ea98b32")
-	)
 	(text "+3V3"
 		(exclude_from_sim no)
 		(at 266 70.06 0)
@@ -2567,7 +2849,7 @@
 		)
 		(uuid "8b2d49ef-57dd-5dc9-9db5-7a9fe17231e0")
 	)
-	(text "EN PU (R32/R35), D5 clamp"
+	(text "EN PU (RN5D/RN5B), D5 clamp"
 		(exclude_from_sim no)
 		(at 100.8 126.25 0)
 		(effects
@@ -2594,7 +2876,7 @@
 		)
 		(uuid "8bc3ab4c-1e7f-580a-a9be-907e0aac7c3d")
 	)
-	(text "+SYS -> 3.30 V  (250 mA class)"
+	(text "VIN + EN = +SYS   |   3.30 V out"
 		(exclude_from_sim no)
 		(at 180.6 38.9 0)
 		(effects
@@ -2608,18 +2890,18 @@
 		)
 		(uuid "9043887c-3555-525b-b87e-cb2eeffc4d5b")
 	)
-	(text "PMID: C136 10uF | BTST: 47nF"
+	(text "IRQ with U12 to U10 GPIO2"
 		(exclude_from_sim no)
-		(at 98.6 87.92 0)
+		(at 119 64.94 0)
 		(effects
 			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 86 94 106 1)
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
 			)
 			(justify left)
 		)
-		(uuid "918635c0-4670-5820-b790-edf4d0af5e6b")
+		(uuid "91f4ae5e-123d-478c-8ee3-c8532ecc812e")
 	)
 	(text "Backlight Boost (In: +3V3)"
 		(exclude_from_sim no)
@@ -2647,7 +2929,7 @@
 		)
 		(uuid "93dace0a-8375-575c-b0f6-12791422f9b3")
 	)
-	(text "PU: R35 100k + C138 470nF"
+	(text "PU: RN5B 100k + C138 470nF"
 		(exclude_from_sim no)
 		(at 20.8 143.66 0)
 		(effects
@@ -2728,6 +3010,20 @@
 		)
 		(uuid "9ab57f8c-92dc-55a2-a7e9-acbc33f7ba2b")
 	)
+	(text "OTG   Boost to +VBUS_BQ"
+		(exclude_from_sim no)
+		(at 119 38.6 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "9b8567ed-a7bd-48f2-8246-d897779ed190")
+	)
 	(text "D1s  (Default)"
 		(exclude_from_sim no)
 		(at 18.6 187.7 0)
@@ -2755,21 +3051,21 @@
 		)
 		(uuid "9ec36fb3-dc89-5c76-824a-006dc0b8b58b")
 	)
-	(text "U1  BQ25601"
+	(text "U11   NU1680"
 		(exclude_from_sim no)
-		(at 98.6 32.38 0)
+		(at 18.2 59.35 0)
 		(effects
 			(font
-				(size 1.6 1.6)
-				(thickness 0.24)
+				(size 1.56 1.56)
+				(thickness 0.23)
 				(bold yes)
-				(color 185 92 12 1)
+				(color 180 42 42 1)
 			)
 			(justify left)
 		)
-		(uuid "a128c0b6-c619-5a18-a45b-6f634129c9de")
+		(uuid "a0fd66e1-7039-4922-b93e-67e0722fb77e")
 	)
-	(text "EN: LCD_PWM (PG4), OVP 30V"
+	(text "EN: LCD_PWM (PG0), OVP 30V"
 		(exclude_from_sim no)
 		(at 354.6 93.8 0)
 		(effects
@@ -2781,20 +3077,6 @@
 			(justify left)
 		)
 		(uuid "a17cc562-2c0f-5890-83cf-18c57ab00a6f")
-	)
-	(text "5 V Sink (no PD) / Pseudo-OTG"
-		(exclude_from_sim no)
-		(at 18.6 38.7 0)
-		(effects
-			(font
-				(size 1.42 1.42)
-				(thickness 0.24)
-				(bold yes)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "a49e88dd-0661-58b7-9f3f-59024b9f5f7d")
 	)
 	(text "CH3   +0V9"
 		(exclude_from_sim no)
@@ -2864,6 +3146,19 @@
 		)
 		(uuid "a90facd9-1226-5740-bf3c-300e18f400c1")
 	)
+	(text "BTST C133 / C166 47n"
+		(exclude_from_sim no)
+		(at 119 82.5 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "a9e50f44-a63d-43ac-bb0d-4d68a9789e1e")
+	)
 	(text "MUX"
 		(exclude_from_sim no)
 		(at 335.4 32.38 0)
@@ -2877,7 +3172,7 @@
 		)
 		(uuid "ad80e44e-e696-5bb2-b2b1-b166e2203d0f")
 	)
-	(text "Feeds: U8 VI, U9 VIN1-3/VCC,"
+	(text "Feeds: U3 VIN/EN, U9 VIN1-3/VCC,"
 		(exclude_from_sim no)
 		(at 98.6 122.3 0)
 		(effects
@@ -2904,18 +3199,18 @@
 		)
 		(uuid "b2f39738-00c3-5cae-8735-d1d04392f16c")
 	)
-	(text "VAC / VBUS <- +VBUS (USB)"
+	(text "TS  FPC2.1 / J3.1 / J1.1"
 		(exclude_from_sim no)
-		(at 98.6 42.85 0)
+		(at 119 91.28 0)
 		(effects
 			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
+				(size 1.31 1.31)
+				(thickness 0.18)
 				(color 26 30 36 1)
 			)
 			(justify left)
 		)
-		(uuid "b43d2648-0501-57d3-a98d-1ede337b41a4")
+		(uuid "b4b70fdd-f878-4024-b021-9dc9de082a5a")
 	)
 	(text "1.80 V"
 		(exclude_from_sim no)
@@ -2943,7 +3238,20 @@
 		)
 		(uuid "b7ae70b3-609d-5cf2-9fb2-cb82a854b411")
 	)
-	(text "PU: R32 100k to +SYS"
+	(text "R91 (7.5k) / R90 (3k): ILIM ~0.464 A at REGN = 4.8 V."
+		(exclude_from_sim no)
+		(at 213.5 192.7 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "b93d8647-b586-49b7-b04b-ff083e43e53e")
+	)
+	(text "PU: RN5D 100k to +SYS"
 		(exclude_from_sim no)
 		(at 20.8 121.26 0)
 		(effects
@@ -2969,7 +3277,7 @@
 		)
 		(uuid "bae65e02-8a0a-594c-81b2-2c955ea8c9b6")
 	)
-	(text "U8  XC6206P332MR"
+	(text "U3  MG6226D4-33"
 		(exclude_from_sim no)
 		(at 180.6 32.38 0)
 		(effects
@@ -2983,7 +3291,34 @@
 		)
 		(uuid "bba3b137-e4b5-5fc5-8aca-7670b8b9a23c")
 	)
-	(text "Gate: MAINSYS_DIS (U10.10)"
+	(text "J2  5/7 +, 6/8 GND + NTC on FPC2.1    |    J3  1 TS, 2 +, 3 GND"
+		(exclude_from_sim no)
+		(at 18 86 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "bbc2ec17-f38b-4895-8317-9443ea29f61f")
+	)
+	(text "One NTC only. Use the pack voltage limit, regardless of connector."
+		(exclude_from_sim no)
+		(at 213.5 184 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(thickness 0.23)
+				(bold yes)
+				(color 26 77 155 1)
+			)
+			(justify left)
+		)
+		(uuid "bbe2883c-16f7-4d84-b4b3-94f55e77e261")
+	)
+	(text "Gate: MAINSYS_DIS (U10.8, GPIO3)"
 		(exclude_from_sim no)
 		(at 20.8 129.62 0)
 		(effects
@@ -2995,20 +3330,6 @@
 			(justify left)
 		)
 		(uuid "bccbdaf3-3e39-5feb-9903-e65d2935f686")
-	)
-	(text "3 A Buck Charger + NVDC"
-		(exclude_from_sim no)
-		(at 98.6 38.5 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-				(thickness 0.24)
-				(bold yes)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "c024bebb-39c7-5abc-915c-e5c1c03a9b37")
 	)
 	(text "R49"
 		(exclude_from_sim no)
@@ -3104,6 +3425,20 @@
 		)
 		(uuid "c8879911-078f-5af4-bb32-04443b00e3b4")
 	)
+	(text "BAT to Q12A / +BATT"
+		(exclude_from_sim no)
+		(at 119 86.89 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.23)
+				(bold yes)
+				(color 177 83 10 1)
+			)
+			(justify left)
+		)
+		(uuid "c8a2a2ce-77a5-491c-82d0-4f8c71437196")
+	)
 	(text "1.5 MHz, Vref 0.6 V, <6 W"
 		(exclude_from_sim no)
 		(at 256.2 71.95 0)
@@ -3131,18 +3466,19 @@
 		)
 		(uuid "cb3f2d69-1a71-5232-b36e-f69b254e6d42")
 	)
-	(text "~CE = GND, PSEL = GND"
+	(text "USB1   Type-C"
 		(exclude_from_sim no)
-		(at 98.6 66.17 0)
+		(at 18.2 39.85 0)
 		(effects
 			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 26 30 36 1)
+				(size 1.56 1.56)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
 			)
 			(justify left)
 		)
-		(uuid "cca77820-828d-5166-b5e7-42181516cf0e")
+		(uuid "cdccadf1-8bde-41cd-bd1c-93d0ec9815a8")
 	)
 	(text "R49* (T113)"
 		(exclude_from_sim no)
@@ -3197,31 +3533,19 @@
 		)
 		(uuid "d3bd127f-3a3e-5c73-94c1-796e3369630a")
 	)
-	(text "No USB: BATFET from cell"
+	(text "Charge and OTG control   /   BMC"
 		(exclude_from_sim no)
-		(at 98.6 60.25 0)
+		(at 213.2 177.85 0)
 		(effects
 			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 26 30 36 1)
+				(size 1.56 1.56)
+				(thickness 0.23)
+				(bold yes)
+				(color 62 80 101 1)
 			)
 			(justify left)
 		)
-		(uuid "d57b6e97-5dd1-5597-916d-0a8d7409b1eb")
-	)
-	(text "I2C: BMC_I2C -> U10 GPIO8/9"
-		(exclude_from_sim no)
-		(at 98.6 74.87 0)
-		(effects
-			(font
-				(size 1.36 1.36)
-				(thickness 0.2)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "d6ff24d2-1256-5138-b52e-203b8d71805c")
+		(uuid "d4519298-740d-43c6-a324-67285f01728a")
 	)
 	(text "NC"
 		(exclude_from_sim no)
@@ -3249,7 +3573,7 @@
 		)
 		(uuid "d94af26c-cc64-5f7e-8001-c5063ee2ec43")
 	)
-	(text "Rev R0.6  |  Drawing-only reference (no electrical nets)  |  SoC: D1s (Default DDR2 1.8V) / T113-S3/S4 (Compat DDR3 1.5V)"
+	(text "Rev ${REVISION}  |  Drawing only (no electrical nets)  |  D1s (default, DDR2 1.8 V) / T113-S3/S4 (option, DDR3 1.5 V)"
 		(exclude_from_sim no)
 		(at 16 24 0)
 		(effects
@@ -3289,32 +3613,18 @@
 		)
 		(uuid "dcc9b7f4-11aa-56dd-b258-f11906884baf")
 	)
-	(text "Pin 2: +BATT (4.4 V full)"
+	(text "U12 reports USB role.   U10 selects input or OTG via U13 I2C."
 		(exclude_from_sim no)
-		(at 18.6 70.7 0)
+		(at 213.5 197.05 0)
 		(effects
 			(font
-				(size 1.4 1.4)
-				(thickness 0.24)
-				(bold yes)
+				(size 1.31 1.31)
+				(thickness 0.18)
 				(color 26 30 36 1)
 			)
 			(justify left)
 		)
-		(uuid "e0b4173f-4374-5b66-8a5b-2da7a6c1f3e9")
-	)
-	(text "VBUS: A4/A9/B4/B9 -> +VBUS"
-		(exclude_from_sim no)
-		(at 18.6 43.05 0)
-		(effects
-			(font
-				(size 1.42 1.42)
-				(thickness 0.21)
-				(color 26 30 36 1)
-			)
-			(justify left)
-		)
-		(uuid "e69c0921-8b9d-571a-8431-6a77be89d88d")
+		(uuid "e0d10865-06d1-4bec-a4bb-776a617a14e1")
 	)
 	(text "1 uF"
 		(exclude_from_sim no)
@@ -3343,6 +3653,19 @@
 			(justify left)
 		)
 		(uuid "e8dacc78-2a41-5fe7-a081-26dba690bc28")
+	)
+	(text "REGN C135 4.7uF"
+		(exclude_from_sim no)
+		(at 119 73.72 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.18)
+				(color 26 30 36 1)
+			)
+			(justify left)
+		)
+		(uuid "e9528448-7144-4d05-8fa0-d551c5c3b0d2")
 	)
 	(text "Direct"
 		(exclude_from_sim no)
@@ -3411,7 +3734,7 @@
 		)
 		(uuid "ee0110ec-ea1c-58d6-9735-affb46c750ce")
 	)
-	(text "PD: Q4A (2N7002DW)"
+	(text "PD: Q4A (SP2002KDTL)"
 		(exclude_from_sim no)
 		(at 20.8 125.44 0)
 		(effects
@@ -3423,6 +3746,20 @@
 			(justify left)
 		)
 		(uuid "eed6f4e2-67cd-5cf3-b739-1ea7ac3bfbc4")
+	)
+	(text "SW1 - L12 1uH - SW2"
+		(exclude_from_sim no)
+		(at 119 42.99 0)
+		(effects
+			(font
+				(size 1.31 1.31)
+				(thickness 0.23)
+				(bold yes)
+				(color 177 83 10 1)
+			)
+			(justify left)
+		)
+		(uuid "f0ad8b3e-8550-4b8f-b259-400d1a946e3c")
 	)
 	(text "FB1: R41 68k / (R65 7.5k + R66 7.5k)"
 		(exclude_from_sim no)
@@ -3450,6 +3787,20 @@
 		)
 		(uuid "f27a21ea-e7df-5b6e-be6a-d4cf40ecbdba")
 	)
+	(text "+5V_QI   /   VOUT"
+		(exclude_from_sim no)
+		(at 18 65.1 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(thickness 0.23)
+				(bold yes)
+				(color 180 42 42 1)
+			)
+			(justify left)
+		)
+		(uuid "f2c42436-aad2-4fff-a05d-52e6b46fbd88")
+	)
 	(text "+1V8  Direct Loads"
 		(exclude_from_sim no)
 		(at 354.6 132.18 0)
@@ -3464,19 +3815,6 @@
 		)
 		(uuid "f39a9c30-74b8-551c-826d-99704bff9106")
 	)
-	(text "BI-DIR"
-		(exclude_from_sim no)
-		(at 79.4 64.38 0)
-		(effects
-			(font
-				(size 1.18 1.18)
-				(thickness 0.18)
-				(color 180 42 42 1)
-			)
-			(justify right)
-		)
-		(uuid "f7905c94-8dac-5f65-88ff-33e593554684")
-	)
 	(text "0.962 V"
 		(exclude_from_sim no)
 		(at 253.4 143.13 0)
@@ -3490,7 +3828,7 @@
 		)
 		(uuid "fa7a938e-4d71-596a-80fa-e90596ac0b54")
 	)
-	(text "Sags at low cell; XC6202 1uA rec."
+	(text "Check dropout at low cell voltage"
 		(exclude_from_sim no)
 		(at 180.6 57.5 0)
 		(effects
@@ -3502,19 +3840,6 @@
 			(justify left)
 		)
 		(uuid "fad96cec-a8ba-5013-bb8e-2464c8ad47a2")
-	)
-	(text "NVDC"
-		(exclude_from_sim no)
-		(at 157.4 32.38 0)
-		(effects
-			(font
-				(size 1.18 1.18)
-				(thickness 0.18)
-				(color 185 92 12 1)
-			)
-			(justify right)
-		)
-		(uuid "fe24d1f2-1f78-5082-93a0-2c3586a614ab")
 	)
 	(polyline
 		(pts
@@ -3661,17 +3986,6 @@
 	)
 	(polyline
 		(pts
-			(xy 82 43.5) (xy 94.49 43.5)
-		)
-		(stroke
-			(width 0.58)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(uuid "52e49c48-c216-57e2-a3a2-a6db05e23a3f")
-	)
-	(polyline
-		(pts
 			(xy 365.5 22.6) (xy 370.1 22.6)
 		)
 		(stroke
@@ -3694,17 +4008,6 @@
 	)
 	(polyline
 		(pts
-			(xy 98.6 62.77) (xy 157.4 62.77)
-		)
-		(stroke
-			(width 0.18)
-			(type dot)
-			(color 185 92 12 1)
-		)
-		(uuid "5de047a6-8477-59ac-9a93-c16e8c8f07af")
-	)
-	(polyline
-		(pts
 			(xy 266 104) (xy 266 115)
 		)
 		(stroke
@@ -3724,6 +4027,17 @@
 			(color 22 122 64 1)
 		)
 		(uuid "6634e194-29d4-5391-8447-298db5ba1b4c")
+	)
+	(polyline
+		(pts
+			(xy 52 46) (xy 61 46)
+		)
+		(stroke
+			(width 0.48)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(uuid "6666dc95-f062-405f-ab6e-aeb09bfec56a")
 	)
 	(polyline
 		(pts
@@ -3815,6 +4129,17 @@
 	)
 	(polyline
 		(pts
+			(xy 106 87) (xy 116 87)
+		)
+		(stroke
+			(width 0.48)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(uuid "acadfb4d-8957-4be0-bb0e-8955479c91f8")
+	)
+	(polyline
+		(pts
 			(xy 170.5 98.5) (xy 176.7 98.5)
 		)
 		(stroke
@@ -3823,6 +4148,17 @@
 			(color 72 84 98 1)
 		)
 		(uuid "b278197b-5e6e-5f89-9962-9f652c2a0644")
+	)
+	(polyline
+		(pts
+			(xy 105 69.25) (xy 116 69.25)
+		)
+		(stroke
+			(width 0.48)
+			(type solid)
+			(color 177 83 10 1)
+		)
+		(uuid "bb8597ed-e3b1-487a-b897-2682f9cfc6ec")
 	)
 	(polyline
 		(pts
@@ -3903,17 +4239,6 @@
 	)
 	(polyline
 		(pts
-			(xy 83.51 80.5) (xy 94.49 80.5)
-		)
-		(stroke
-			(width 0.58)
-			(type solid)
-			(color 180 42 42 1)
-		)
-		(uuid "f7e1074d-27f4-51df-9915-3658eb536a33")
-	)
-	(polyline
-		(pts
 			(xy 16.2 184.8) (xy 205.8 184.8)
 		)
 		(stroke
@@ -3922,6 +4247,17 @@
 			(color 114 56 158 1)
 		)
 		(uuid "f8ec89aa-83a0-5d0f-ac38-da85decd8fb7")
+	)
+	(polyline
+		(pts
+			(xy 52 65) (xy 61 65)
+		)
+		(stroke
+			(width 0.48)
+			(type solid)
+			(color 180 42 42 1)
+		)
+		(uuid "f9ecbc75-47dc-45ef-bd74-04629cf24b04")
 	)
 	(polyline
 		(pts

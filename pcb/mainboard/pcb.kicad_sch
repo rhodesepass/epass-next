@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "ePASS NEXT")
-		(date "2026-11-30")
-		(rev "R0.6")
+		(date "2026-12-28")
+		(rev "R1.0")
 		(company "Copyright 2026 Sargon.T.C & RI Eng Dept.")
 	)
 	(lib_symbols
@@ -109,8 +109,12 @@
 		)
 		(symbol "epass:GND"
 			(power global)
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -171,7 +175,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "power-flag"
+			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -200,8 +204,7 @@
 				(pin power_in line
 					(at 0 0 270)
 					(length 0)
-					(hide yes)
-					(name "GND"
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -219,7 +222,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "epass:MountingHole_Pad"
+		(symbol "epass:MountingHole_NoPin"
 			(pin_numbers
 				(hide yes)
 			)
@@ -307,7 +310,7 @@
 					)
 				)
 			)
-			(symbol "MountingHole_Pad_0_1"
+			(symbol "MountingHole_NoPin_0_1"
 				(circle
 					(center 0 1.27)
 					(radius 1.27)
@@ -320,28 +323,238 @@
 					)
 				)
 			)
-			(symbol "MountingHole_Pad_1_1"
-				(pin input line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
 			(embedded_fonts no)
 		)
+	)
+	(rectangle
+		(start 119 71)
+		(end 151 80.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 33 75 142 1)
+		)
+		(fill
+			(type color)
+			(color 239 245 255 1)
+		)
+		(uuid "ddbcd82f-ce3d-49b2-b402-657b3bace8aa")
+	)
+	(text "D1s BootROM"
+		(exclude_from_sim no)
+		(at 135 74.1 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 33 75 142 1)
+			)
+		)
+		(uuid "db1b233b-0429-4d96-9c62-044cd01f3b2f")
+	)
+	(text "Reads emulated NAND"
+		(exclude_from_sim no)
+		(at 135 78 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.19)
+				(color 55 73 97 1)
+			)
+		)
+		(uuid "cb2abe40-d3cd-4af8-b3a1-d21e9f0e2b4c")
+	)
+	(rectangle
+		(start 165 71)
+		(end 197 80.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 33 75 142 1)
+		)
+		(fill
+			(type color)
+			(color 239 245 255 1)
+		)
+		(uuid "c554d2eb-b177-40f5-93a4-2e12a3d00d29")
+	)
+	(text "srgnboot"
+		(exclude_from_sim no)
+		(at 181 74.1 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 33 75 142 1)
+			)
+		)
+		(uuid "0b44898c-882f-4a77-8a87-7b0325881ca8")
+	)
+	(text "Served by ESP32-C3"
+		(exclude_from_sim no)
+		(at 181 78 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.19)
+				(color 55 73 97 1)
+			)
+		)
+		(uuid "391a5e2e-b730-468d-b303-1d5d87bde44e")
+	)
+	(rectangle
+		(start 211 71)
+		(end 243 80.5)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 21 111 77 1)
+		)
+		(fill
+			(type color)
+			(color 239 249 243 1)
+		)
+		(uuid "39a71599-4e6b-48ea-9de8-df0656cf46ec")
+	)
+	(text "OpenSBI / Linux"
+		(exclude_from_sim no)
+		(at 227 74.1 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(thickness 0.27)
+				(bold yes)
+				(color 21 111 77 1)
+			)
+		)
+		(uuid "0bf47927-08ee-4510-8595-1d16427f63c8")
+	)
+	(text "Loaded from U5 NAND"
+		(exclude_from_sim no)
+		(at 227 78 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+				(thickness 0.19)
+				(color 55 73 97 1)
+			)
+		)
+		(uuid "f45060ea-9310-4558-b79b-a4793fca7832")
+	)
+	(polyline
+		(pts
+			(xy 151 76.8) (xy 163.5 76.8)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 55 73 97 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "580c334c-a844-46dd-8188-89b162ba6dfd")
+	)
+	(polyline
+		(pts
+			(xy 163.3 76) (xy 164.9 76.8) (xy 163.3 77.6) (xy 163.3 76)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 55 73 97 1)
+		)
+		(fill
+			(type color)
+			(color 55 73 97 1)
+		)
+		(uuid "af46855a-9423-430f-b74e-87ffdf48921f")
+	)
+	(text "SPI0"
+		(exclude_from_sim no)
+		(at 158 74.2 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(thickness 0.27)
+				(bold yes)
+				(color 55 73 97 1)
+			)
+		)
+		(uuid "a9159df7-893c-4630-a85d-9c21c5006238")
+	)
+	(polyline
+		(pts
+			(xy 197 76.8) (xy 209.5 76.8)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 55 73 97 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "83829c91-5766-4245-950d-2236944f38ba")
+	)
+	(polyline
+		(pts
+			(xy 209.3 76) (xy 210.9 76.8) (xy 209.3 77.6) (xy 209.3 76)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 55 73 97 1)
+		)
+		(fill
+			(type color)
+			(color 55 73 97 1)
+		)
+		(uuid "bfc45ca4-bc1e-4490-a9c5-e6e4f326cda9")
+	)
+	(text "SPI1"
+		(exclude_from_sim no)
+		(at 204 74.2 0)
+		(effects
+			(font
+				(size 1.37 1.37)
+				(thickness 0.27)
+				(bold yes)
+				(color 55 73 97 1)
+			)
+		)
+		(uuid "dba2438a-f028-4e51-b250-f46db1fcc6c8")
+	)
+	(polyline
+		(pts
+			(xy 181 80.5) (xy 181 82.8)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 33 75 142 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1d280aca-20f3-4ca9-b758-f34ea64f1440")
+	)
+	(polyline
+		(pts
+			(xy 180.4 82.5) (xy 181 83.7) (xy 181.6 82.5) (xy 180.4 82.5)
+		)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 33 75 142 1)
+		)
+		(fill
+			(type color)
+			(color 33 75 142 1)
+		)
+		(uuid "48dfa6c6-e4a1-41b0-9db1-3b0f8bbccd71")
 	)
 	(text "4"
 		(exclude_from_sim no)
@@ -354,7 +567,7 @@
 		)
 		(uuid "07d417a7-6f74-41bb-95f7-8240676814a2")
 	)
-	(text "APP:D1s/T113"
+	(text "APP: D1s / T113"
 		(exclude_from_sim no)
 		(at 43.18 72.898 0)
 		(effects
@@ -398,13 +611,13 @@
 		)
 		(uuid "316c51ea-0ca2-4ecf-a2f1-76af1d8d5e94")
 	)
-	(text "System Startup Process"
+	(text "D1s Boot Sequence"
 		(exclude_from_sim no)
-		(at 134.112 64.008 0)
+		(at 119 66.4 0)
 		(effects
 			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
+				(size 3.2 3.2)
+				(thickness 0.44)
 				(bold yes)
 			)
 			(justify left)
@@ -422,12 +635,12 @@
 		)
 		(uuid "4156593d-3eed-4542-a426-cd070ff6eeae")
 	)
-	(text "APP Processor: D1s/F133-X/T113-S3/...\nBMC+RF : ESP32C3\nTouch : CH32V006 (On a Seprate Board)"
+	(text "APP    Allwinner D1s (default) / F133 / T113-S3 or S4\nBMC   ESP32-C3  |  Power control, boot service, Wi-Fi and BLE\nSide board    CH584F  |  Six-electrode touch slider, NFC and RTC"
 		(exclude_from_sim no)
-		(at 134.62 38.1 0)
+		(at 119 38.8 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.55 1.55)
 			)
 			(justify left)
 		)
@@ -444,7 +657,7 @@
 		)
 		(uuid "475e8640-6e80-4c01-af7e-d70a46333bfd")
 	)
-	(text "Semi-Discreate Power"
+	(text "Semi-Discrete Power"
 		(exclude_from_sim no)
 		(at 42.672 52.832 0)
 		(effects
@@ -455,31 +668,42 @@
 		)
 		(uuid "5215636c-6bcd-4c81-9da8-86dd2861c3b4")
 	)
-	(text "BMC is always-on/deep sleep during normal status.\nIt will be configured to emulated as an SPI-NAND,serves SPL \nfor APP processor, when it's ready, the APP RESET gots deasserts,\nit will boot from spl,spl load uboot/vmlinux(falcon boot) via nand on SPI1.\nBMC can also serves an \"Update\" spl image, which make APP to write data\nfrom BMC to nand, so we can achieve full-system, out of band , management\nas long as BMC is alive."
+	(text "Other srgnboot modes: system OTA, USB recovery and off-mode charging"
 		(exclude_from_sim no)
-		(at 134.366 75.692 0)
+		(at 140 85.8 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.45 1.45)
 			)
 			(justify left)
 		)
 		(uuid "54403cb4-cc6f-439e-80a3-f425cba906a3")
 	)
-	(text "Proudly Design Under"
+	(text "Qi RX - NU1680"
 		(exclude_from_sim no)
-		(at 39.116 134.112 0)
+		(at 42.672 135.128 0)
 		(effects
 			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "612e0107-61ed-4742-bb58-228c79d8b5fc")
+	)
+	(text "Proudly Designed Under"
+		(exclude_from_sim no)
+		(at 132.5 112 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(thickness 0.44)
 				(bold yes)
 			)
 			(justify left)
 		)
 		(uuid "67b3dd96-c5e8-482f-bafb-5dda517544a1")
 	)
-	(text "Power Tree Structure"
+	(text "Power Tree"
 		(exclude_from_sim no)
 		(at 42.926 41.402 0)
 		(effects
@@ -536,9 +760,20 @@
 		)
 		(uuid "8ade808f-eed0-4d2e-8ef4-2ed534e1e0d4")
 	)
+	(text "Side Key / NFC Interface"
+		(exclude_from_sim no)
+		(at 42.672 145.288 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c2e172e-fb2c-4572-81bd-711f5b203e93")
+	)
 	(text "USB"
 		(exclude_from_sim no)
-		(at 43.18 114.3 0)
+		(at 43.18 113.792 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -569,7 +804,18 @@
 		)
 		(uuid "b03b5d06-beba-4426-9e90-65d93d9a6a22")
 	)
-	(text "BMC/RF:ESP32C3"
+	(text "11"
+		(exclude_from_sim no)
+		(at 33.782 145.034 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "b53a4582-1f36-4d84-8e08-e14e44fc6a31")
+	)
+	(text "BMC / RF: ESP32-C3"
 		(exclude_from_sim no)
 		(at 43.434 103.632 0)
 		(effects
@@ -580,12 +826,12 @@
 		)
 		(uuid "c3655eb9-fa1e-4ada-9a29-6d23c94fc92c")
 	)
-	(text "Initially BMC and APP domain is \"On\", when esp is blank, APP will\nfailed to boot from any source (Except SDIO), thus drop into AW FEL mode.\nthen we will use AWUSBFEX protocol to gives an ESP-Serial flasher,\nit will (de)assert BMC's Boot & EN Pin, and programs the ESP.\n(the touch key processsor does the same except uses single wire SWIO)\nin case of bad BMC image which pulls APP power,we have to short EN to ground\nand Trigger and power cycle(via BQ25601 BON feature)"
+	(text "APP power defaults to ON. Without bootable media, D1s enters USB FEL.\nIf the BMC blocks startup, hold TP1 (ESP_EN) low at power-up until the bridge takes control.\nFor UART flashing, load an R1.0 bridge via FEL with PG13 for ESP_EN and PG4 for ESP_BOOT.\nCH584F debug: PC6 / SWCLK, PC7 / SWDIO. PG6 drives the BOOT pull-down via Q8A."
 		(exclude_from_sim no)
-		(at 134.366 98.044 0)
+		(at 119 101.6 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.49 1.49)
 			)
 			(justify left)
 		)
@@ -602,12 +848,12 @@
 		)
 		(uuid "d7033cb3-4ef6-49e5-9e30-b42a22aecdc2")
 	)
-	(text "Shared: +VSYS: out\nAPP:+3V3/+1V8/+0V9. 3v3 and 1v8 will start immediately,\nwhile 0v9 gets a delay,as per D1s requirements\nBMC:+VCCESP(Bridge +3V3 or Independent Always-on 3.3V LDO)"
+	(text "BQ25792 supplies +SYS from USB (VAC2), Qi (VAC1) or the battery.\nU9 enables +3V3 and +1V8 together. An RC network delays +0V9 (47 ms time constant).\nTPS2116 selects +3V3 for +VCCESP, with the always-on 3.3 V LDO as backup.\nQ9 feeds +VCCTOUCH from +VCCESP. PG10 high switches off the side board."
 		(exclude_from_sim no)
-		(at 134.874 53.086 0)
+		(at 119 56.4 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.49 1.49)
 			)
 			(justify left)
 		)
@@ -615,37 +861,48 @@
 	)
 	(text "System Overview"
 		(exclude_from_sim no)
-		(at 134.366 30.988 0)
+		(at 119 30.48 0)
 		(effects
 			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
+				(size 3.2 3.2)
+				(thickness 0.44)
 				(bold yes)
 			)
 			(justify left)
 		)
 		(uuid "dd59e6fd-fbca-4b0c-99bd-77a5cd7edbe0")
 	)
-	(text "Recovery/Initial Flash Process"
+	(text "Initial Flash and Recovery"
 		(exclude_from_sim no)
-		(at 133.858 86.868 0)
+		(at 119 92 0)
 		(effects
 			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
+				(size 3.2 3.2)
+				(thickness 0.44)
 				(bold yes)
 			)
 			(justify left)
 		)
 		(uuid "de494b4b-eae4-4575-b184-66c7a7c22715")
 	)
-	(text "Power Domain"
+	(text "10"
 		(exclude_from_sim no)
-		(at 134.366 45.72 0)
+		(at 33.782 134.874 0)
 		(effects
 			(font
-				(size 3.81 3.81)
-				(thickness 0.508)
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0d86471-0313-42b8-a992-592596145f5d")
+	)
+	(text "Power Domains"
+		(exclude_from_sim no)
+		(at 119 46.8 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(thickness 0.44)
 				(bold yes)
 			)
 			(justify left)
@@ -664,7 +921,7 @@
 		(uuid "fef0fcf0-1a63-4dad-bbe7-aab3b53b71b1")
 	)
 	(image
-		(at 77.47 161.29)
+		(at 172.339 138.938)
 		(scale 0.559421)
 		(uuid "38881762-33cf-455d-aa1b-63483f2733f0")
 		(data "iVBORw0KGgoAAAANSUhEUgAABogAAAOtCAIAAAA95HBeAABcZmNhQlgAAFxmanVtYgAAAB5qdW1k"
@@ -18763,7 +19020,7 @@
 		)
 	)
 	(symbol
-		(lib_id "epass:MountingHole_Pad")
+		(lib_id "epass:MountingHole_NoPin")
 		(at 256.54 40.64 270)
 		(unit 1)
 		(body_style 1)
@@ -18851,8 +19108,16 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "1387e693-f692-4981-8a8f-76fdaa28ac07")
+		(property "Ref.Price" ""
+			(at 256.54 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(instances
 			(project "pcb"
@@ -18930,6 +19195,17 @@
 				)
 			)
 		)
+		(property "Ref.Price" ""
+			(at 255.27 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "pcb"
 				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
@@ -18940,84 +19216,7 @@
 		)
 	)
 	(symbol
-		(lib_id "epass:GND")
-		(at 254 33.02 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9972593c-80f0-4ccc-ad5c-7eedc2160614")
-		(property "Reference" "#PWR0198"
-			(at 247.65 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 249.6058 33.147 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 254 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 254 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d7caa06-885f-4b96-a68b-a55da67c6be7")
-		)
-		(instances
-			(project "pcb"
-				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
-					(reference "#PWR0198")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "epass:MountingHole_Pad")
+		(lib_id "epass:MountingHole_NoPin")
 		(at 256.54 33.02 270)
 		(unit 1)
 		(body_style 1)
@@ -19105,90 +19304,21 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "8a1ec64a-1ca8-4424-b594-e8a8200a0c03")
+		(property "Ref.Price" ""
+			(at 256.54 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(instances
 			(project "pcb"
 				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
 					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "epass:GND")
-		(at 254 40.64 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c605a1e5-39d1-4b56-a0b7-6680aa47e130")
-		(property "Reference" "#PWR0199"
-			(at 247.65 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 249.6058 40.767 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 254 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 254 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ad2464da-55c0-4a6f-8d0b-dab1fc830c8c")
-		)
-		(instances
-			(project "pcb"
-				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
-					(reference "#PWR0199")
 					(unit 1)
 				)
 			)
@@ -19251,6 +19381,17 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
+			(at 255.27 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Ref.Price" ""
 			(at 255.27 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -19337,6 +19478,17 @@
 				)
 			)
 		)
+		(property "Ref.Price" ""
+			(at 255.27 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "pcb"
 				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
@@ -19413,6 +19565,17 @@
 				)
 			)
 		)
+		(property "Ref.Price" ""
+			(at 255.27 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "pcb"
 				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
@@ -19464,6 +19627,52 @@
 			(project "pcb"
 				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
 					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 40.64 130.81)
+		(size 53.34 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2c5ec998-3959-4e1c-9765-dd75a3cb0b69")
+		(property "Sheetname" "qi"
+			(at 40.64 130.0984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "qi.kicad_sch"
+			(at 40.64 136.4746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
+					(page "10")
 				)
 			)
 		)
@@ -19832,6 +20041,52 @@
 			(project "pcb"
 				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 40.64 140.97)
+		(size 53.34 5.08)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f413f3fd-d983-4210-9ad6-a350eb6eec6e")
+		(property "Sheetname" "keyfpc_conn"
+			(at 40.64 140.2584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "keyfpc_conn.kicad_sch"
+			(at 40.64 146.6346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "pcb"
+				(path "/4654897e-3e2f-4522-96c3-20b19803c088"
+					(page "11")
 				)
 			)
 		)

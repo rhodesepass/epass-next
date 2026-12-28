@@ -1,0 +1,23 @@
+(footprint "WirePads_01x02_P1.50mm_1.0x1.8mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Two hand-soldered wire terminations, 1.50 mm pitch, no paste")
+	(property "Reference" "J**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(effects (font (size 0.8 0.8) (thickness 0.12)))
+	)
+	(property "Value" "WirePads_01x02_P1.50mm_1.0x1.8mm"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(effects (font (size 0.8 0.8) (thickness 0.12)))
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(fp_rect (start -1.5 -1.15) (end 1.5 1.15)
+		(stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+	(fp_line (start -1.25 -1.08) (end -0.65 -1.08)
+		(stroke (width 0.12) (type solid)) (layer "F.SilkS"))
+	(pad "1" smd roundrect (at -0.75 0) (size 1 1.8) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.15))
+	(pad "2" smd roundrect (at 0.75 0) (size 1 1.8) (layers "F.Cu" "F.Mask") (roundrect_rratio 0.15))
+)

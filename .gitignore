@@ -11,3 +11,7 @@ fp-info-cache
 production/
 gerber/
 outputs/
+_restore_backup*
+/mech/*
+!/mech/next-dual-panel.FCStd
+/pcb/panel/

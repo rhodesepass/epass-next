@@ -61,13 +61,13 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.11,
+          "min_clearance": 0.127,
           "min_island_area": 9.99999999996,
           "min_thickness": 0.254,
           "pad_connection": 2,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.25,
+          "thermal_relief_spoke_width": 0.3
         }
       },
       "diff_pair_dimensions": [
@@ -155,17 +155,17 @@
         "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.15,
-        "min_hole_to_hole": 0.2413,
+        "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.7,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.29972,
+        "min_through_hole_diameter": 0.3,
         "min_track_width": 0.1,
         "min_via_annular_width": 0.05,
-        "min_via_diameter": 0.45,
+        "min_via_diameter": 0.4,
         "solder_mask_clearance": 0.0,
         "solder_mask_min_width": 0.0,
         "solder_mask_to_copper_clearance": 0.005,
@@ -269,7 +269,19 @@
           "drill": 0.0
         },
         {
+          "diameter": 0.4,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.42,
+          "drill": 0.3
+        },
+        {
           "diameter": 0.45,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.5,
           "drill": 0.3
         },
         {
@@ -287,7 +299,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "R0.6"
+      "sch_revision": "R1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -628,7 +640,7 @@
       "GND": "rgb(0, 94, 255)"
     },
     "netclass_assignments": {
-      "Net-(C107-Pad1)": [
+      "Net-(L2-IN)": [
         "RF"
       ],
       "Net-(U10-LNA_IN)": [
@@ -846,9 +858,15 @@
           "label": "Manufacturer",
           "name": "Manufacturer",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Resistance",
+          "name": "Resistance",
+          "show": false
         }
       ],
-      "filter_string": "C",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
       "name": "",
@@ -915,8 +933,17 @@
         "uuid": "4654897e-3e2f-4522-96c3-20b19803c088"
       }
     ],
-    "used_designators": "#PWR2-7,#PWR48,#PWR57,#PWR69,#PWR75-76,#PWR89-94,#PWR158,#PWR169-171,#PWR178,#PWR193,#PWR195,#PWR212-214,Audio1,C82,C108,C131,C139-146,CN1,Card1,D2,D4,D6,FID1-4,FPC1,L1,L13,Q5-6,R18,R20-22,R25-31,R40,R43-47,R52-53,R61-66,RF1,RN2,RN4,TP1,U4,U7",
-    "variants": []
+    "used_designators": "#PWR2-10,#PWR13,#PWR15-18,#PWR31,#PWR39-44,#PWR48,#PWR52,#PWR57-58,#PWR60,#PWR62-63,#PWR69-70,#PWR75-79,#PWR89-94,#PWR136-137,#PWR151,#PWR158,#PWR169-171,#PWR178,#PWR188,#PWR193,#PWR195,#PWR212-214,#PWR221-222,#PWR225-238,#PWR269,#PWR276-277,#PWR279,#SYM1,Audio1,C82,C104,C108,C131,C139-146,C157-169,CN1,Card1-2,D1-2,D4,D6-7,FID1-4,FPC1-2,J1-3,L1-2,L13,L15,Q1,Q5-8,Q13,R15,R18,R20-22,R25-31,R40,R43-47,R52-54,R61-66,R72-82,R89,R91-92,RF1,RN2,RN4,RN10,TP1,U3-4,U7-8,U12-13",
+    "variants": [
+      {
+        "description": "J2, external 10k NTC on J1, R92 low request",
+        "name": "Flip3"
+      },
+      {
+        "description": "J3 with pack NTC, no J1 or J2",
+        "name": "PanelMate"
+      }
+    ]
   },
   "sheets": [
     [
@@ -958,6 +985,14 @@
     [
       "c0a8e5eb-9af6-4f2c-8c3c-3f07a60c7cc5",
       "audio"
+    ],
+    [
+      "2c5ec998-3959-4e1c-9765-dd75a3cb0b69",
+      "qi"
+    ],
+    [
+      "f413f3fd-d983-4210-9ad6-a350eb6eec6e",
+      "keyfpc_conn"
     ]
   ],
   "text_variables": {},

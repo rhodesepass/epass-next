@@ -1,0 +1,1419 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a1ef9001-584f-4c11-9a01-000000000001")
+	(paper "A4")
+	(title_block
+		(title "ePass Next - Y-FPC Bridge, 13.56 MHz NFC and TTF")
+		(date "2026-12-28")
+		(rev "r0.9")
+		(company "Rhodes Island")
+	)
+	(lib_symbols
+	(symbol "epass:NTC_TTF"
+		(pin_numbers (hide yes))
+		(pin_names (offset 0))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TH" (at 3.81 1.27 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "NTC_TTF" (at 5.08 -1.27 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "epass:NTC_TTF_WirePads_P1.80mm_HandSolder" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.thinking.com.tw/upload/product/files/de-NTC%20Thermistor-TTF%20Series.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "External film NTC, hand-soldered to bridge" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(symbol "NTC_TTF_0_1"
+			(rectangle (start -1.016 2.54) (end 1.016 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+			(polyline (pts (xy -2.54 -2.54) (xy -1.905 -2.54) (xy 1.905 2.54)) (stroke (width 0.2032) (type default)) (fill (type none)))
+		)
+		(symbol "NTC_TTF_1_1"
+			(pin passive line (at 0 3.81 270) (length 1.27) (name "~" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
+			(pin passive line (at 0 -3.81 90) (length 1.27) (name "~" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
+		)
+		(embedded_fonts no)
+	)
+		(symbol "epass:Conn_01x13_FH26W"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x13_FH26W"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "epass:FPC_Tail_1x13_P0.30mm_FH26W_FCu"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "FH26W-13P FPC Gold-Finger Tail"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x13_FH26W_0_1"
+				(rectangle
+					(start -1.27 17.78)
+					(end 6.35 -17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Conn_01x13_FH26W_1_1"
+				(pin passive line
+					(at -5.08 15.24 0)
+					(length 3.81)
+					(name "FPC2_P13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 12.7 0)
+					(length 3.81)
+					(name "FPC2_P12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 3.81)
+					(name "FPC2_P11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "FPC2_P10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "FPC2_P9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "FPC2_P8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "FPC2_P7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "FPC2_P6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "FPC2_P5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "FPC2_P4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "FPC2_P3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -12.7 0)
+					(length 3.81)
+					(name "FPC2_P2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -15.24 0)
+					(length 3.81)
+					(name "FPC2_P1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "ePass Next - Nested L-Fold Y-FPC + 13.56MHz 4-Turn (2+2) Planar NFC Antenna\n- JLC-FPC 2-Layer 0.12mm Polyimide, 0.5 oz (18um) rolled Cu, Yellow Coverlay, ENIG, NO 3M Tape on FPC\n- NO EMI Shielding Film (would short 13.56MHz H-field!)\n- Form once only. Keep vias out of the bends. Folds on Cmts.User; PI stiffeners on User.1.\n- FH26W-13S-0.3SHW, staggered contacts on F.Cu (odd at tip), 2.35 ± 0.10 mm coverlay opening from tip\n- B.Cu GND backing and 0.10 mm PI stiffeners. Length from tip J1 3.05 ± 0.10 mm, J2 3.50 ± 0.10 mm\n- PI overlap 0.50 mm min. Finished finger thickness including adhesive and PI 0.20 ± 0.03 mm\n- 4.20 ± 0.05 mm width. Outer heads 0.27 mm at ±1.785 mm (3.57 mm outer span C, 3.00 mm even span B, 0.18 mm edge clearance; CAM no finger trim).\n- Mate J2 to mainboard FPC2 at (158.900, 73.100) mm, -90 deg. J1 to side FPC2 at (103.743, 123.150) mm, 180 deg.\n- J2 tip (137.435, 73.100) mm. Fold axes X = 153.145 / 142.975 mm. Seated tip X = 157.775 mm.\n- +VCCTOUCH to side +3.3V via FPC2.12/13. GND via FPC2.3/4. FPC2.1/2 are coil ends on J1 only."
+		(exclude_from_sim no)
+		(at 55.88 45.72 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left top)
+		)
+		(uuid "5e2bb747-73f3-44b3-ab69-32d763114a5c")
+	)
+	(wire (pts (xy 167.64 114.3) (xy 187.96 114.3)) (stroke (width 0) (type default)) (uuid "de680849-4699-4e5e-b805-de2ea654d86f"))
+	(wire (pts (xy 167.64 116.84) (xy 187.96 116.84)) (stroke (width 0) (type default)) (uuid "eedd5126-efcd-4952-8b20-76c5c5b04bea"))
+	(wire (pts (xy 129.54 127) (xy 144.78 127)) (stroke (width 0) (type default)) (uuid "858d7c23-035e-43fa-8ec7-490491667102"))
+	(wire (pts (xy 129.54 134.62) (xy 144.78 134.62)) (stroke (width 0) (type default)) (uuid "858d7c23-035e-43fa-8ec7-490491667103"))
+	(global_label "NTC_RTN" (shape passive) (at 167.64 114.3 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "858d7c23-035e-43fa-8ec7-490491667104"))
+	(global_label "BAT_TS" (shape passive) (at 167.64 116.84 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "858d7c23-035e-43fa-8ec7-490491667105"))
+	(global_label "BAT_TS" (shape passive) (at 129.54 127 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "858d7c23-035e-43fa-8ec7-490491667106"))
+	(global_label "NTC_RTN" (shape passive) (at 129.54 134.62 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "858d7c23-035e-43fa-8ec7-490491667107"))
+	(text "J2.13 → 主板 FPC2.1，接 BAT_TS。J2.12 → 主板 FPC2.2，接测温回路地。\nTH1 使用 F.Cu 手焊盘。接入前确认主板 FPC2.1 已脱离地网，禁止并联板上或电池包内的另一颗 NTC。"
+		(exclude_from_sim no) (at 55.88 141.0 0) (effects (font (size 1.27 1.27)) (justify left top))
+		(uuid "858d7c23-035e-43fa-8ec7-490491667108"))
+	(wire
+		(pts
+			(xy 86.36 104.14) (xy 101.6 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04375516-9636-493c-b889-f9cb80db1a9a")
+	)
+	(wire
+		(pts
+			(xy 167.64 104.14) (xy 187.96 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05ef41a7-06b1-4d4b-b0a5-44226d2e20de")
+	)
+	(wire
+		(pts
+			(xy 167.64 88.9) (xy 187.96 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13521219-5425-4f8c-a86d-7fe6dd611354")
+	)
+	(wire
+		(pts
+			(xy 86.36 106.68) (xy 101.6 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "158dcd8f-e636-400d-97b5-ccfc2a41779d")
+	)
+	(wire
+		(pts
+			(xy 86.36 96.52) (xy 101.6 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e1be37a-5431-4a4f-acab-88a0443a51ce")
+	)
+	(wire
+		(pts
+			(xy 167.64 101.6) (xy 187.96 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24004174-e84a-48f7-9b26-d69c8004696a")
+	)
+	(wire
+		(pts
+			(xy 167.64 93.98) (xy 187.96 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a0401d4-fe80-4839-82c4-840cfcb169f4")
+	)
+	(wire
+		(pts
+			(xy 86.36 99.06) (xy 101.6 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ded0ab0-5bdf-4e61-84fa-19bb83de3b33")
+	)
+	(wire
+		(pts
+			(xy 167.64 91.44) (xy 187.96 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44adf440-270f-4224-b31e-44652ddff33c")
+	)
+	(wire
+		(pts
+			(xy 167.64 96.52) (xy 187.96 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ba1a0e2-0c29-430f-850b-4116c2545769")
+	)
+	(wire
+		(pts
+			(xy 86.36 88.9) (xy 101.6 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f610984-d77a-4931-b8f6-4533021b1c2f")
+	)
+	(wire
+		(pts
+			(xy 86.36 114.3) (xy 86.36 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "649f3bdf-deaa-4f1b-9e03-e7a645bb7f42")
+	)
+	(wire
+		(pts
+			(xy 86.36 111.76) (xy 101.6 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "656dde1b-b501-4b7d-8dcf-a30a92e12190")
+	)
+	(wire
+		(pts
+			(xy 86.36 86.36) (xy 101.6 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67fd7f88-c298-49d5-a1ba-9cb580712850")
+	)
+	(wire
+		(pts
+			(xy 86.36 116.84) (xy 101.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68d9fb4c-1d9e-4944-9712-42cf30ed16ae")
+	)
+	(wire
+		(pts
+			(xy 167.64 111.76) (xy 187.96 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7705668a-92af-4cf0-9d22-be606e77fc55")
+	)
+	(wire
+		(pts
+			(xy 86.36 114.3) (xy 101.6 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fbb221b-5044-49eb-88a0-f09fad8c97dd")
+	)
+	(wire
+		(pts
+			(xy 86.36 101.6) (xy 101.6 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80487a62-4301-408a-ad37-99942730a953")
+	)
+	(wire
+		(pts
+			(xy 167.64 99.06) (xy 187.96 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c3787a-81d8-4dd9-9429-c412828bc67a")
+	)
+	(wire
+		(pts
+			(xy 167.64 109.22) (xy 187.96 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "879a6515-df16-43c6-a013-0322bc5743cc")
+	)
+	(wire
+		(pts
+			(xy 86.36 91.44) (xy 101.6 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "977ed2a3-4701-4d71-8c67-e5691e5b844b")
+	)
+	(wire
+		(pts
+			(xy 167.64 86.36) (xy 187.96 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e77c9c6-98cd-4130-af20-80fa62767928")
+	)
+	(wire
+		(pts
+			(xy 86.36 93.98) (xy 101.6 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a580e30c-e626-4358-8621-a06248f83d91")
+	)
+	(wire
+		(pts
+			(xy 167.64 106.68) (xy 187.96 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b11e5281-5ae0-4747-94a0-f7437af18419")
+	)
+	(wire
+		(pts
+			(xy 86.36 109.22) (xy 101.6 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f95a39ed-c23e-45d3-a7af-9973ba0540cf")
+	)
+	(global_label "KEYFPC_SCL"
+		(shape passive)
+		(at 167.64 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "013aaa61-ce74-4dd7-9377-bc15c2c56614")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.8519 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 167.64 111.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "13ede5f5-e8e4-4fd3-bfdc-cbeba097d4fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 163.0447 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+VCCTOUCH"
+		(shape passive)
+		(at 167.64 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "193bc44c-4807-4888-936d-ff61ffbcc1e5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.4973 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_PWRBTN"
+		(shape passive)
+		(at 167.64 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "1fd7e387-83fa-496d-a435-f22af140bcea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 153.6104 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+VCCTOUCH"
+		(shape passive)
+		(at 86.36 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "2874f954-7c40-49bf-a468-a067f454f657")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.2173 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_PULL_KEY"
+		(shape passive)
+		(at 167.64 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "3005e89f-4f9b-45ae-8646-2e6f7a8522c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 152.3524 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_SWCLK"
+		(shape passive)
+		(at 86.36 91.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "4a31a1a3-7d0c-4aff-89eb-50560e342dd8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.3948 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 86.36 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "4fc0e959-3b1d-4f82-ac4e-713762ed5cec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.7647 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_SWDIO"
+		(shape passive)
+		(at 167.64 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "5586fea7-db61-4de8-9556-c09b3f014320")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.9651 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 86.36 111.76 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "5b22b726-9a5a-4819-8fa0-6b701a96a4aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 81.7647 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_SCL"
+		(shape passive)
+		(at 86.36 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "5ba8b08b-f709-4e19-b1d9-8edd01d0ab31")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.5719 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_SDA"
+		(shape passive)
+		(at 167.64 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "72f276a5-353c-45dc-a75e-00db6bfbe14d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.8035 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_PWRBTN"
+		(shape passive)
+		(at 86.36 101.6 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "74176852-3f78-4cd5-8462-8f4d6e0f3c7c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.3304 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_SWCLK"
+		(shape passive)
+		(at 167.64 91.44 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "7a383db9-f8cb-4fa5-bf7e-53ef5ffb4a1f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.6748 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_IRQ"
+		(shape passive)
+		(at 86.36 104.14 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "8bb63c4c-6fb5-4337-bae5-d68e2d7ccb02")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.8138 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+VCCTOUCH"
+		(shape passive)
+		(at 167.64 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "8ff0abeb-7f03-4561-a873-a767e25443c5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.4973 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_IRQ"
+		(shape passive)
+		(at 167.64 104.14 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "95051447-bc1a-49fc-b3f8-92a4b2513040")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 157.0938 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_SWDIO"
+		(shape passive)
+		(at 86.36 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "a0ffc752-d311-425f-ae6c-b04097dcc3f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.6851 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_PULL_KEY"
+		(shape passive)
+		(at 86.36 93.98 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "b0e1f8a9-7d02-4be7-9049-0cb96add1639")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.0724 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "KEYFPC_SDA"
+		(shape passive)
+		(at 86.36 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "b41e165f-e3b2-4e72-a838-ef2ef3b4290c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 75.5235 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "NFC_COIL"
+		(shape passive)
+		(at 86.36 114.3 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "d3144722-2e7a-4371-98ae-0e5e6fb33c3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 77.749 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "+VCCTOUCH"
+		(shape passive)
+		(at 86.36 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "e5c7cd3c-499c-4442-b11b-4cb0d3a7ac64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.2173 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 167.64 109.22 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "fac8dcbd-7faf-4818-bd2f-adea87f1979d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 163.0447 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "epass:Conn_01x13_FH26W")
+		(at 106.68 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1ef9001-584f-4c11-9a01-000000000011")
+		(property "Reference" "J1"
+			(at 106.68 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Tail_A_SideBoard_FH26W_13P"
+			(at 106.68 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "epass:FPC_Tail_1x13_P0.30mm_FH26W_FCu"
+			(at 106.68 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 106.68 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FH26W-13P FPC Gold-Finger Tail"
+			(at 106.68 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6102c71e-01be-490b-a624-1c26be2a585b")
+		)
+		(pin "2"
+			(uuid "f706e7f2-3221-4d7e-b74c-668ccd8384fd")
+		)
+		(pin "3"
+			(uuid "8397efba-1225-45de-b75b-0c4eaf9d5b42")
+		)
+		(pin "4"
+			(uuid "691b1d98-cdd9-4791-aa57-1af2455e98fb")
+		)
+		(pin "5"
+			(uuid "07a4d5e6-71c2-4045-9a44-b13ddc2aa3ee")
+		)
+		(pin "6"
+			(uuid "bc690104-89fe-4c99-8416-0593945cbb7c")
+		)
+		(pin "7"
+			(uuid "c7f65440-2d35-4e07-b472-e7dfcad15bce")
+		)
+		(pin "8"
+			(uuid "95e5bea0-ffee-4dc1-903a-c8823cc2ec33")
+		)
+		(pin "9"
+			(uuid "c3b52534-6701-4e67-97ba-c7fd4ec97d52")
+		)
+		(pin "10"
+			(uuid "08f2bd5e-530d-43c7-b483-7429cd54455f")
+		)
+		(pin "11"
+			(uuid "3410430f-2484-4a07-a527-2006fc0218aa")
+		)
+		(pin "12"
+			(uuid "2e8a6d7a-c836-4e6b-8a8e-902d6f557a13")
+		)
+		(pin "13"
+			(uuid "2ba83d29-4eb7-4268-a7fc-e3664cc01746")
+		)
+		(instances
+			(project "nfc_y_fpc"
+				(path "/a1ef9001-584f-4c11-9a01-000000000001"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "epass:Conn_01x13_FH26W")
+		(at 193.04 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1ef9001-584f-4c11-9a01-000000000022")
+		(property "Reference" "J2"
+			(at 193.04 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Tail_B_MainBoard_FH26W_13P"
+			(at 193.04 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "epass:FPC_Tail_1x13_P0.30mm_FH26W_FCu"
+			(at 193.04 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 193.04 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FH26W-13P FPC Gold-Finger Tail"
+			(at 193.04 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f00570ce-8a76-4623-a05e-637e86741684")
+		)
+		(pin "2"
+			(uuid "345ef12c-c2e1-47c6-a308-f2cda368351b")
+		)
+		(pin "3"
+			(uuid "044c3567-8baf-4dae-b46a-9042690baba1")
+		)
+		(pin "4"
+			(uuid "0d808fc3-61e7-4f82-8c72-6f89e398e579")
+		)
+		(pin "5"
+			(uuid "89da4d5e-1c07-4730-8814-e58700a2718f")
+		)
+		(pin "6"
+			(uuid "831fcba3-b339-4483-b461-93bd10245a62")
+		)
+		(pin "7"
+			(uuid "f1bd5851-0fce-4dce-838e-d142ac00024b")
+		)
+		(pin "8"
+			(uuid "7900e74d-fb9c-46ff-b275-d2024bf6baae")
+		)
+		(pin "9"
+			(uuid "6844834b-6ca3-4364-afda-f9c485444faf")
+		)
+		(pin "10"
+			(uuid "58ac6db0-e92d-484b-a6ef-9e54f4d0443b")
+		)
+		(pin "11"
+			(uuid "c7268c8b-2c8a-4e94-b848-b251f8ab5f05")
+		)
+		(pin "12"
+			(uuid "4620b862-3f00-44bf-a980-c295b6d0ebc3")
+		)
+		(pin "13"
+			(uuid "b626491e-8fe4-4648-9983-e684f9dee51c")
+		)
+		(instances
+			(project "nfc_y_fpc"
+				(path "/a1ef9001-584f-4c11-9a01-000000000001"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "epass:NTC_TTF")
+		(at 144.78 130.81 0)
+		(unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files no) (dnp no)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667109")
+		(property "Reference" "TH1" (at 148.59 129.54 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "10k TTF" (at 149.86 132.08 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "epass:NTC_TTF_WirePads_P1.80mm_HandSolder" (at 144.78 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.thinking.com.tw/upload/product/files/de-NTC%20Thermistor-TTF%20Series.pdf" (at 144.78 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "External film NTC, hand-soldered to bridge" (at 144.78 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "858d7c23-035e-43fa-8ec7-490491667110"))
+		(pin "2" (uuid "858d7c23-035e-43fa-8ec7-490491667111"))
+		(instances (project "nfc_y_fpc" (path "/a1ef9001-584f-4c11-9a01-000000000001" (reference "TH1") (unit 1))))
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

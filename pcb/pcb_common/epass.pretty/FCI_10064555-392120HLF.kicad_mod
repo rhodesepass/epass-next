@@ -63,7 +63,7 @@
   (pad "39" smd rect (at -5.7 1.4) (size 0.3 0.8) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp ac953a4f-4fb1-441f-9a85-b5a2bf4e1d64))
   (pad "MP" smd rect (at -6.4 1.125) (size 0.4 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp a0a58013-b150-4413-befe-ce2355922c89))
   (pad "MP" smd rect (at 6.4 1.125) (size 0.4 0.95) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp d224df29-a43d-4a94-9c09-a9860b4a27ac))
-  (model "/Users/wenting/Documents/Lancer/pcb/common/footprints.pretty/s10064555-392120hlf.stp"
+  (model "${KIPRJMOD}/../pcb_common/epass.3dshapes/s10064555-392120hlf.stp"
     (offset (xyz -6.75 1.5 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

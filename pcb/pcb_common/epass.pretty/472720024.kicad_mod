@@ -58,7 +58,7 @@
   (pad "MP" thru_hole circle (at 8.25 -3.76) (size 2.66 2.66) (drill 1.7734) (layers *.Cu *.Mask) (tstamp 20ac7a70-5cb9-4418-b061-8e4ee8d36b79))
   (pad "MP" thru_hole circle (at -8.25 -3.76) (size 2.66 2.66) (drill 1.7734) (layers *.Cu *.Mask) (tstamp ccefc75b-fd16-4e82-963f-281710a98051))
   (pad "MP" thru_hole circle (at 8.25 3.02) (size 1.982 1.982) (drill 1.321) (layers *.Cu *.Mask) (tstamp dfdaa22a-0489-48da-8a56-737e4c4366e1))
-  (model "E:\\Electronics\\Kicad\\lib\\LibraryLoader\\SamacSys_Parts.3dshapes\\47272-0024.stp"
+  (model "${KIPRJMOD}/../pcb_common/epass.3dshapes/47272-0024.stp"
     (offset (xyz 0 -7.449999697 3.499999947))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

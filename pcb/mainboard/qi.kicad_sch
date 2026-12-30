@@ -1177,7 +1177,7 @@
 		)
 		(uuid "b85ac70f-1fd9-4235-bf35-000000000155")
 	)
-	(text "Cs = 100 + 47 + 33 = 180 nF    /    fs ≈ 93.2 kHz\nIMPORTANT: Cs (C146–C148, 1206) & Cd (C149, 0603) MUST use 50V C0G/NP0!\nSZLCSC Ref: C146=C97946/C170182, C147=C3873338/C5451690, C148=C97930, C149=C107043"
+	(text "Cs = 68 + 56 + 56 = 180 nF    /    fs ≈ 93.2 kHz\nIMPORTANT: Cs (C146–C148, 1206) & Cd (C149, 0603) MUST use C0G/NP0, 50V min!\nSZLCSC Ref: C146=C3847777, C147=C148=C3877727, C149=C107043"
 		(exclude_from_sim no)
 		(at 33.02 140.97 0)
 		(effects
@@ -2250,7 +2250,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF/50V C0G"
+		(property "Value" "68nF/50V C0G"
 			(at 69.85 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2281,7 +2281,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF 50V C0G/NP0 5% 1206 (SZLCSC: C97946 / C170182)"
+		(property "Description" "68nF 50V C0G 5% 1206 GRM3195C1H683JA05D (SZLCSC: C3847777)"
 			(at 69.85 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -2292,7 +2292,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C97946"
+		(property "LCSC Part" "C3847777"
 			(at 69.85 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -2350,7 +2350,7 @@
 				)
 			)
 		)
-		(property "Value" "47nF/50V C0G"
+		(property "Value" "56nF/100V C0G"
 			(at 69.85 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2381,7 +2381,7 @@
 				)
 			)
 		)
-		(property "Description" "47nF 50V C0G/NP0 5% 1206 (SZLCSC: C3873338 / C5451690)"
+		(property "Description" "56nF 100V C0G 2% 1206 GRM3195C2A563GA01D (SZLCSC: C3877727)"
 			(at 69.85 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2392,7 +2392,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3873338"
+		(property "LCSC Part" "C3877727"
 			(at 69.85 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2450,7 +2450,7 @@
 				)
 			)
 		)
-		(property "Value" "33nF/50V C0G"
+		(property "Value" "56nF/100V C0G"
 			(at 69.85 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2481,7 +2481,7 @@
 				)
 			)
 		)
-		(property "Description" "33nF 50V C0G/NP0 5% 1206 (SZLCSC: C97930; or 0805 C76628)"
+		(property "Description" "56nF 100V C0G 2% 1206 GRM3195C2A563GA01D (SZLCSC: C3877727)"
 			(at 69.85 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -2492,7 +2492,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C97930"
+		(property "LCSC Part" "C3877727"
 			(at 69.85 87.63 0)
 			(hide yes)
 			(show_name no)

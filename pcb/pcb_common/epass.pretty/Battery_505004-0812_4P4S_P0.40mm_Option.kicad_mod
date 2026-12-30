@@ -54,4 +54,9 @@
 			(copperpour not_allowed) (footprints allowed))
 		(polygon (pts (xy -1.125 0.15) (xy 1.125 0.15) (xy 1.125 0.9) (xy -1.125 0.9)))
 	)
+	(model "${KIPRJMOD}/../pcb_common/epass.3dshapes/Molex_505004-0812.step"
+		(offset (xyz 0 0 0.02))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

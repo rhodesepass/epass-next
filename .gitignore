@@ -14,4 +14,5 @@ outputs/
 _restore_backup*
 /mech/*
 !/mech/next-dual-panel.FCStd
+!/mech/case_back_sticker.FCStd
 /pcb/panel/

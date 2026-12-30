@@ -371,7 +371,7 @@
 		(uuid "d951dff2-5552-43b0-aab8-6fc27fa1c661")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_8x6mm_P1.27mm_EP3.4x4.3mm.step"
+	(model "${KIPRJMOD}/../pcb_common/epass.3dshapes/WSON8-8x6.STEP"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -379,7 +379,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz -90 0 0)
 		)
 	)
 )

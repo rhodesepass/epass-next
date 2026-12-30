@@ -1,0 +1,6 @@
+(version 1)
+(rule "JLC normal copper to profile"
+    (constraint edge_clearance (min 0.30mm)))
+(rule "FH26W edge fingers only"
+    (condition "A.Type == 'Pad' && (A.memberOfFootprint('J1') || A.memberOfFootprint('J2'))")
+    (constraint edge_clearance (min 0.20mm)))

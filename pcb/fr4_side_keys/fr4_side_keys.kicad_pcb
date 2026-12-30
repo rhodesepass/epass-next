@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Side Key/NFC/RTC PCB for ARKEPass next")
-		(date "2026-11-23")
-		(rev "r0.4")
+		(title "Side Key/NFC/RTC")
+		(date "2026-12-30")
+		(rev "r1.0a")
 		(company "Rhodes Island")
 	)
 	(layers
@@ -2018,6 +2018,18 @@
 		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy 1 0.22) (xy 0.22 1) (xy -0.22 1) (xy -1 0.22) (xy -1 -0.22) (xy -0.22 -1) (xy 0.22 -1) (xy 1 -0.22)
+			)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+			(fill yes)
+			(layer "B.Mask")
+			(uuid "a101475b-5d5e-4f99-bbeb-d5a73f22ffc0")
+		)
 		(fp_line
 			(start 2.08 -2.08)
 			(end 2.08 -1.7)
@@ -2119,19 +2131,6 @@
 			(fill no)
 			(layer "B.SilkS")
 			(uuid "b6d33f6f-4577-4803-8db5-e2137ab4aa37")
-		)
-		(fp_poly
-			(pts
-				(xy 1 0.22) (xy 0.22 1) (xy -0.22 1) (xy -1 0.22)
-				(xy -1 -0.22) (xy -0.22 -1) (xy 0.22 -1) (xy 1 -0.22)
-			)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-			(fill yes)
-			(layer "B.Mask")
-			(uuid "a101475b-5d5e-4f99-bbeb-d5a73f22ffc0")
 		)
 		(fp_poly
 			(pts
@@ -2573,7 +2572,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "2K"
+		(property "Value" "5.1K/1%"
 			(at 0 -1.17 0)
 			(layer "B.Fab")
 			(uuid "3beaf72f-4f3b-4f42-9f84-62d823654736")
@@ -3203,7 +3202,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "3K/1%"
 			(at 0 -1.17 90)
 			(layer "B.Fab")
 			(uuid "ae12d28c-a678-455b-bc50-4c4e38ed3f87")
@@ -5859,7 +5858,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "fr4_side_key R0.5\nR.I.Eng.Dept srgn\nJLCJLCJLCJLCJLCJLC"
+	(gr_text "fr4_side_key R1.0a\nR.I.Eng.Dept srgn\nJLCJLCJLCJLCJLCJLC"
 		(at 105.45 149.85 90)
 		(layer "B.SilkS")
 		(uuid "9ecf7aa8-7994-42b2-a1da-11f8c37745f2")

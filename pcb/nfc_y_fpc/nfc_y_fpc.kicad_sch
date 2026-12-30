@@ -6,34 +6,11 @@
 	(paper "A4")
 	(title_block
 		(title "ePass Next - Y-FPC Bridge, 13.56 MHz NFC and TTF")
-		(date "2026-12-28")
-		(rev "r0.9")
+		(date "2026-12-30")
+		(rev "r1.0a")
 		(company "Rhodes Island")
 	)
 	(lib_symbols
-	(symbol "epass:NTC_TTF"
-		(pin_numbers (hide yes))
-		(pin_names (offset 0))
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files no)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "TH" (at 3.81 1.27 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "NTC_TTF" (at 5.08 -1.27 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "epass:NTC_TTF_WirePads_P1.80mm_HandSolder" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://www.thinking.com.tw/upload/product/files/de-NTC%20Thermistor-TTF%20Series.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "External film NTC, hand-soldered to bridge" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(symbol "NTC_TTF_0_1"
-			(rectangle (start -1.016 2.54) (end 1.016 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
-			(polyline (pts (xy -2.54 -2.54) (xy -1.905 -2.54) (xy 1.905 2.54)) (stroke (width 0.2032) (type default)) (fill (type none)))
-		)
-		(symbol "NTC_TTF_1_1"
-			(pin passive line (at 0 3.81 270) (length 1.27) (name "~" (effects (font (size 1 1)))) (number "1" (effects (font (size 1 1)))))
-			(pin passive line (at 0 -3.81 90) (length 1.27) (name "~" (effects (font (size 1 1)))) (number "2" (effects (font (size 1 1)))))
-		)
-		(embedded_fonts no)
-	)
 		(symbol "epass:Conn_01x13_FH26W"
 			(pin_names
 				(offset 1.016)
@@ -347,6 +324,136 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "epass:NTC_TTF"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TH"
+				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NTC_TTF"
+				(at 5.08 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "epass:NTC_TTF_WirePads_P1.80mm_HandSolder"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.thinking.com.tw/upload/product/files/de-NTC%20Thermistor-TTF%20Series.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "External film NTC, hand-soldered to bridge"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NTC_TTF_0_1"
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy -1.905 -2.54) (xy 1.905 2.54)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NTC_TTF_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "ePass Next - Nested L-Fold Y-FPC + 13.56MHz 4-Turn (2+2) Planar NFC Antenna\n- JLC-FPC 2-Layer 0.12mm Polyimide, 0.5 oz (18um) rolled Cu, Yellow Coverlay, ENIG, NO 3M Tape on FPC\n- NO EMI Shielding Film (would short 13.56MHz H-field!)\n- Form once only. Keep vias out of the bends. Folds on Cmts.User; PI stiffeners on User.1.\n- FH26W-13S-0.3SHW, staggered contacts on F.Cu (odd at tip), 2.35 ± 0.10 mm coverlay opening from tip\n- B.Cu GND backing and 0.10 mm PI stiffeners. Length from tip J1 3.05 ± 0.10 mm, J2 3.50 ± 0.10 mm\n- PI overlap 0.50 mm min. Finished finger thickness including adhesive and PI 0.20 ± 0.03 mm\n- 4.20 ± 0.05 mm width. Outer heads 0.27 mm at ±1.785 mm (3.57 mm outer span C, 3.00 mm even span B, 0.18 mm edge clearance; CAM no finger trim).\n- Mate J2 to mainboard FPC2 at (158.900, 73.100) mm, -90 deg. J1 to side FPC2 at (103.743, 123.150) mm, 180 deg.\n- J2 tip (137.435, 73.100) mm. Fold axes X = 153.145 / 142.975 mm. Seated tip X = 157.775 mm.\n- +VCCTOUCH to side +3.3V via FPC2.12/13. GND via FPC2.3/4. FPC2.1/2 are coil ends on J1 only."
 		(exclude_from_sim no)
@@ -359,17 +466,17 @@
 		)
 		(uuid "5e2bb747-73f3-44b3-ab69-32d763114a5c")
 	)
-	(wire (pts (xy 167.64 114.3) (xy 187.96 114.3)) (stroke (width 0) (type default)) (uuid "de680849-4699-4e5e-b805-de2ea654d86f"))
-	(wire (pts (xy 167.64 116.84) (xy 187.96 116.84)) (stroke (width 0) (type default)) (uuid "eedd5126-efcd-4952-8b20-76c5c5b04bea"))
-	(wire (pts (xy 129.54 127) (xy 144.78 127)) (stroke (width 0) (type default)) (uuid "858d7c23-035e-43fa-8ec7-490491667102"))
-	(wire (pts (xy 129.54 134.62) (xy 144.78 134.62)) (stroke (width 0) (type default)) (uuid "858d7c23-035e-43fa-8ec7-490491667103"))
-	(global_label "NTC_RTN" (shape passive) (at 167.64 114.3 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "858d7c23-035e-43fa-8ec7-490491667104"))
-	(global_label "BAT_TS" (shape passive) (at 167.64 116.84 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "858d7c23-035e-43fa-8ec7-490491667105"))
-	(global_label "BAT_TS" (shape passive) (at 129.54 127 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "858d7c23-035e-43fa-8ec7-490491667106"))
-	(global_label "NTC_RTN" (shape passive) (at 129.54 134.62 180) (effects (font (size 1.016 1.016)) (justify right)) (uuid "858d7c23-035e-43fa-8ec7-490491667107"))
 	(text "J2.13 → 主板 FPC2.1，接 BAT_TS。J2.12 → 主板 FPC2.2，接测温回路地。\nTH1 使用 F.Cu 手焊盘。接入前确认主板 FPC2.1 已脱离地网，禁止并联板上或电池包内的另一颗 NTC。"
-		(exclude_from_sim no) (at 55.88 141.0 0) (effects (font (size 1.27 1.27)) (justify left top))
-		(uuid "858d7c23-035e-43fa-8ec7-490491667108"))
+		(exclude_from_sim no)
+		(at 55.88 141 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667108")
+	)
 	(wire
 		(pts
 			(xy 86.36 104.14) (xy 101.6 104.14)
@@ -562,6 +669,26 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 127) (xy 144.78 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667102")
+	)
+	(wire
+		(pts
+			(xy 129.54 134.62) (xy 144.78 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667103")
+	)
+	(wire
+		(pts
 			(xy 167.64 109.22) (xy 187.96 109.22)
 		)
 		(stroke
@@ -609,6 +736,26 @@
 			(type default)
 		)
 		(uuid "b11e5281-5ae0-4747-94a0-f7437af18419")
+	)
+	(wire
+		(pts
+			(xy 167.64 114.3) (xy 187.96 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de680849-4699-4e5e-b805-de2ea654d86f")
+	)
+	(wire
+		(pts
+			(xy 167.64 116.84) (xy 187.96 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eedd5126-efcd-4952-8b20-76c5c5b04bea")
 	)
 	(wire
 		(pts
@@ -956,6 +1103,94 @@
 			)
 		)
 	)
+	(global_label "NTC_RTN"
+		(shape passive)
+		(at 167.64 114.3 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667104")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BAT_TS"
+		(shape passive)
+		(at 167.64 116.84 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667105")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BAT_TS"
+		(shape passive)
+		(at 129.54 127 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667106")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 129.54 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "NTC_RTN"
+		(shape passive)
+		(at 129.54 134.62 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667107")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 129.54 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "KEYFPC_IRQ"
 		(shape passive)
 		(at 86.36 104.14 180)
@@ -1169,6 +1404,85 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "epass:NTC_TTF")
+		(at 144.78 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "858d7c23-035e-43fa-8ec7-490491667109")
+		(property "Reference" "TH1"
+			(at 148.59 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k TTF"
+			(at 149.86 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "epass:NTC_TTF_WirePads_P1.80mm_HandSolder"
+			(at 144.78 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.thinking.com.tw/upload/product/files/de-NTC%20Thermistor-TTF%20Series.pdf"
+			(at 144.78 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "External film NTC, hand-soldered to bridge"
+			(at 144.78 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "858d7c23-035e-43fa-8ec7-490491667110")
+		)
+		(pin "2"
+			(uuid "858d7c23-035e-43fa-8ec7-490491667111")
+		)
+		(instances
+			(project "nfc_y_fpc"
+				(path "/a1ef9001-584f-4c11-9a01-000000000001"
+					(reference "TH1")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -1395,20 +1709,6 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "epass:NTC_TTF")
-		(at 144.78 130.81 0)
-		(unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files no) (dnp no)
-		(uuid "858d7c23-035e-43fa-8ec7-490491667109")
-		(property "Reference" "TH1" (at 148.59 129.54 0) (effects (font (size 1.27 1.27))))
-		(property "Value" "10k TTF" (at 149.86 132.08 0) (effects (font (size 1.27 1.27))))
-		(property "Footprint" "epass:NTC_TTF_WirePads_P1.80mm_HandSolder" (at 144.78 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://www.thinking.com.tw/upload/product/files/de-NTC%20Thermistor-TTF%20Series.pdf" (at 144.78 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "External film NTC, hand-soldered to bridge" (at 144.78 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(pin "1" (uuid "858d7c23-035e-43fa-8ec7-490491667110"))
-		(pin "2" (uuid "858d7c23-035e-43fa-8ec7-490491667111"))
-		(instances (project "nfc_y_fpc" (path "/a1ef9001-584f-4c11-9a01-000000000001" (reference "TH1") (unit 1))))
 	)
 	(sheet_instances
 		(path "/"
